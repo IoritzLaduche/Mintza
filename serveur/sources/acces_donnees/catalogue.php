@@ -10,6 +10,17 @@ function catalogueExemple(): array
     );
 }
 
+// Le contrat actuel de l’app ne décode que les sept formats écrits.
+// Les brouillons et le futur format oral ne doivent jamais être transmis à ce client.
+function exerciceCompatibleAvecClientActuel(array $ligne): bool
+{
+    return (bool) ($ligne['publie'] ?? true)
+        && in_array($ligne['typeExo'] ?? '', [
+            'qcm', 'vrai_faux', 'phrase_trou', 'dialogue',
+            'association', 'ordre_mots', 'comprehension_ecrite',
+        ], true);
+}
+
 function chercherLecons(): array
 {
     if (modeDonnees() === 'demonstration') {
@@ -17,7 +28,7 @@ function chercherLecons(): array
     } else {
         $lignes = connexionBase()->query(
             'SELECT idLecon, titreLecon, niveauLecon, descriptionLecon, ordreLecon
-             FROM Lecon ORDER BY ordreLecon, idLecon'
+             FROM Lecon WHERE archivee = FALSE ORDER BY ordreLecon, idLecon'
         )->fetchAll();
     }
     foreach ($lignes as &$ligne) {
@@ -36,23 +47,30 @@ function chercherExercices(int $identifiantLecon): ?array
             return null;
         }
         $lignes = array_values(array_filter($donnees['exercices'],
-            fn(array $ligne): bool => $ligne['idLecon'] === $identifiantLecon));
+            fn(array $ligne): bool => $ligne['idLecon'] === $identifiantLecon
+                && exerciceCompatibleAvecClientActuel($ligne)));
     } else {
         $connexion = connexionBase();
-        $verification = $connexion->prepare('SELECT idLecon FROM Lecon WHERE idLecon = ?');
+        $verification = $connexion->prepare('SELECT idLecon FROM Lecon WHERE idLecon = ? AND archivee = FALSE');
         $verification->execute([$identifiantLecon]);
         if ($verification->fetch() === false) {
             return null;
         }
         $requete = $connexion->prepare(
-            'SELECT idExo, idLecon, typeExo, libelleExo, contenuExo,
-                    reponseExo, explicationExo, ordreExo
-             FROM Exercice WHERE idLecon = ? ORDER BY ordreExo, idExo'
+            "SELECT * FROM Exercice WHERE idLecon = ?
+               AND typeExo IN ('qcm', 'vrai_faux', 'phrase_trou', 'dialogue',
+                               'association', 'ordre_mots', 'comprehension_ecrite')
+             ORDER BY ordreExo, idExo"
         );
         $requete->execute([$identifiantLecon]);
-        $lignes = $requete->fetchAll();
+        $lignes = array_values(array_filter($requete->fetchAll(), 'exerciceCompatibleAvecClientActuel'));
     }
     foreach ($lignes as &$ligne) {
+        // Ne pas exposer les clés de contenu ni les autres colonnes internes.
+        $ligne = array_intersect_key($ligne, array_flip([
+            'idExo', 'idLecon', 'typeExo', 'libelleExo', 'contenuExo',
+            'reponseExo', 'explicationExo', 'ordreExo',
+        ]));
         foreach (['idExo', 'idLecon', 'ordreExo'] as $cle) {
             $ligne[$cle] = (int) $ligne[$cle];
         }

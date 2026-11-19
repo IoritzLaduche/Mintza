@@ -21,13 +21,18 @@ CREATE TABLE IF NOT EXISTS Lecon (
     titreLecon VARCHAR(150) NOT NULL,
     niveauLecon ENUM('A1','A2','B1','B2','C1','C2') NOT NULL,
     descriptionLecon TEXT,
-    ordreLecon INT UNSIGNED NOT NULL DEFAULT 1
+    ordreLecon INT UNSIGNED NOT NULL DEFAULT 1,
+    archivee BOOLEAN NOT NULL DEFAULT FALSE,
+    cleContenu VARCHAR(80) NULL UNIQUE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS Exercice (
     idExo INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     idLecon INT UNSIGNED NOT NULL,
     typeExo ENUM('qcm','vrai_faux','phrase_trou','dialogue','association','ordre_mots','comprehension_ecrite') NOT NULL,
+    cleContenu VARCHAR(100) NULL,
+    publie BOOLEAN NOT NULL DEFAULT TRUE,
+    UNIQUE KEY uq_exercice_cle_contenu (cleContenu),
     libelleExo TEXT NOT NULL,
     contenuExo JSON NOT NULL,
     reponseExo JSON NOT NULL,

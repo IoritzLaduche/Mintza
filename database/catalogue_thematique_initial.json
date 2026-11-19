@@ -1,0 +1,1802 @@
+{
+  "lecons": [
+    {
+      "idLecon": 7,
+      "titreLecon": "Premiers mots dans les commerces",
+      "niveauLecon": "A1",
+      "descriptionLecon": "Saluer, se présenter, commander simplement et comprendre des informations courtes.",
+      "ordreLecon": 7
+    },
+    {
+      "idLecon": 8,
+      "titreLecon": "Se débrouiller au quotidien",
+      "niveauLecon": "A2",
+      "descriptionLecon": "Comprendre des horaires, acheter, demander une autre taille et raconter une action simple.",
+      "ordreLecon": 8
+    },
+    {
+      "idLecon": 9,
+      "titreLecon": "Expliquer et organiser ses échanges",
+      "niveauLecon": "B1",
+      "descriptionLecon": "Exprimer une cause, organiser un rendez-vous et comprendre un récit de pratique linguistique.",
+      "ordreLecon": 9
+    },
+    {
+      "idLecon": 10,
+      "titreLecon": "Argumenter dans les situations du quotidien",
+      "niveauLecon": "B2",
+      "descriptionLecon": "Nuancer une opinion, comprendre les conditions d’une offre et reformuler un échange.",
+      "ordreLecon": 10
+    },
+    {
+      "idLecon": 11,
+      "titreLecon": "Nuancer son propos et évaluer une information",
+      "niveauLecon": "C1",
+      "descriptionLecon": "Identifier les réserves, distinguer information rapportée et certitude, et adapter son registre.",
+      "ordreLecon": 11
+    },
+    {
+      "idLecon": 12,
+      "titreLecon": "Interpréter les implicites avec précision",
+      "niveauLecon": "C2",
+      "descriptionLecon": "Distinguer présupposés, engagements, portée des négations et limites d’une conclusion.",
+      "ordreLecon": 12
+    }
+  ],
+  "exercices": [
+    {
+      "idExo": 3,
+      "idLecon": 7,
+      "typeExo": "qcm",
+      "libelleExo": "Que signifie « Eskerrik asko » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Bonjour"
+          },
+          {
+            "id": "b",
+            "texte": "Merci"
+          },
+          {
+            "id": "c",
+            "texte": "À demain"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Eskerrik asko » permet de remercier quelqu’un.",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 4,
+      "idLecon": 7,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète la présentation à la première personne.",
+      "contenuExo": {
+        "phrase": "Ni Iker ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "naiz"
+          },
+          {
+            "id": "b",
+            "texte": "zara"
+          },
+          {
+            "id": "c",
+            "texte": "dira"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Ni » signifie « je ». Pour se présenter, on dit « Ni Iker naiz ».",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 5,
+      "idLecon": 7,
+      "typeExo": "dialogue",
+      "libelleExo": "Choisis la réponse qui commande de l’eau.",
+      "contenuExo": {
+        "situation": "Tu es au café et tu souhaites boire de l’eau.",
+        "replique": "Zer nahi duzu?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Kontua, mesedez."
+          },
+          {
+            "id": "b",
+            "texte": "Kafea, mesedez."
+          },
+          {
+            "id": "c",
+            "texte": "Ura, mesedez."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Ura » signifie « l’eau ». « Kontua » désigne ici l’addition et « kafea » le café.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 6,
+      "idLecon": 7,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque produit à sa traduction.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "ogia"
+          },
+          {
+            "id": "g2",
+            "texte": "esnea"
+          },
+          {
+            "id": "g3",
+            "texte": "sagarra"
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "la pomme"
+          },
+          {
+            "id": "d2",
+            "texte": "le pain"
+          },
+          {
+            "id": "d3",
+            "texte": "le lait"
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d2"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d1"
+          }
+        ]
+      },
+      "explicationExo": "« Ogia » signifie « le pain », « esnea » « le lait » et « sagarra » « la pomme ».",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 7,
+      "idLecon": 7,
+      "typeExo": "vrai_faux",
+      "libelleExo": "La traduction proposée est-elle correcte ?",
+      "contenuExo": {
+        "affirmation": "« Hiru sagar » signifie « trois pommes »."
+      },
+      "reponseExo": {
+        "valeur": true
+      },
+      "explicationExo": "« Hiru » est le nombre trois ; « sagar » désigne une pomme.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 8,
+      "idLecon": 7,
+      "typeExo": "ordre_mots",
+      "libelleExo": "Ordonne les étapes de cet échange : saluer, se présenter, puis prendre congé.",
+      "contenuExo": {
+        "mots": [
+          {
+            "id": "m1",
+            "texte": "Ni Ane naiz."
+          },
+          {
+            "id": "m2",
+            "texte": "Agur!"
+          },
+          {
+            "id": "m3",
+            "texte": "Kaixo!"
+          }
+        ]
+      },
+      "reponseExo": {
+        "ordre": [
+          "m3",
+          "m1",
+          "m2"
+        ]
+      },
+      "explicationExo": "On commence par « Kaixo! », puis on se présente avec « Ni Ane naiz. », avant de prendre congé avec « Agur! ». On ordonne ici les étapes de l’échange, pas les mots d’une phrase.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 9,
+      "idLecon": 7,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Quel jour le café est-il fermé ?",
+      "contenuExo": {
+        "texte": "Kaixo! Ni Maialen naiz. Kafetegi txiki bat dut Baionan. Goizean kafea eta ogia saltzen ditut. Astelehenetik larunbatera irekita dago kafetegia. Igandean itxita dago. Ongi etorri!",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Le lundi"
+          },
+          {
+            "id": "b",
+            "texte": "Le samedi"
+          },
+          {
+            "id": "c",
+            "texte": "Le dimanche"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Igandean itxita dago » indique que le café est fermé le dimanche.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 10,
+      "idLecon": 7,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle question demande le prix d’un objet ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Zenbat balio du?"
+          },
+          {
+            "id": "b",
+            "texte": "Non dago?"
+          },
+          {
+            "id": "c",
+            "texte": "Zer ordu da?"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Zenbat balio du? » demande combien coûte un objet. Les autres questions portent sur le lieu et sur l’heure.",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 11,
+      "idLecon": 7,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète la phrase avec la forme correspondant à « nous ».",
+      "contenuExo": {
+        "phrase": "Gu ikasleak ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "zarete"
+          },
+          {
+            "id": "b",
+            "texte": "gara"
+          },
+          {
+            "id": "c",
+            "texte": "da"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Gu » signifie « nous » et s’emploie ici avec « gara » : « Nous sommes élèves ».",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 12,
+      "idLecon": 7,
+      "typeExo": "dialogue",
+      "libelleExo": "Demande à ton interlocuteur de répéter.",
+      "contenuExo": {
+        "situation": "Tu n’as pas compris ce que le commerçant vient de dire.",
+        "replique": "Beste zerbait nahi duzu?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Barkatu, errepikatuko duzu, mesedez?"
+          },
+          {
+            "id": "b",
+            "texte": "Bai, bi sagar nahi ditut."
+          },
+          {
+            "id": "c",
+            "texte": "Ez, eskerrik asko."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "La première réponse demande poliment une répétition. Les deux autres répondent directement à la question sans signaler l’incompréhension.",
+      "ordreExo": 10
+    },
+    {
+      "idExo": 13,
+      "idLecon": 8,
+      "typeExo": "qcm",
+      "libelleExo": "Où se trouve le magasin dans « Denda bankuaren ondoan dago » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Derrière la banque"
+          },
+          {
+            "id": "b",
+            "texte": "À côté de la banque"
+          },
+          {
+            "id": "c",
+            "texte": "Loin de la banque"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Bankuaren ondoan » signifie « à côté de la banque ».",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 14,
+      "idLecon": 8,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète le récit d’un achat effectué hier.",
+      "contenuExo": {
+        "phrase": "Atzo liburu bat erosi ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "dut"
+          },
+          {
+            "id": "b",
+            "texte": "zait"
+          },
+          {
+            "id": "c",
+            "texte": "nuen"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Atzo » situe l’action hier. « Erosi nuen » est la forme passée attendue ici pour « j’ai acheté ».",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 15,
+      "idLecon": 8,
+      "typeExo": "dialogue",
+      "libelleExo": "Réponds en précisant que vous êtes deux.",
+      "contenuExo": {
+        "situation": "Tu entres au restaurant avec une amie.",
+        "replique": "Zenbat lagun zarete?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Bi lagun gara."
+          },
+          {
+            "id": "b",
+            "texte": "Bietan etorriko gara."
+          },
+          {
+            "id": "c",
+            "texte": "Bi kafe nahi ditugu."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Bi lagun gara » indique que vous êtes deux personnes. « Bietan » indique deux heures, et deux cafés ne précisent pas le nombre de convives.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 16,
+      "idLecon": 8,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque expression à sa traduction.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "joan-etorriko txartela"
+          },
+          {
+            "id": "g2",
+            "texte": "ordainagiria"
+          },
+          {
+            "id": "g3",
+            "texte": "aldatzeko gela"
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "la cabine d’essayage"
+          },
+          {
+            "id": "d2",
+            "texte": "le billet aller-retour"
+          },
+          {
+            "id": "d3",
+            "texte": "le reçu"
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d2"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d1"
+          }
+        ]
+      },
+      "explicationExo": "Les trois expressions désignent respectivement un billet aller-retour, un reçu et une cabine d’essayage.",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 17,
+      "idLecon": 8,
+      "typeExo": "vrai_faux",
+      "libelleExo": "L’affirmation correspond-elle à l’horaire annoncé ?",
+      "contenuExo": {
+        "affirmation": "Ordutegia: « Asteartean eta ostegunean bakarrik irekitzen dugu ». Beraz, astelehenean ere irekita dago denda."
+      },
+      "reponseExo": {
+        "valeur": false
+      },
+      "explicationExo": "« Bakarrik » signifie « seulement ». Le magasin ouvre le mardi et le jeudi, donc pas le lundi.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 18,
+      "idLecon": 8,
+      "typeExo": "ordre_mots",
+      "libelleExo": "Remets ces étapes dans l’ordre indiqué par les marqueurs temporels.",
+      "contenuExo": {
+        "mots": [
+          {
+            "id": "m1",
+            "texte": "Azkenik, etxera itzuli naiz."
+          },
+          {
+            "id": "m2",
+            "texte": "Lehenik, ogia aukeratu dut."
+          },
+          {
+            "id": "m3",
+            "texte": "Ondoren, ogia ordaindu dut."
+          }
+        ]
+      },
+      "reponseExo": {
+        "ordre": [
+          "m2",
+          "m3",
+          "m1"
+        ]
+      },
+      "explicationExo": "« Lehenik » annonce la première étape, « ondoren » la suivante et « azkenik » la dernière : choisir, payer, puis rentrer.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 19,
+      "idLecon": 8,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Où Ane et Jon doivent-ils se retrouver samedi ?",
+      "contenuExo": {
+        "texte": "Larunbatean azokara joango gara. Lehen, kafetegiaren aurrean elkartzen ginen, baina aste honetan kafetegia itxita dago. Horregatik, geltokiaren aurrean elkartuko gara, goizeko hamarretan. Ane autobusez etorriko da, eta Jon oinez. Ekarri poltsa bat, fruta eta barazkiak erosteko. Euria egiten badu, azokara joango gara hala ere, eraikin baten barruan dagoelako.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Devant le café"
+          },
+          {
+            "id": "b",
+            "texte": "À l’intérieur du marché"
+          },
+          {
+            "id": "c",
+            "texte": "Devant la gare"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "Le point de rencontre a changé : « geltokiaren aurrean » signifie « devant la gare ». Le café est fermé cette semaine.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 20,
+      "idLecon": 8,
+      "typeExo": "qcm",
+      "libelleExo": "Dans « Gaur euria ari du; horregatik, autobusez joango naiz », pourquoi la personne prend-elle le bus ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Parce qu’il pleut"
+          },
+          {
+            "id": "b",
+            "texte": "Parce que le bus est gratuit"
+          },
+          {
+            "id": "c",
+            "texte": "Parce qu’elle est en retard"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Euria ari du » signifie qu’il pleut. « Horregatik » relie cette cause au choix du bus.",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 21,
+      "idLecon": 8,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète la commande de deux sandwichs.",
+      "contenuExo": {
+        "phrase": "Bi ogitarteko nahi ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "dut"
+          },
+          {
+            "id": "b",
+            "texte": "ditut"
+          },
+          {
+            "id": "c",
+            "texte": "zara"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Bi ogitarteko » est un objet pluriel. À la première personne du singulier, on utilise ici « ditut ».",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 22,
+      "idLecon": 8,
+      "typeExo": "dialogue",
+      "libelleExo": "Demande une taille plus petite.",
+      "contenuExo": {
+        "situation": "Tu essaies un manteau, mais il est trop grand.",
+        "replique": "Nola duzu berokia?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Garestiegia da. Merkeagorik baduzue?"
+          },
+          {
+            "id": "b",
+            "texte": "Kolore hau ez zait gustatzen. Urdina baduzue?"
+          },
+          {
+            "id": "c",
+            "texte": "Handiegia da. Txikiagoa baduzue?"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Handiegia » signifie « trop grand » et « txikiagoa » « plus petit ». Les autres réponses concernent le prix ou la couleur.",
+      "ordreExo": 10
+    },
+    {
+      "idExo": 23,
+      "idLecon": 9,
+      "typeExo": "qcm",
+      "libelleExo": "Quel lien exprime « Autobusa galdu dudanez, oinez joango naiz » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Une condition encore incertaine"
+          },
+          {
+            "id": "b",
+            "texte": "Une opposition entre deux opinions"
+          },
+          {
+            "id": "c",
+            "texte": "La cause du déplacement à pied"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "La terminaison « -nez » présente ici une cause : la personne ira à pied parce qu’elle a raté le bus.",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 24,
+      "idLecon": 9,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète ce projet pour demain.",
+      "contenuExo": {
+        "phrase": "Bihar denbora badut, azokara ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "joango naiz"
+          },
+          {
+            "id": "b",
+            "texte": "joan nintzen"
+          },
+          {
+            "id": "c",
+            "texte": "joan zinen"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "Le projet concerne demain et dépend du temps disponible : « joango naiz » exprime ici « j’irai ». Les autres formes renvoient au passé.",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 25,
+      "idLecon": 9,
+      "typeExo": "dialogue",
+      "libelleExo": "Propose de reporter le rendez-vous à onze heures.",
+      "contenuExo": {
+        "situation": "Tu devais retrouver une amie à dix heures, mais tu es occupé jusqu’à onze heures.",
+        "replique": "Bihar hamarretan elkartuko gara?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Bai, hamarretan ondo datorkit."
+          },
+          {
+            "id": "b",
+            "texte": "Hamarretan ezin dut. Hamaiketan elkartuko gara?"
+          },
+          {
+            "id": "c",
+            "texte": "Bihar ezin dut egun osoan."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "La deuxième réponse refuse dix heures et propose onze heures, sans annuler toute la journée.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 26,
+      "idLecon": 9,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque phrase à la relation qu’elle exprime.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "Gaixorik nago; horregatik, etxean geratuko naiz."
+          },
+          {
+            "id": "g2",
+            "texte": "Kafea gustatzen zait, baina gaur tea hartuko dut."
+          },
+          {
+            "id": "g3",
+            "texte": "Lehenik, txartela erosi; ondoren, autobusera igo."
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "Une opposition"
+          },
+          {
+            "id": "d2",
+            "texte": "Une succession d’actions"
+          },
+          {
+            "id": "d3",
+            "texte": "Une conséquence"
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d1"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d2"
+          }
+        ]
+      },
+      "explicationExo": "« Horregatik » introduit une conséquence, « baina » une opposition et « lehenik / ondoren » une succession.",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 27,
+      "idLecon": 9,
+      "typeExo": "vrai_faux",
+      "libelleExo": "L’affirmation correspond-elle au récit ?",
+      "contenuExo": {
+        "affirmation": "« Euria egin arren, bisita gidatua egin genuen ». Beraz, bisita ez zen bertan behera geratu euriagatik."
+      },
+      "reponseExo": {
+        "valeur": true
+      },
+      "explicationExo": "« Euria egin arren » signifie « malgré la pluie ». La visite a bien eu lieu et n’a donc pas été annulée à cause de celle-ci.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 28,
+      "idLecon": 9,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle phrase rapporte correctement les paroles « Bihar itxita egongo gara » du commerçant ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Dendariak esan du bihar itxita egongo direla."
+          },
+          {
+            "id": "b",
+            "texte": "Dendariak esan du atzo itxita egon zirela."
+          },
+          {
+            "id": "c",
+            "texte": "Dendariak galdetu du bihar irekita egongo diren."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "La première phrase conserve l’annonce d’une fermeture pour demain et transforme les paroles en discours rapporté. Les autres changent le temps ou transforment l’annonce en question.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 29,
+      "idLecon": 9,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Qu’est-ce qui aide principalement Leire à prendre confiance ?",
+      "contenuExo": {
+        "texte": "Leire duela hiru hilabete hasi zen euskara ikasten. Hasieran, dendara sartzean, frantsesez egiten zuen beti, akatsak egiteko beldur zelako. Irakasleak helburu txiki bat proposatu zion: egunero galdera bat euskaraz egitea. Orain, ogia erosten duenean, prezioa galdetzen du eta dendaria agurtzen du. Dendariak badaki Leire ikasten ari dela, eta poliki erantzuten dio. Hitz bat ulertzen ez badu, beste modu batean azaltzeko eskatzen dio Leirek. Oraindik ez ditu elkarrizketa luzeak erraz jarraitzen, baina gero eta lasaiago hitz egiten du. Larunbatean lagun batekin azokara joango da, beste saltzaile batzuekin ere praktikatzeko.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Éviter les commerces tant qu’elle fait des erreurs"
+          },
+          {
+            "id": "b",
+            "texte": "Pratiquer de petits échanges avec un interlocuteur patient"
+          },
+          {
+            "id": "c",
+            "texte": "Mémoriser une longue conversation avant chaque achat"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "Leire pratique une question quotidienne, reçoit des réponses lentes et demande des reformulations. Le texte ne dit pas qu’elle attend de parler parfaitement ou mémorise un dialogue entier.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 30,
+      "idLecon": 9,
+      "typeExo": "qcm",
+      "libelleExo": "Dans « Poltsa bat ekarri dut, erosketak eramateko », à quoi sert le sac ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "À emballer un cadeau déjà offert"
+          },
+          {
+            "id": "b",
+            "texte": "À éviter de faire les courses"
+          },
+          {
+            "id": "c",
+            "texte": "À transporter les achats"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Erosketak eramateko » exprime le but : transporter les achats.",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 31,
+      "idLecon": 9,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Le commerçant vient de me donner le reçu. Complète la phrase.",
+      "contenuExo": {
+        "phrase": "Dendariak ordainagiria eman ___.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "diot"
+          },
+          {
+            "id": "b",
+            "texte": "dit"
+          },
+          {
+            "id": "c",
+            "texte": "dio"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Eman dit » signifie ici « il ou elle me l’a donné ». Le destinataire est « moi » ; « dio » désignerait une autre personne.",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 32,
+      "idLecon": 9,
+      "typeExo": "dialogue",
+      "libelleExo": "Préviens de ton retard en proposant une solution.",
+      "contenuExo": {
+        "situation": "Ton bus est en retard. Tu arriveras vers 18 h 15 au lieu de 18 h.",
+        "replique": "Seietan hemen egongo zara?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Autobusa atzeratu da. Sei eta laurdenetan iritsiko naiz; itxaron dezakezu?"
+          },
+          {
+            "id": "b",
+            "texte": "Bai, seietan iritsiko naiz, arazorik gabe."
+          },
+          {
+            "id": "c",
+            "texte": "Ez naiz joango, gaur ez baitut zurekin elkartu nahi."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "La première réponse explique le retard, donne une nouvelle heure et demande si l’autre personne peut attendre.",
+      "ordreExo": 10
+    },
+    {
+      "idExo": 33,
+      "idLecon": 10,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle reformulation conserve le sens de « Prezioa igo den arren, bezeroek hemen erosten jarraitzen dute » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Prezioa igo da; hala ere, bezeroek hemen erosten dute oraindik."
+          },
+          {
+            "id": "b",
+            "texte": "Bezeroek hemen erosten dute prezioa jaitsi delako."
+          },
+          {
+            "id": "c",
+            "texte": "Prezioa igo bada, bezeroek ez dute hemen erosiko."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« -en arren » exprime une concession : la hausse du prix n’empêche pas les clients de continuer à acheter ici.",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 34,
+      "idLecon": 10,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète avec une expression qui ajoute un avantage.",
+      "contenuExo": {
+        "phrase": "Denda honek, bertako produktuak saltzeaz ___, etxera eramateko zerbitzua ere eskaintzen du.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "ordez"
+          },
+          {
+            "id": "b",
+            "texte": "gain"
+          },
+          {
+            "id": "c",
+            "texte": "gero"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Saltzeaz gain » signifie « en plus de vendre ». La phrase additionne la vente de produits locaux et le service de livraison.",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 35,
+      "idLecon": 10,
+      "typeExo": "dialogue",
+      "libelleExo": "Demande un remboursement en rappelant les conditions applicables.",
+      "contenuExo": {
+        "situation": "La boutique accepte le remboursement sous sept jours si le produit est intact et accompagné du reçu. Tu l’as acheté hier, il est intact et tu as le reçu.",
+        "replique": "Zertan lagun zaitzaket?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Produktua duela hilabete erosi nuen, baina berdin zait zuen epea."
+          },
+          {
+            "id": "b",
+            "texte": "Ez daukat ordainagiririk, baina dirua itzultzera behartuta zaudete."
+          },
+          {
+            "id": "c",
+            "texte": "Atzo erosi nuen, erabili gabe dago eta ordainagiria ekarri dut. Dirua itzuliko didazue?"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "La troisième réponse expose les trois conditions remplies et formule la demande. Les autres réponses contredisent la situation.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 36,
+      "idLecon": 10,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque phrase à sa fonction dans un argument.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "Batetik, merkeagoa da; bestetik, etxetik gertu dago."
+          },
+          {
+            "id": "g2",
+            "texte": "Hala ere, ordutegia ez da guztientzat egokia."
+          },
+          {
+            "id": "g3",
+            "texte": "Laburbilduz, abantailak eta mugak kontuan hartu behar dira."
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "Laburpena egitea"
+          },
+          {
+            "id": "d2",
+            "texte": "Bi arrazoi aurkeztea"
+          },
+          {
+            "id": "d3",
+            "texte": "Aurreko ideiari muga jartzea"
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d2"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d1"
+          }
+        ]
+      },
+      "explicationExo": "« Batetik / bestetik » organise deux raisons, « hala ere » apporte une réserve et « laburbilduz » annonce une synthèse.",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 37,
+      "idLecon": 10,
+      "typeExo": "vrai_faux",
+      "libelleExo": "L’interprétation découle-t-elle de la phrase ?",
+      "contenuExo": {
+        "affirmation": "« Bezero guztiek ez dute txartelarekin ordaintzen » esateak bezero bakar batek ere ez duela txartelik erabiltzen esan nahi du."
+      },
+      "reponseExo": {
+        "valeur": false
+      },
+      "explicationExo": "« Pas tous » ne signifie pas « aucun ». La phrase nie que tous les clients paient par carte, sans affirmer que personne ne le fait.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 38,
+      "idLecon": 10,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Quelle réponse l’association apporte-t-elle aux difficultés des débutants ?",
+      "contenuExo": {
+        "texte": "Auzoko elkarteak ostegunero elkarrizketa saioak antolatzen ditu kafetegi batean. Hasieran, parte-hartzaileek nahi zuten gaiaz hitz egiten zuten, baina hasiberri batzuek zailtasunak zituzten elkarrizketari jarraitzeko. Arduradunek ez zuten taldea mailaren arabera banatu nahi, esperientzia desberdineko pertsonak elkarrekin aritzea baliagarria iruditzen zitzaielako. Horren ordez, saio bakoitzaren hasieran gai bat aurkeztea eta hitz lagungarri batzuk mahai gainean jartzea erabaki zuten. Gainera, txandak errespetatzeko eta zalantzak lasai galdetzeko eskatu zuten. Hilabete geroago, hasiberriek errazago parte hartzen zutela esan zuten. Hala ere, neurriak ez zuen arazo guztiak konpondu: zenbaitek oraindik azkarregi hitz egiten zuen. Hurrengo saioetan, moderatzaile batek erritmoa zainduko du. Helburua ez da elkarrizketa erabat kontrolatzea, baizik eta denek hitza hartzeko aukera izatea, euren maila edozein dela ere.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Saioak maila aurreratukoentzat soilik uztea."
+          },
+          {
+            "id": "b",
+            "texte": "Laguntza eta hitz egiteko txandak antolatzea, taldea banatu gabe."
+          },
+          {
+            "id": "c",
+            "texte": "Elkarrizketa guztiak buruz ikasteko testu bihurtzea."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "L’association conserve le groupe mixte et ajoute des thèmes, du vocabulaire, des tours de parole puis une modération du rythme. Elle ne réserve pas les séances aux personnes avancées.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 39,
+      "idLecon": 10,
+      "typeExo": "qcm",
+      "libelleExo": "Que signifie « Aldez aurretik erreserbatu ezean, ezin dugu mahaia bermatu » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "La réservation garantit que le restaurant sera vide."
+          },
+          {
+            "id": "b",
+            "texte": "Il est interdit de réserver à l’avance."
+          },
+          {
+            "id": "c",
+            "texte": "Sans réservation préalable, la disponibilité d’une table n’est pas garantie."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Erreserbatu ezean » signifie « si vous ne réservez pas ». La phrase ne dit pas qu’il est toujours impossible d’obtenir une table sans réservation.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 40,
+      "idLecon": 10,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète la proposition qui précise de quel livre il s’agit.",
+      "contenuExo": {
+        "phrase": "Atzo erosi ___ liburua euskaraz dago.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "nuen"
+          },
+          {
+            "id": "b",
+            "texte": "nuela"
+          },
+          {
+            "id": "c",
+            "texte": "nuenez"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Atzo erosi nuen liburua » signifie « le livre que j’ai acheté hier ». La proposition relative précède le nom « liburua ».",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 41,
+      "idLecon": 10,
+      "typeExo": "dialogue",
+      "libelleExo": "Exprime une réserve tout en proposant un compromis.",
+      "contenuExo": {
+        "situation": "Ton groupe souhaite commencer les rencontres à 17 h. Plusieurs personnes travaillent jusqu’à 18 h.",
+        "replique": "Hemendik aurrera bostetan hasiko gara. Ados?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Ados, ordutegi hori guztientzat ezin hobea da."
+          },
+          {
+            "id": "b",
+            "texte": "Ulertzen dut proposamena, baina batzuek seietara arte egiten dute lan. Sei eta erdietan hastea aztertuko dugu?"
+          },
+          {
+            "id": "c",
+            "texte": "Ez dut proposamena entzun nahi; ez dago eztabaidatzeko ezer."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "La deuxième réponse reconnaît la proposition, explique sa limite et propose une heure qui tient compte des personnes concernées.",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 42,
+      "idLecon": 10,
+      "typeExo": "qcm",
+      "libelleExo": "Dans « Denda berria ez da merkeena; nolanahi ere, arreta ona eskaintzen du », quel rôle joue « nolanahi ere » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Il prouve que le magasin est finalement le moins cher."
+          },
+          {
+            "id": "b",
+            "texte": "Il explique pourquoi les prix ont baissé."
+          },
+          {
+            "id": "c",
+            "texte": "Il présente un aspect positif qui reste valable malgré la réserve sur les prix."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Nolanahi ere » signifie ici « quoi qu’il en soit ». La qualité de l’accueil est mise en avant sans annuler la remarque sur les prix.",
+      "ordreExo": 10
+    },
+    {
+      "idExo": 43,
+      "idLecon": 11,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle reformulation respecte la prudence de « Baliteke ordutegi berriak parte-hartzea erraztea; oraingoz, ordea, ez dugu hori baieztatzeko adina datu » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Ordutegi berriak parte-hartzea handitu duela frogatuta dago."
+          },
+          {
+            "id": "b",
+            "texte": "Ordutegi berria lagungarria izan daiteke, baina oraindik ezin dugu hori ziurtatu."
+          },
+          {
+            "id": "c",
+            "texte": "Ordutegi berriak ez du inolako eraginik izango."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "Le texte envisage un effet favorable tout en signalant que les données ne suffisent pas encore à l’affirmer. Il n’exclut pas cet effet et ne le présente pas comme prouvé.",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 44,
+      "idLecon": 11,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Le locuteur rapporte une information entendue, sans la présenter comme une déduction personnelle. Choisis la particule adaptée.",
+      "contenuExo": {
+        "phrase": "Dendari batek esan dit: datorren astean azoka berria irekiko ___ dute.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "bide"
+          },
+          {
+            "id": "b",
+            "texte": "ote"
+          },
+          {
+            "id": "c",
+            "texte": "omen"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Omen » marque ici une information rapportée. Il indique une source extérieure, sans signifier à lui seul que le locuteur juge l’information fausse ou douteuse.",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 45,
+      "idLecon": 11,
+      "typeExo": "dialogue",
+      "libelleExo": "Choisis une réponse formelle qui accueille l’idée sans promettre son adoption.",
+      "contenuExo": {
+        "situation": "Une commerçante propose de prolonger une expérimentation. Le bilan n’a pas encore été examiné.",
+        "replique": "Proba beste hiru hilabetez luzatzea proposatzen dizuegu.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Eskerrik asko proposamenagatik. Emaitzak aztertu ondoren erantzungo dizuegu; oraingoz, ezin dugu luzapena baieztatu."
+          },
+          {
+            "id": "b",
+            "texte": "Bai, luzapena erabakita dago, emaitzak aztertu ez baditugu ere."
+          },
+          {
+            "id": "c",
+            "texte": "Ez dugu proposamena irakurriko, ez baitu inolako interesik."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "La première réponse accuse réception, annonce l’examen des résultats et maintient clairement la décision ouverte.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 46,
+      "idLecon": 11,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque formulation à la nuance qu’elle introduit.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "Datu hauek ikusita, litekeena da neurriak lagundu izana."
+          },
+          {
+            "id": "g2",
+            "texte": "Neurria onuragarria izan da, nahiz eta ez dituen arazo guztiak konpondu."
+          },
+          {
+            "id": "g3",
+            "texte": "Horrek ez du esan nahi emaitza bera beste auzoetan ere lortuko denik."
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "Ondorioa beste egoeretara zabaltzeari muga jartzea."
+          },
+          {
+            "id": "d2",
+            "texte": "Onura aitortzea, muga bat ere onartuta."
+          },
+          {
+            "id": "d3",
+            "texte": "Ebidentzian oinarritutako aukera bat planteatzea."
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d2"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d1"
+          }
+        ]
+      },
+      "explicationExo": "La première formulation avance une hypothèse appuyée sur des données ; la deuxième reconnaît une limite ; la troisième empêche une généralisation injustifiée.",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 47,
+      "idLecon": 11,
+      "typeExo": "vrai_faux",
+      "libelleExo": "L’affirmation interprète-t-elle correctement l’annonce ?",
+      "contenuExo": {
+        "affirmation": "« Ez da baztertzen zerbitzua larunbatetara zabaltzea ». Horrek esan nahi du datorren larunbatetik aurrera zerbitzua ziur eskainiko dela."
+      },
+      "reponseExo": {
+        "valeur": false
+      },
+      "explicationExo": "« Ez da baztertzen » laisse une possibilité ouverte. Cela ne constitue ni une décision ferme ni l’annonce d’une date de démarrage.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 48,
+      "idLecon": 11,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Quelle conclusion rend le mieux compte de la portée du bilan ?",
+      "contenuExo": {
+        "texte": "Herriko merkatarien elkarteak euskarazko harrera sustatzeko proba bat egin du hamabi dendatan. Hiru hilabetez, langileek bezeroei euskaraz egin diete lehen agurra, eta nahi izan duten bezeroek hizkuntza horretan jarraitu dute. Amaieran, galdetegi bat banatu dute. Erantzun dutenen gehiengoak esperientzia atsegina izan dela esan du; batzuek, ordea, azaldu dute elkarrizketa luzeetan beste hizkuntza batera jo dutela. Elkarteak emaitzak baikortasunez hartu ditu, baina txostenean bi muga nabarmendu ditu. Batetik, galdetegia borondatez bete dute bezeroek, eta ez dakite erantzun ez dutenek zer iritzi duten. Bestetik, ez dute probaren aurreko erabilera neurtu; hortaz, ezin dute ziurtatu euskarazko elkarrizketak zenbat ugaritu diren. Hala ere, langileek adierazi dute lehen agurra euskaraz egiteak elkarrizketa hasteko zalantza gutxitu diela. Datorren aldian, behaketa sistematikoa eta elkarrizketa laburrak uztartu nahi dituzte, datu gehiago biltzeko. Helburua ez da emaitza onak zalantzan jartzea, baizik eta ondorioak ebidentziaren neurrira egokitzea. Izan ere, ekimen bat harrera onez hartzea eta eguneroko hizkuntza erabilera aldatzea ez dira gauza bera. Bereizketa hori argitzea ezinbestekotzat jo dute proba beste denda batzuetara zabaldu aurretik.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Erantzunak baikorrak dira, baina ez dute erabileraren igoera neurtua frogatzen."
+          },
+          {
+            "id": "b",
+            "texte": "Galdetegiak frogatu du bezero guztiek euskaraz hitz egiten dutela orain."
+          },
+          {
+            "id": "c",
+            "texte": "Hasierako neurketarik ez dagoenez, langileen esperientziek ez dute inolako baliorik."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "Le bilan signale une réception favorable, mais l’absence de mesure initiale et le caractère volontaire des réponses limitent les conclusions. Cela ne rend pas les témoignages inutiles.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 49,
+      "idLecon": 11,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle lecture respecte « Saltzaileek ez ezik, bezeroek ere proposamena babestu dute » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Saltzaileek proposamena babestu dute, baina bezeroek ez."
+          },
+          {
+            "id": "b",
+            "texte": "Saltzaileek eta bezeroek proposamena babestu dute."
+          },
+          {
+            "id": "c",
+            "texte": "Bezeroek proposamena babestu dute, saltzaileak izan ezik."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Ez ezik ... ere » ajoute un deuxième groupe au premier : vendeurs et clients ont soutenu la proposition.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 50,
+      "idLecon": 11,
+      "typeExo": "phrase_trou",
+      "libelleExo": "L’accord dépend d’une vérification préalable. Complète avec la conjonction conditionnelle.",
+      "contenuExo": {
+        "phrase": "Proposamena onartuko dugu, ___ gastuak aurrekontuaren barruan daudela egiaztatzen badugu.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "nahiz eta"
+          },
+          {
+            "id": "b",
+            "texte": "izan ere"
+          },
+          {
+            "id": "c",
+            "texte": "baldin eta"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "« Baldin eta ... badugu » pose la condition : l’acceptation dépend de la vérification des dépenses. La phrase ne présente pas cette vérification comme déjà effectuée.",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 51,
+      "idLecon": 11,
+      "typeExo": "dialogue",
+      "libelleExo": "Demande une clarification sans attribuer à l’autre une opinion qu’il n’a pas exprimée.",
+      "contenuExo": {
+        "situation": "Le commerçant évalue une expérience et distingue l’intérêt du projet de ses conditions pratiques.",
+        "replique": "Ideia interesgarria da; ez dut, ordea, oraingo ordutegiarekin bideragarria ikusten.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Beraz, euskararen aurka zaude eta ez duzu ezer egin nahi."
+          },
+          {
+            "id": "b",
+            "texte": "Ordutegia da zure kezka nagusia? Zer aldaketak egingo luke proposamena bideragarriago?"
+          },
+          {
+            "id": "c",
+            "texte": "Ados, esan duzu egungo ordutegia guztiz egokia dela."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "La deuxième réponse vérifie l’interprétation et invite à préciser une amélioration possible. Les autres attribuent au commerçant une position contraire à ses paroles.",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 52,
+      "idLecon": 11,
+      "typeExo": "qcm",
+      "libelleExo": "Quel effet produit la phrase finale dans ce contexte : « Gaur ordutegia aldatuko zutela jakinarazi digute, bezeroak atean zain zeudenean. Garaiz abisatzea deitzen diote horri, antza » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "La personne félicite sincèrement l’équipe pour son anticipation."
+          },
+          {
+            "id": "b",
+            "texte": "La personne demande seulement la définition du mot ordutegi."
+          },
+          {
+            "id": "c",
+            "texte": "La personne critique ironiquement le caractère tardif de l’annonce."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "Le décalage entre les clients déjà devant la porte et « prévenir à temps » produit une critique ironique. « Antza » renforce ici la prise de distance du locuteur.",
+      "ordreExo": 10
+    },
+    {
+      "idExo": 53,
+      "idLecon": 12,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle conclusion est autorisée par « Ez da nahikoa kartela euskaraz jartzea harrera euskaraz bermatzeko; horrek ez du esan nahi kartela jartzeak ezertarako balio ez duenik » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Kartela lagungarria izan daiteke, baina ez du bere kabuz harrera bermatzen."
+          },
+          {
+            "id": "b",
+            "texte": "Kartela jartzea alferrikakoa dela dio testuak, beste neurririk egon edo ez."
+          },
+          {
+            "id": "c",
+            "texte": "Kartela jarrita, euskarazko harrera bermatuta geratzen da."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "Le texte refuse une condition suffisante, pas toute utilité du panneau. La seconde partie empêche justement de conclure que le panneau ne sert à rien.",
+      "ordreExo": 1
+    },
+    {
+      "idExo": 54,
+      "idLecon": 12,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Complète pour maintenir l’objection même en admettant l’argument précédent.",
+      "contenuExo": {
+        "phrase": "Onar dezagun neurriak ikusgarritasuna handitu duela. Hori onartuta ___, erabileran zer eragin izan duen argitu behar da.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "soilik"
+          },
+          {
+            "id": "b",
+            "texte": "ere"
+          },
+          {
+            "id": "c",
+            "texte": "arte"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "« Hori onartuta ere » signifie « même en admettant cela ». La hausse de visibilité ne dispense pas de vérifier l’effet sur l’usage.",
+      "ordreExo": 2
+    },
+    {
+      "idExo": 55,
+      "idLecon": 12,
+      "typeExo": "dialogue",
+      "libelleExo": "Réponds sans accepter la présupposition contestée, tout en restant disponible pour l’examen des faits.",
+      "contenuExo": {
+        "situation": "Dans cet échange, aucune enquête n’a établi que l’équipe a caché des informations.",
+        "replique": "Noiz onartuko duzue bezeroei informazioa ezkutatu zenietela?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Bihar onartuko dugu, baina gaur ezin dugu esan."
+          },
+          {
+            "id": "b",
+            "texte": "Ez dugu galderarik onartzen, eta ez dugu gertatutakoa aztertuko."
+          },
+          {
+            "id": "c",
+            "texte": "Galderak frogatu gabeko zerbait aurresuposatzen du: informazioa ezkutatu genuela. Gertatutakoa aztertzeko prest gaude."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "La question présuppose une dissimulation. La troisième réponse conteste explicitement ce présupposé sans refuser l’examen des faits ; elle ne prétend pas non plus prouver le contraire.",
+      "ordreExo": 3
+    },
+    {
+      "idExo": 56,
+      "idLecon": 12,
+      "typeExo": "association",
+      "libelleExo": "Associe chaque énoncé à sa portée exacte, sans renforcer l’engagement du locuteur.",
+      "contenuExo": {
+        "gauche": [
+          {
+            "id": "g1",
+            "texte": "Neurria lagungarria izan daitekeela onartu du, ez ezinbestekoa dela."
+          },
+          {
+            "id": "g2",
+            "texte": "Neurria onartu izanak ez du esan nahi haren alderdi guztiak babesten dituenik."
+          },
+          {
+            "id": "g3",
+            "texte": "Neurria ez dela baztertu adierazi du; ez du esan onartu denik."
+          }
+        ],
+        "droite": [
+          {
+            "id": "d1",
+            "texte": "Aukera zabalik dago, baina ez dago aldeko erabaki baieztaturik."
+          },
+          {
+            "id": "d2",
+            "texte": "Baliagarritasuna onartu da, ez beharrezkotasuna."
+          },
+          {
+            "id": "d3",
+            "texte": "Erabaki orokorra eta xehetasun guztiekiko adostasuna bereizten dira."
+          }
+        ]
+      },
+      "reponseExo": {
+        "paires": [
+          {
+            "gaucheId": "g1",
+            "droiteId": "d2"
+          },
+          {
+            "gaucheId": "g2",
+            "droiteId": "d3"
+          },
+          {
+            "gaucheId": "g3",
+            "droiteId": "d1"
+          }
+        ]
+      },
+      "explicationExo": "Les distinctions portent sur utilité et nécessité, accord global et approbation de chaque détail, puis possibilité maintenue et décision effective. Aucune ne permet de renforcer la position exprimée.",
+      "ordreExo": 4
+    },
+    {
+      "idExo": 57,
+      "idLecon": 12,
+      "typeExo": "vrai_faux",
+      "libelleExo": "L’inférence proposée est-elle justifiée ?",
+      "contenuExo": {
+        "affirmation": "« Ez dut ukatzen neurriak zenbait bezerori lagundu dienik; zalantzan jartzen dudana da denentzat egokia izatea ». Beraz, hizlariak ukatu egiten du neurriak inori lagundu dionik."
+      },
+      "reponseExo": {
+        "valeur": false
+      },
+      "explicationExo": "Le locuteur ne nie pas l’aide apportée à certains clients. Sa réserve porte sur l’adéquation pour tout le monde : la négation proposée inverse la portée de son propos.",
+      "ordreExo": 5
+    },
+    {
+      "idExo": 58,
+      "idLecon": 12,
+      "typeExo": "comprehension_ecrite",
+      "libelleExo": "Quelle interprétation distingue correctement le constat, sa limite et la décision envisagée ?",
+      "contenuExo": {
+        "texte": "Kultur etxeko arduradunek jakinarazi dute euskarazko arreta eskaintzeko protokolo berriak ez duela kexarik eragin lehen bi hilabeteetan. Oharrean, ordea, berehala zehaztu dute kexarik jaso ez izana ezin dela erabiltzaile guztien gogobetetasunaren frogatzat hartu: baliteke deserosotasuna sentitu duten batzuek erreklamaziorik ez aurkeztea. Zehaztapen horrek eztabaida piztu du batzordean. Kide batek uste du halako oharrek alferrik ahultzen dutela ekimenaren irudia; beste batek, aldiz, gardentasunak konfiantza sendotzen duela erantzun dio. Txostenaren egileak argitu du ez duela porrotik iradoki nahi. Haren ustez, emaitza bat ez puztea ez da emaitza hori gutxiestea. Horregatik, protokoloa behin betiko ezarri aurretik, arreta jaso dutenen lagin bati iritzia eskatzea proposatu du, bai euskaraz jarraitu dutenei, bai beste hizkuntza bat aukeratu dutenei. Proposamenak ez du aldez aurretik ezartzen zein erantzun espero den; jasotako iritziek erakutsiko dute zer mantendu eta zer egokitu. Batzordeak datuak biltzea onartu du, baina protokoloa behin betiko ezartzeari buruzko erabakia hurrengo bilerara atzeratu du. Azken ohar horrek bereizketa bat gordetzen du: ebaluazioari ekiteko adostasuna ez da ebaluatu beharreko neurriaren behin betiko onespena.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Kexarik ezak gogobetetasun osoa frogatzen du, eta batzordeak protokoloa behin betiko onartu du."
+          },
+          {
+            "id": "b",
+            "texte": "Kexarik ezak ez du gogobetetasun osoa frogatzen; datuak biltzea onartu da, ez protokoloa behin betiko ezartzea."
+          },
+          {
+            "id": "c",
+            "texte": "Egileak porrota egiaztatutzat jo du, eta batzordeak protokoloa bertan behera uztea erabaki du."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "L’absence de plaintes est un constat limité, pas la preuve d’une satisfaction universelle. La décision concerne la collecte d’avis ; l’adoption définitive est reportée, sans constat de faillite ni abandon.",
+      "ordreExo": 6
+    },
+    {
+      "idExo": 59,
+      "idLecon": 12,
+      "typeExo": "qcm",
+      "libelleExo": "Dans une discussion formelle, quelle reformulation respecte le degré d’engagement de « Ez litzateke zentzugabea izango proba luzatzea, betiere kostua mugatuta » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Proba luzatzea nahitaezkoa da, kostua edozein dela ere."
+          },
+          {
+            "id": "b",
+            "texte": "Proba luzatzea zentzugabekeria da, kostua txikia izan arren."
+          },
+          {
+            "id": "c",
+            "texte": "Proba luzatzea arrazoizko aukera izan liteke, kostuari muga jarrita."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "La formulation négative atténuée présente une possibilité raisonnable assortie d’une condition. Elle ne constitue ni une obligation ni un rejet du prolongement.",
+      "ordreExo": 7
+    },
+    {
+      "idExo": 60,
+      "idLecon": 12,
+      "typeExo": "phrase_trou",
+      "libelleExo": "Attribue explicitement l’information au rapport, sans exprimer une cause ou une concession.",
+      "contenuExo": {
+        "phrase": "Txostenak ___, hiru dendak soilik eskaini zuten zerbitzua proba osoan; datua oraindik egiaztatu behar dugu.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "dioenez"
+          },
+          {
+            "id": "b",
+            "texte": "dioelako"
+          },
+          {
+            "id": "c",
+            "texte": "dioen arren"
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "a"
+      },
+      "explicationExo": "« Txostenak dioenez » attribue l’information au rapport. La suite maintient la nécessité d’une vérification ; « dioelako » exprimerait une cause et « dioen arren » une concession.",
+      "ordreExo": 8
+    },
+    {
+      "idExo": 61,
+      "idLecon": 12,
+      "typeExo": "dialogue",
+      "libelleExo": "Corrige précisément la reformulation excessive de tes propos, sans nier ce que tu as annoncé.",
+      "contenuExo": {
+        "situation": "Tu as annoncé un examen du dossier avant vendredi, sans engagement sur la date de décision.",
+        "replique": "Beraz, ostiralerako eskaera onartuko duzuela agindu duzue.",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Ez dugu inoiz esan eskaera aztertuko dugunik."
+          },
+          {
+            "id": "b",
+            "texte": "Ez dugu onarpena agindu: ostirala baino lehen eskaera aztertuko dugula esan dugu. Erabakiaren data ez dago zehaztuta."
+          },
+          {
+            "id": "c",
+            "texte": "Bai, aztertzea eta onartzea gauza bera dira kasu honetan."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "b"
+      },
+      "explicationExo": "La deuxième réponse maintient l’engagement d’examen avant vendredi tout en refusant de le transformer en promesse d’acceptation ou en date de décision.",
+      "ordreExo": 9
+    },
+    {
+      "idExo": 62,
+      "idLecon": 12,
+      "typeExo": "qcm",
+      "libelleExo": "Quelle lecture respecte la restriction dans « Ekimenak harrera ona izan duela diote elkarrizketatutako merkatariek; baieztapen hori haien esperientziari dagokio, eta ez da herritar guztien iritziaren neurketa » ?",
+      "contenuExo": {
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Merkatarien testigantzak baliogabetzat jotzen dira, herritar guztiei galdetu ez zaielako."
+          },
+          {
+            "id": "b",
+            "texte": "Harrera ona herritar guztien artean egiaztatu da, merkatariek hala esan dutelako."
+          },
+          {
+            "id": "c",
+            "texte": "Testigantzek elkarrizketatutako merkatarien ikuspegia jasotzen dute, herritar guztiena ordezkatu gabe."
+          }
+        ]
+      },
+      "reponseExo": {
+        "choixId": "c"
+      },
+      "explicationExo": "Le passage reconnaît une valeur aux témoignages tout en limitant leur représentativité. Il ne les annule pas et ne les transforme pas en mesure de l’opinion de tous les habitants.",
+      "ordreExo": 10
+    }
+  ]
+}

@@ -68,3 +68,7 @@ DerivedData/
 .env.*
 !.env.example
 /serveur/configuration/base_de_donnees.php
+
+# Cache Python
+__pycache__/
+*.py[cod]
