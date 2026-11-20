@@ -7,6 +7,12 @@ Application iOS d’apprentissage du basque, API PHP et scripts MariaDB.
 - `database/` : schéma SQL et leçons/exercices. Voir [les instructions SQL](database/README.md).
 - [Configurer la connexion Google](CONNEXION_GOOGLE.md) : clients OAuth, HTTPS, migration SQL et essais.
 
+## Architecture de l’application
+
+L’application suit MVVM : vues SwiftUI, ViewModels observables, modèles et règles métier, services de stockage et de réseau. Voir [le guide de l’architecture](ARCHITECTURE_MVVM.md).
+
+Vérifications métier et ViewModels sur macOS : `bash Tests/verifier-mvvm.sh`.
+
 ## Vérifier le backend localement
 
 PHP 8.1 ou supérieur :
@@ -20,3 +26,8 @@ Exemple : `http://127.0.0.1:8000/index.php?route=lecons`.
 En mode `bdd`, configurer la connexion MariaDB dans `/etc/mintza/base_de_donnees.php` ou définir `MINTZA_CONFIGURATION_BDD` vers un fichier de configuration local.
 
 Le dépôt contient le code et les scripts SQL. Il ne synchronise pas automatiquement les données MariaDB ni le déploiement sur la VM. Les identifiants SQL ne doivent pas être ajoutés à Git.
+
+## Leçons et positionnement
+
+Le catalogue comprend 5 leçons par niveau (A1–C2), soit 30 leçons et 204 exercices publiés. Les anciennes leçons de découverte sont archivées. Les nouveaux comptes passent un test adaptatif de 4 à 48 questions, tirées dans une banque indépendante de 72 items. Le palier étayé à l’écrit est distingué du niveau de départ conseillé. La tentative interrompue se reprend sur le même appareil. Le résultat indicatif reste local et réévaluable depuis le profil. Voir [les règles, sources CECRL/HEOC et limites du positionnement](POSITIONNEMENT.md). Voir [les données et la migration](database/README.md).
+

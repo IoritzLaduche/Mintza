@@ -1,0 +1,2393 @@
+{
+  "version": "2026-11-20-adaptatif-v2",
+  "sources": [
+    {
+      "id": "CECRL-2020-lecture",
+      "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "pages": "54–60, 132, 140–141"
+    },
+    {
+      "id": "HEOC-2021",
+      "url": "https://www.habe.euskadi.eus/contenidos/informacion/curriculuma/eu_9716/adjuntos/HEOC-2021-DIGITALA.pdf",
+      "pages": "A1 85–106; A2 107–134; B1 135–168; B2 169–206; C1 207–248; C2 249–276"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pos2-A1-information-1",
+      "niveau": "A1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Repérer une information explicite dans une annonce courte.",
+      "texte": "Kultur etxea. Astelehenetik ostiralera: 10:00–18:00. Larunbatean: 10:00–13:00. Igandean: itxita.",
+      "enonce": "Zein egunetan dago kultur etxea itxita?",
+      "enonceFrancais": "Quel jour le centre culturel est-il fermé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ostiralean."
+        },
+        {
+          "id": "b",
+          "texte": "Larunbatean."
+        },
+        {
+          "id": "c",
+          "texte": "Igandean."
+        },
+        {
+          "id": "d",
+          "texte": "Astelehenean."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Igandean itxita annonce la fermeture le dimanche.",
+      "explicationBasque": "Igandean itxita dagoela dio iragarkiak.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-information-2",
+      "niveau": "A1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Repérer une information explicite dans une annonce courte.",
+      "texte": "Kultur etxea. Astelehenetik ostiralera: 10:00–18:00. Larunbatean: 10:00–13:00. Igandean: itxita.",
+      "enonce": "Larunbatean, zein ordutan ixten da?",
+      "enonceFrancais": "À quelle heure ferme-t-il le samedi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "20:00etan."
+        },
+        {
+          "id": "b",
+          "texte": "18:00etan."
+        },
+        {
+          "id": "c",
+          "texte": "13:00etan."
+        },
+        {
+          "id": "d",
+          "texte": "10:00etan."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "L’horaire du samedi se termine à 13:00.",
+      "explicationBasque": "Larunbateko ordutegia 13:00etan amaitzen da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-information-3",
+      "niveau": "A1",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Repérer une information explicite dans une annonce courte.",
+      "texte": "Kaixo, June! Ni geltokian nago. Liburua poltsan daukat. Arratsaldeko bostetan liburutegian elkartuko gara. Mikel.",
+      "enonce": "Non elkartuko dira June eta Mikel?",
+      "enonceFrancais": "Où June et Mikel vont-ils se retrouver ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Geltokian."
+        },
+        {
+          "id": "b",
+          "texte": "Etxean."
+        },
+        {
+          "id": "c",
+          "texte": "Liburutegian."
+        },
+        {
+          "id": "d",
+          "texte": "Kultur etxean."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Mikel est à la gare mais le rendez-vous est à la bibliothèque.",
+      "explicationBasque": "Mikel geltokian dago orain; hitzordua, berriz, liburutegian da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-formes-1",
+      "niveau": "A1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Reconnaître les formes usuelles de présentation en contexte.",
+      "texte": "Kaixo! Ni Olatz ___. Zu Beñat zara? Bai, ni Beñat naiz. Biok hemen bizi gara.",
+      "enonce": "Zein hitz falta da Olatzen aurkezpenean?",
+      "enonceFrancais": "Quel mot manque dans la présentation d’Olatz ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "da"
+        },
+        {
+          "id": "b",
+          "texte": "dira"
+        },
+        {
+          "id": "c",
+          "texte": "zara"
+        },
+        {
+          "id": "d",
+          "texte": "naiz"
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Ni appelle ici la forme naiz à la première personne.",
+      "explicationBasque": "Ni izenordainarekin naiz erabiltzen da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-formes-2",
+      "niveau": "A1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Reconnaître les formes usuelles de présentation en contexte.",
+      "texte": "Kaixo! Ni Olatz ___. Zu Beñat zara? Bai, ni Beñat naiz. Biok hemen bizi gara.",
+      "enonce": "Nola aurkezten du Beñatek bere burua?",
+      "enonceFrancais": "Comment Beñat se présente-t-il lui-même ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ni Olatz naiz."
+        },
+        {
+          "id": "b",
+          "texte": "Zu Beñat zara."
+        },
+        {
+          "id": "c",
+          "texte": "Hura Beñat da."
+        },
+        {
+          "id": "d",
+          "texte": "Ni Beñat naiz."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Pour parler en son nom, Beñat utilise ni et naiz.",
+      "explicationBasque": "Beñatek bere buruaz ni eta naiz erabiltzen ditu.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-formes-3",
+      "niveau": "A1",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Reconnaître les formes usuelles de présentation en contexte.",
+      "texte": "Ane eta Peru lagunak dira. Ane Baionan bizi da. Peru Donibane Lohizunen bizi da. Biak ikasleak ___.",
+      "enonce": "Zein hitzek osatzen du azken esaldia?",
+      "enonceFrancais": "Quel mot complète la dernière phrase ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "naiz"
+        },
+        {
+          "id": "b",
+          "texte": "dira"
+        },
+        {
+          "id": "c",
+          "texte": "da"
+        },
+        {
+          "id": "d",
+          "texte": "zara"
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Biak désigne deux personnes : ikasleak dira.",
+      "explicationBasque": "Bi pertsonari buruz ari da: ikasleak dira.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-liens-1",
+      "niveau": "A1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre une relation simple entre deux informations.",
+      "texte": "Ez dut zukurik nahi. Ura nahi dut. Nire lagunak zukua nahi du. Bi edari, mesedez.",
+      "enonce": "Zer nahi du lehen pertsonak?",
+      "enonceFrancais": "Que souhaite la première personne ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Bi zuku."
+        },
+        {
+          "id": "b",
+          "texte": "Zukua."
+        },
+        {
+          "id": "c",
+          "texte": "Ez du edaririk nahi."
+        },
+        {
+          "id": "d",
+          "texte": "Ura."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "La première phrase refuse le jus ; la seconde demande de l’eau.",
+      "explicationBasque": "Lehen pertsonak zukua ez, ura nahi du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-liens-2",
+      "niveau": "A1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre une relation simple entre deux informations.",
+      "texte": "Ez dut zukurik nahi. Ura nahi dut. Nire lagunak zukua nahi du. Bi edari, mesedez.",
+      "enonce": "Zer nahi du lagunak?",
+      "enonceFrancais": "Que souhaite son ami ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ez du ezer nahi."
+        },
+        {
+          "id": "b",
+          "texte": "Zukua."
+        },
+        {
+          "id": "c",
+          "texte": "Ura bakarrik."
+        },
+        {
+          "id": "d",
+          "texte": "Bi ur."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Nire lagunak zukua nahi du donne le choix de l’ami.",
+      "explicationBasque": "Lagunak zukua nahi duela dio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-liens-3",
+      "niveau": "A1",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Suivre une relation simple entre deux informations.",
+      "texte": "Goizean, ogia erosi. Gero, esnea erosi. Azkenik, etxera joan. Etxean bazkaldu.",
+      "enonce": "Zer erosi behar da ogiaren ondoren?",
+      "enonceFrancais": "Que faut-il acheter après le pain ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ogia berriz."
+        },
+        {
+          "id": "b",
+          "texte": "Esnea."
+        },
+        {
+          "id": "c",
+          "texte": "Bazkaria etxean."
+        },
+        {
+          "id": "d",
+          "texte": "Ez da ezer erosi behar."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Gero introduit l’achat du lait après celui du pain.",
+      "explicationBasque": "Gero hitzak esnearen erosketa kokatzen du ogiaren ondoren.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-interpretation-1",
+      "niveau": "A1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Choisir une réponse usuelle adaptée à une demande immédiate.",
+      "texte": "Dendan zaude. Saltzaileak esan dizu: « Egun on! Zer nahi duzu? » Zuk liburu bat erosi nahi duzu.",
+      "enonce": "Zer erantzun dezakezu liburua eskatzeko?",
+      "enonceFrancais": "Quelle réponse permet de demander le livre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ez dut libururik nahi."
+        },
+        {
+          "id": "b",
+          "texte": "Ogia nahi dut, mesedez."
+        },
+        {
+          "id": "c",
+          "texte": "Liburu bat, mesedez."
+        },
+        {
+          "id": "d",
+          "texte": "Denda non dago?"
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La demande nomme l’objet et ajoute mesedez.",
+      "explicationBasque": "Liburu bat eskatzen da, mesedez hitzarekin.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-interpretation-2",
+      "niveau": "A1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Choisir une réponse usuelle adaptée à une demande immédiate.",
+      "texte": "Dendan zaude. Saltzaileak esan dizu: « Egun on! Zer nahi duzu? » Zuk liburu bat erosi nahi duzu.",
+      "enonce": "Zein hitzek egiten du eskaera adeitsuagoa?",
+      "enonceFrancais": "Quel mot rend la demande plus polie ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Hemen."
+        },
+        {
+          "id": "b",
+          "texte": "Mesedez."
+        },
+        {
+          "id": "c",
+          "texte": "Bihar."
+        },
+        {
+          "id": "d",
+          "texte": "Atzo."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Mesedez est la formule de politesse pour une demande.",
+      "explicationBasque": "Eskaera egiteko adeitasun-hitza mesedez da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A1-interpretation-3",
+      "niveau": "A1",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Choisir une réponse usuelle adaptée à une demande immédiate.",
+      "texte": "Kafetegian, zerbitzariak esan du: « Zure tea, hemen duzu. » Tea hartu duzu.",
+      "enonce": "Zer esan dezakezu tea jasotzean?",
+      "enonceFrancais": "Que peux-tu dire en recevant le thé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Beste te bat nahi dut."
+        },
+        {
+          "id": "b",
+          "texte": "Kontua, mesedez."
+        },
+        {
+          "id": "c",
+          "texte": "Non dago kafetegia?"
+        },
+        {
+          "id": "d",
+          "texte": "Eskerrik asko."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le contexte appelle un remerciement.",
+      "explicationBasque": "Tea jasotzean eskerrak ematea dagokio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-information-1",
+      "niveau": "A2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre une information pratique et sa modification.",
+      "texte": "Kaixo, Nerea! Bihar ezin gara igerilekuan elkartu: lanak egiten ari dira eta itxita egongo da. Parkera joatea proposatzen dizut. Hasieran bostetan geratu nahi nuen, baina seiak arte lan egingo dut. Seietan parkeko sarreran? Ez duzu sarrerarik erosi behar. Jaka bat ekarri, arratsaldean hotza egingo du eta.",
+      "enonce": "Non elkartzea proposatzen du mezuak?",
+      "enonceFrancais": "Quel lieu de rendez-vous est proposé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Igerileku barruan."
+        },
+        {
+          "id": "b",
+          "texte": "Dendako sarreran."
+        },
+        {
+          "id": "c",
+          "texte": "Laneko bulegoan."
+        },
+        {
+          "id": "d",
+          "texte": "Parkeko sarreran."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le nouveau rendez-vous est à l’entrée du parc.",
+      "explicationBasque": "Parkeko sarreran elkartzea proposatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-information-2",
+      "niveau": "A2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre une information pratique et sa modification.",
+      "texte": "Kaixo, Nerea! Bihar ezin gara igerilekuan elkartu: lanak egiten ari dira eta itxita egongo da. Parkera joatea proposatzen dizut. Hasieran bostetan geratu nahi nuen, baina seiak arte lan egingo dut. Seietan parkeko sarreran? Ez duzu sarrerarik erosi behar. Jaka bat ekarri, arratsaldean hotza egingo du eta.",
+      "enonce": "Zein ordutan elkartu nahi du azkenik?",
+      "enonceFrancais": "À quelle heure propose-t-il finalement de se retrouver ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Zazpietan."
+        },
+        {
+          "id": "b",
+          "texte": "Lauetan."
+        },
+        {
+          "id": "c",
+          "texte": "Bostetan."
+        },
+        {
+          "id": "d",
+          "texte": "Seietan."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le travail jusqu’à six heures remplace la proposition initiale de cinq heures.",
+      "explicationBasque": "Bostetako hasierako proposamena aldatu, eta seietan geratzea proposatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-information-3",
+      "niveau": "A2",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Comprendre une information pratique et sa modification.",
+      "texte": "Auzoko liburutegian asteazkenean egingo da irakurketa-taldea, ez asteartean. Arratsaldeko zazpietan hasiko da. Parte hartzea doakoa da, baina izena aurrez eman behar da, lekua mugatua delako.",
+      "enonce": "Zer egin behar da irakurketa-taldean parte hartzeko?",
+      "enonceFrancais": "Que faut-il faire pour participer au groupe de lecture ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Izena aurrez eman."
+        },
+        {
+          "id": "b",
+          "texte": "Zazpiak baino lehen liburua erosi."
+        },
+        {
+          "id": "c",
+          "texte": "Asteartean bertaratu."
+        },
+        {
+          "id": "d",
+          "texte": "Sarrera bat erosi."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "La participation est gratuite, mais l’inscription préalable est nécessaire.",
+      "explicationBasque": "Doakoa da, baina aldez aurretik izena eman behar da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-formes-1",
+      "niveau": "A2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Comprendre temps et personne dans un récit familier.",
+      "texte": "Iaz lehengusuarekin bizikletaz ibiltzen nintzen. Aurten, ordea, bakarrik joaten naiz. Atzo mendira joan ___, baina gaur etxean geratuko naiz, nekatuta nagoelako.",
+      "enonce": "Zein formak osatzen du atzoko bidaia?",
+      "enonceFrancais": "Quelle forme complète le déplacement d’hier ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "naiz"
+        },
+        {
+          "id": "b",
+          "texte": "nintzen"
+        },
+        {
+          "id": "c",
+          "texte": "dira"
+        },
+        {
+          "id": "d",
+          "texte": "zara"
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Atzo situe le déplacement au passé, à la première personne : joan nintzen.",
+      "explicationBasque": "Atzo eta ni dira erreferentziak: joan nintzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-formes-2",
+      "niveau": "A2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Comprendre temps et personne dans un récit familier.",
+      "texte": "Iaz lehengusuarekin bizikletaz ibiltzen nintzen. Aurten, ordea, bakarrik joaten naiz. Atzo mendira joan ___, baina gaur etxean geratuko naiz, nekatuta nagoelako.",
+      "enonce": "Zer adierazten du « geratuko naiz » formak testuan?",
+      "enonceFrancais": "Que signifie « geratuko naiz » dans ce contexte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Atzo mendira joateko asmoa."
+        },
+        {
+          "id": "b",
+          "texte": "Gaur etxean egoteko asmoa."
+        },
+        {
+          "id": "c",
+          "texte": "Iaz etxean egunero egotea."
+        },
+        {
+          "id": "d",
+          "texte": "Atzo etxean geratu izana."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Gaur etxean geratuko naiz exprime le projet d’aujourd’hui.",
+      "explicationBasque": "Gaur etxean geratuko dela dio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-formes-3",
+      "niveau": "A2",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Comprendre temps et personne dans un récit familier.",
+      "texte": "Irati eta ni gaur trenez joango gara. Nire ama ez du etorriko; etxean lan egin behar du. Atzo, ordea, hirurok elkarrekin bazkaldu genuen.",
+      "enonce": "Zein esaldi dago gaizki idatzita, aditzaren ikuspegitik?",
+      "enonceFrancais": "Quelle phrase comporte une forme verbale incorrecte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Hirurok elkarrekin bazkaldu genuen."
+        },
+        {
+          "id": "b",
+          "texte": "Etxean lan egin behar du."
+        },
+        {
+          "id": "c",
+          "texte": "Nire ama ez du etorriko."
+        },
+        {
+          "id": "d",
+          "texte": "Irati eta ni gaur trenez joango gara."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Avec etorri, la forme attendue est ez da etorriko, et non ez du etorriko.",
+      "explicationBasque": "Etorri aditzarekin ez da etorriko behar da, ez ez du etorriko.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-liens-1",
+      "niveau": "A2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Comprendre la succession et une cause simple.",
+      "texte": "Lehenik, txartela makinan erosi behar duzu. Ondoren, sarrerako langileari erakutsi. Barrura sartu ondoren, poltsa armairuan utzi. Ez sartu aretoan poltsarekin. Azkenik, itzali telefonoa emanaldia hasi baino lehen.",
+      "enonce": "Zer egin behar da txartela erosi ondoren?",
+      "enonceFrancais": "Que faut-il faire après avoir acheté le billet ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Telefonoa piztu."
+        },
+        {
+          "id": "b",
+          "texte": "Txartela armairuan utzi."
+        },
+        {
+          "id": "c",
+          "texte": "Langileari erakutsi."
+        },
+        {
+          "id": "d",
+          "texte": "Poltsarekin aretoan sartu."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Ondoren renvoie ici à la présentation du billet au personnel.",
+      "explicationBasque": "Ondoren txartela langileari erakutsi behar zaio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-liens-2",
+      "niveau": "A2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Comprendre la succession et une cause simple.",
+      "texte": "Lehenik, txartela makinan erosi behar duzu. Ondoren, sarrerako langileari erakutsi. Barrura sartu ondoren, poltsa armairuan utzi. Ez sartu aretoan poltsarekin. Azkenik, itzali telefonoa emanaldia hasi baino lehen.",
+      "enonce": "Noiz itzali behar da telefonoa?",
+      "enonceFrancais": "Quand faut-il éteindre le téléphone ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Emanaldia amaitu ondoren bakarrik."
+        },
+        {
+          "id": "b",
+          "texte": "Emanaldia hasi baino lehen."
+        },
+        {
+          "id": "c",
+          "texte": "Poltsa hartu ondoren, etxean."
+        },
+        {
+          "id": "d",
+          "texte": "Txartela erosi aurretik nahitaez."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Hasi baino lehen indique avant le début du spectacle.",
+      "explicationBasque": "Emanaldia hasi aurretik itzali behar da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-liens-3",
+      "niveau": "A2",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Comprendre la succession et une cause simple.",
+      "texte": "Patxi berandu iritsi da hitzordura. Autobusa ez da garaiz etorri eta, horregatik, oinez abiatu da. Bidea luzea izan da, baina azkenean iritsi da.",
+      "enonce": "Zergatik abiatu da Patxi oinez?",
+      "enonceFrancais": "Pourquoi Patxi est-il parti à pied ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Oinez ibiltzea beti nahiago duelako."
+        },
+        {
+          "id": "b",
+          "texte": "Hitzordua bertan behera utzi dutelako."
+        },
+        {
+          "id": "c",
+          "texte": "Bidea laburra delako."
+        },
+        {
+          "id": "d",
+          "texte": "Autobusa ez delako garaiz etorri."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le retard du bus explique le choix de marcher.",
+      "explicationBasque": "Autobusaren atzerapenagatik hasi da oinez.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-interpretation-1",
+      "niveau": "A2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Comprendre une invitation ou une demande polie.",
+      "texte": "Egun on. Atzo dendako webgunean jaka urdin bat ikusi nuen. Ez dakit nire neurria baduzuen. Dendara joan aurretik, neurria eta prezioa jakin nahi nituzke. Arratsaldean deituko dizuet. Eskerrik asko.",
+      "enonce": "Zer egin nahi du igorleak dendara joan aurretik?",
+      "enonceFrancais": "Que souhaite faire l’expéditeur avant de se rendre au magasin ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Neurria eta prezioa galdetu."
+        },
+        {
+          "id": "b",
+          "texte": "Denda ixteko eskatu."
+        },
+        {
+          "id": "c",
+          "texte": "Jaka dagoeneko ordaindu duela esan."
+        },
+        {
+          "id": "d",
+          "texte": "Erositako jaka itzuli."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Il demande des renseignements ; aucun achat n’est encore annoncé.",
+      "explicationBasque": "Informazioa eskatu nahi du; ez du erosketarik aipatzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-interpretation-2",
+      "niveau": "A2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Comprendre une invitation ou une demande polie.",
+      "texte": "Egun on. Atzo dendako webgunean jaka urdin bat ikusi nuen. Ez dakit nire neurria baduzuen. Dendara joan aurretik, neurria eta prezioa jakin nahi nituzke. Arratsaldean deituko dizuet. Eskerrik asko.",
+      "enonce": "Zein erantzunek lagunduko lioke gehien?",
+      "enonceFrancais": "Quelle réponse répond le mieux à sa demande ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Zein neurri behar duzu? Prezioa 45 euro da."
+        },
+        {
+          "id": "b",
+          "texte": "Arratsaldean bazkalduko dugu."
+        },
+        {
+          "id": "c",
+          "texte": "Atzo itxi genuen goiz."
+        },
+        {
+          "id": "d",
+          "texte": "Webgunea ez da urdina."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "La réponse porte sur la taille et le prix, les deux renseignements demandés.",
+      "explicationBasque": "Eskatutako bi datuei erantzuten die: neurriari eta prezioari.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-A2-interpretation-3",
+      "niveau": "A2",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Comprendre une invitation ou une demande polie.",
+      "texte": "Kaixo, Oier. Igandeko bazkarira etorri nahi duzu? Etxean izango gara hamabietan. Ezin bazara etorri, abisatu larunbata baino lehen, janaria prestatzeko.",
+      "enonce": "Zein erantzunek adierazten du gonbidapena ez duela onartuko?",
+      "enonceFrancais": "Quelle réponse indique que la personne décline l’invitation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Bai, hamabietan han izango naiz."
+        },
+        {
+          "id": "b",
+          "texte": "Ados, igandean ikusiko dugu elkar."
+        },
+        {
+          "id": "c",
+          "texte": "Eskerrik asko, bazkaltzera joango naiz."
+        },
+        {
+          "id": "d",
+          "texte": "Eskerrik asko, baina igandean ezin naiz joan."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Ezin naiz joan exprime l’impossibilité de venir malgré le remerciement.",
+      "explicationBasque": "Eskerrak eman arren, ezin dela joan dio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-A2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-information-1",
+      "niveau": "B1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre l’essentiel et les raisons d’un texte factuel familier.",
+      "texte": "Herriko kiroldegiak igeriketa-ikastaro berri bat eskainiko du helduentzat. Aurreko urteetan goizez bakarrik egiten zen, eta langile askok ezin zuten parte hartu. Horregatik, aurten bi talde arratsaldez ere izango dira. Izena emateko epea ostiralean bukatuko da. Talde bakoitzean hamabi lagun sartuko dira gehienez; leku baino eskaera gehiago badaude, zozketa egingo dute, ez izen-ematearen ordenaren araberako hautaketa. Antolatzaileek parte-hartzaileei ordutegia aukeratzeko eskatuko diete, baina ezin dute lehentasun hori guztiei bermatu.",
+      "enonce": "Zergatik eskainiko dituzte arratsaldeko taldeak?",
+      "enonceFrancais": "Pourquoi des groupes sont-ils proposés l’après-midi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Goizeko ordutegiak langile batzuei parte hartzea eragozten zielako."
+        },
+        {
+          "id": "b",
+          "texte": "Arratsaldeko taldeak sortuko dituzte, hamabi laguneko goizeko talde guztiak beteta daudelako eta horietan zozketa egin dutelako."
+        },
+        {
+          "id": "c",
+          "texte": "Helduek goizez igeri egiten ez dakitelako."
+        },
+        {
+          "id": "d",
+          "texte": "Goizeko igerilekua behin betiko itxi dutelako."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Le texte présente les contraintes des personnes qui travaillent comme raison du nouvel horaire.",
+      "explicationBasque": "Langile askok ezin zuten goizez parte hartu; horregatik aldatu dute eskaintza.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-information-2",
+      "niveau": "B1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre l’essentiel et les raisons d’un texte factuel familier.",
+      "texte": "Herriko kiroldegiak igeriketa-ikastaro berri bat eskainiko du helduentzat. Aurreko urteetan goizez bakarrik egiten zen, eta langile askok ezin zuten parte hartu. Horregatik, aurten bi talde arratsaldez ere izango dira. Izena emateko epea ostiralean bukatuko da. Talde bakoitzean hamabi lagun sartuko dira gehienez; leku baino eskaera gehiago badaude, zozketa egingo dute, ez izen-ematearen ordenaren araberako hautaketa. Antolatzaileek parte-hartzaileei ordutegia aukeratzeko eskatuko diete, baina ezin dute lehentasun hori guztiei bermatu.",
+      "enonce": "Eskaera gehiegi badago, nola banatuko dituzte lekuak?",
+      "enonceFrancais": "Comment les places seront-elles attribuées en cas de demandes trop nombreuses ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Langile guztiei automatikoki."
+        },
+        {
+          "id": "b",
+          "texte": "Izen-ematearen ordenaren arabera."
+        },
+        {
+          "id": "c",
+          "texte": "Zozketa bidez."
+        },
+        {
+          "id": "d",
+          "texte": "Ordutegi bera aukeratu duten guztiei."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Le texte oppose explicitement le tirage au sort à l’ordre d’inscription.",
+      "explicationBasque": "Zozketa egingo dute, ez izen-ematearen ordenako hautaketa.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-information-3",
+      "niveau": "B1",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Comprendre l’essentiel et les raisons d’un texte factuel familier.",
+      "texte": "Auzoko dendek ontzi berrerabilgarrien sistema probatu dute hilabetez. Bezero batzuek oso erosoa dela esan dute; beste batzuek, berriz, ontzia etxera eraman eta itzultzea ahazten zaiela. Dendariek proba beste hilabetez luzatuko dute, itzulera-puntu gehiago jarrita. Prezioak ez dituzte aldatuko oraingoz. Helburua da bezeroek ontziak itzultzeko aukera errazagoa izatea, sistemaren erabilera behin betiko erabaki aurretik.",
+      "enonce": "Zer aldatuko dute hurrengo proban?",
+      "enonceFrancais": "Qu’est-ce qui changera lors de la prolongation de l’essai ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ontzien prezioa aldatuko dute hurrengo hilabetean, itzultzea ahazten zaien bezeroek garestiago ordaindu dezaten."
+        },
+        {
+          "id": "b",
+          "texte": "Bezeroek ez dute ontzirik itzuli beharko."
+        },
+        {
+          "id": "c",
+          "texte": "Sistema behin betiko kenduko dute."
+        },
+        {
+          "id": "d",
+          "texte": "Ontziak itzultzeko puntu gehiago egongo dira."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "La prolongation ajoute des points de retour sans modifier les prix pour le moment.",
+      "explicationBasque": "Itzulera-puntu gehiago jarriko dituzte; prezioak ez dituzte oraingoz aldatuko.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-formes-1",
+      "niveau": "B1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Interpréter une condition et un message rapporté en contexte.",
+      "texte": "Unibertsitateko lagunak asteburuko txangoa prestatzen ari dira. Iratik esan du larunbatean lan egin beharko duela eta ezin izango dela goizez atera. Besteek proposatu dute arratsaldean elkartzea. Eguraldi ona egiten badu, oinez joango dira kostaldera; euria egiten badu, herriko museoa bisitatuko dute. Sarrerak ez dituzte oraindik erosi, plana eguraldiaren arabera aukeratu nahi dutelako. Anek ostiralean guztiei azken erabakia jakinaraziko diela esan du.",
+      "enonce": "Zer esan du Iratik bere larunbataz?",
+      "enonceFrancais": "Qu’a dit Irati au sujet de son samedi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Goizez atera ezingo dela."
+        },
+        {
+          "id": "b",
+          "texte": "Museoko sarrerak erosi dituela."
+        },
+        {
+          "id": "c",
+          "texte": "Ostiralean lana utziko duela."
+        },
+        {
+          "id": "d",
+          "texte": "Egun osoan atseden hartuko duela."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Son travail du samedi explique l’impossibilité de partir le matin.",
+      "explicationBasque": "Larunbatean lan egin beharko du eta ezin izango da goizez atera.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-formes-2",
+      "niveau": "B1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Interpréter une condition et un message rapporté en contexte.",
+      "texte": "Unibertsitateko lagunak asteburuko txangoa prestatzen ari dira. Iratik esan du larunbatean lan egin beharko duela eta ezin izango dela goizez atera. Besteek proposatu dute arratsaldean elkartzea. Eguraldi ona egiten badu, oinez joango dira kostaldera; euria egiten badu, herriko museoa bisitatuko dute. Sarrerak ez dituzte oraindik erosi, plana eguraldiaren arabera aukeratu nahi dutelako. Anek ostiralean guztiei azken erabakia jakinaraziko diela esan du.",
+      "enonce": "Zeren araberakoa da museora joatea?",
+      "enonceFrancais": "De quoi dépend la visite du musée ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Euria egitearen araberakoa."
+        },
+        {
+          "id": "b",
+          "texte": "Ostiralean museoa ixtearen araberakoa."
+        },
+        {
+          "id": "c",
+          "texte": "Iratik sarrerak erostearen araberakoa."
+        },
+        {
+          "id": "d",
+          "texte": "Lagun guztiek goizez lan egitearen araberakoa."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Le musée constitue l’alternative explicitement prévue s’il pleut.",
+      "explicationBasque": "Euria egiten badu, museoa bisitatzea aurreikusi dute.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-formes-3",
+      "niveau": "B1",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Interpréter une condition et un message rapporté en contexte.",
+      "texte": "Gotzonek idatzi du ez dela bilerara joango, alaba zaindu behar duelako. Hala ere, txostenari buruzko oharrak aurrez bidali ditu, besteek kontuan har ditzaten. Antolatzaileak esan du oharrak jaso ___ eta bileran aurkeztuko dituela. Gotzoneri ez diote berriz bidaltzeko eskatu.",
+      "enonce": "Zein formak osatzen du antolatzailearen esaldia?",
+      "enonceFrancais": "Quelle forme complète la phrase rapportant les propos de l’organisateur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dituela"
+        },
+        {
+          "id": "b",
+          "texte": "naiz"
+        },
+        {
+          "id": "c",
+          "texte": "ditu"
+        },
+        {
+          "id": "d",
+          "texte": "dira"
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Après esan du, jaso dituela rapporte la réception de plusieurs notes.",
+      "explicationBasque": "Esan du aditzaren osagarrian jaso dituela behar da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-liens-1",
+      "niveau": "B1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre cause, conséquence et étapes dans un récit.",
+      "texte": "Hasieran, auzoko baratzea zaintzeko taldean sartzea ez zitzaidan ideia ona iruditu. Ez nekien landareei buruz ia ezer, eta astean bi arratsalde eskaini beharko niola uste nuen. Lehen bilerara joan nintzenean, ordea, bakoitzak ahal zuen denbora eskaintzen zuela azaldu zidaten. Horrek lasaitu ninduen. Ondoren, esperientzia zuen lagun batekin lanean hasi nintzen. Orain astean behin joaten naiz; ez dut dena ikasi, baina jada ez naiz hasieran bezain galduta sentitzen.",
+      "enonce": "Zerk lasaitu zuen narratzailea?",
+      "enonceFrancais": "Qu’est-ce qui a rassuré le narrateur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Taldean aritzeko astean bi arratsalde gordeta eduki behar zituela baieztatu zioten, eta ordutegi hori onartu zuen."
+        },
+        {
+          "id": "b",
+          "texte": "Taldean sartzeko bilerarik ez egoteak."
+        },
+        {
+          "id": "c",
+          "texte": "Astean bi arratsalde derrigorrez egin behar izateak."
+        },
+        {
+          "id": "d",
+          "texte": "Denbora eskaintza norberaren aukeren araberakoa zela jakiteak."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Horrek reprend l’explication sur la souplesse du temps à consacrer.",
+      "explicationBasque": "Horrek hitzak bakoitzak ahal duen denbora eskaintzeari egiten dio erreferentzia.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-liens-2",
+      "niveau": "B1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre cause, conséquence et étapes dans un récit.",
+      "texte": "Hasieran, auzoko baratzea zaintzeko taldean sartzea ez zitzaidan ideia ona iruditu. Ez nekien landareei buruz ia ezer, eta astean bi arratsalde eskaini beharko niola uste nuen. Lehen bilerara joan nintzenean, ordea, bakoitzak ahal zuen denbora eskaintzen zuela azaldu zidaten. Horrek lasaitu ninduen. Ondoren, esperientzia zuen lagun batekin lanean hasi nintzen. Orain astean behin joaten naiz; ez dut dena ikasi, baina jada ez naiz hasieran bezain galduta sentitzen.",
+      "enonce": "Zein laburpenek gordetzen du kontakizunaren bilakaera?",
+      "enonceFrancais": "Quel résumé conserve l’évolution du récit ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Lehen bilerara joan ondoren, taldearen ordutegia zorrotzegia zela ikusi zuen eta esperientzia bakarrik jarraitzea erabaki zuen."
+        },
+        {
+          "id": "b",
+          "texte": "Hasieran zalantzak zituen; azalpenak jaso eta laguntzarekin hasi zen."
+        },
+        {
+          "id": "c",
+          "texte": "Lehen bilerara joan aurretik taldea utzi zuen."
+        },
+        {
+          "id": "d",
+          "texte": "Astean bi arratsalde ematen ditu orain derrigorrez."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Le récit passe de l’hésitation à un engagement accompagné et limité dans le temps.",
+      "explicationBasque": "Zalantzetatik parte hartzera igaro zen, azalpenen eta laguntzaren bidez.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-liens-3",
+      "niveau": "B1",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Suivre cause, conséquence et étapes dans un récit.",
+      "texte": "Trena berandu iritsi zenez, bisitariek ez zuten lehen bisita gidatua harrapatu. Hurrengoa hartu zuten, eta museoan aurreikusitakoa baino denbora gehiago egin zuten. Horren ondorioz, bazkaria atzeratu zuten. Arratsaldeko paseoa, aldiz, ez zuten aldatu, ordurako denbora nahikoa geratzen zitzaielako.",
+      "enonce": "Zein da bazkaria atzeratzearen arrazoia?",
+      "enonceFrancais": "Quelle chaîne d’événements explique le déjeuner retardé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Bisitariek bazkaldu nahi ez izatea."
+        },
+        {
+          "id": "b",
+          "texte": "Bisita gidatu guztiak bertan behera uztea."
+        },
+        {
+          "id": "c",
+          "texte": "Trenaren atzerapena, lehen bisita galtzea eta museoan gehiago egotea."
+        },
+        {
+          "id": "d",
+          "texte": "Paseoa luzatzea eta museoa goizean itxita egotea."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Le texte établit une succession causale sans modifier la promenade finale.",
+      "explicationBasque": "Trenaren atzerapenak bisita eta museoko denbora aldatu zituen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-interpretation-1",
+      "niveau": "B1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Comprendre une opinion justifiée et une réserve explicite.",
+      "texte": "Leirek uste du herriko zinema txikia mantentzea garrantzitsua dela. Filmak etxean ikustea erosoagoa dela onartzen du, baina zineman auzoko jendearekin elkartzeko aukera ere badagoela dio. Ez du proposatzen egunero emanaldiak egitea, publiko gutxi dagoelako. Haren ustez, astean bi saio ongi antolatzea nahikoa litzateke hasteko. Gainera, ordutegiak herritarrekin hitz eginda erabaki beharko liratekeela uste du. Zinema mantentzea babesten du, baina gaur egungo antolaketa aldatu nahi du.",
+      "enonce": "Zein da Leireren jarrera?",
+      "enonceFrancais": "Quelle est la position de Leire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Egunero emanaldiak egitea ezinbestekoa dela dio."
+        },
+        {
+          "id": "b",
+          "texte": "Egungo ordutegiak eztabaidatu gabe uztea nahi du."
+        },
+        {
+          "id": "c",
+          "texte": "Zinema ixtea nahi du, filmak etxean ikus daitezkeelako."
+        },
+        {
+          "id": "d",
+          "texte": "Zinema mantentzearen alde dago, antolaketa aldatuta."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Elle soutient le maintien du cinéma tout en proposant une autre organisation.",
+      "explicationBasque": "Zinema babesten du, baina antolaketa aldatzea proposatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-interpretation-2",
+      "niveau": "B1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Comprendre une opinion justifiée et une réserve explicite.",
+      "texte": "Leirek uste du herriko zinema txikia mantentzea garrantzitsua dela. Filmak etxean ikustea erosoagoa dela onartzen du, baina zineman auzoko jendearekin elkartzeko aukera ere badagoela dio. Ez du proposatzen egunero emanaldiak egitea, publiko gutxi dagoelako. Haren ustez, astean bi saio ongi antolatzea nahikoa litzateke hasteko. Gainera, ordutegiak herritarrekin hitz eginda erabaki beharko liratekeela uste du. Zinema mantentzea babesten du, baina gaur egungo antolaketa aldatu nahi du.",
+      "enonce": "Zer arrazoik osatzen du erosotasunari buruzko aipamena?",
+      "enonceFrancais": "Quel argument complète la remarque sur le confort à domicile ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Film gehiago ikusteko, etxeko pantailak erabiltzea ezinezkoa zela azaldu zuen, eta horregatik joan behar zela zinemara."
+        },
+        {
+          "id": "b",
+          "texte": "Etxean filmik ezin dela ikusi."
+        },
+        {
+          "id": "c",
+          "texte": "Zinemak jendearekin elkartzeko aukera ematen duela."
+        },
+        {
+          "id": "d",
+          "texte": "Zinemako sarrerak beti doakoak direla."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La dimension sociale est l’argument donné pour conserver le lieu.",
+      "explicationBasque": "Elkartzeko aukera da zinema mantentzeko aipatutako arrazoia.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B1-interpretation-3",
+      "niveau": "B1",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Comprendre une opinion justifiée et une réserve explicite.",
+      "texte": "Kaixo, talde! Bidali duzuen egitaraua gustatu zait. Larunbateko saioa luze samarra iruditu zait, ordea. Ez dut kentzea proposatzen; atsedenaldi bat sartzea baizik. Horrela, urrutitik datozenek ere bazkaltzeko eta berriz itzultzeko aukera izango lukete. Esango didazue zer iruditzen zaizuen.",
+      "enonce": "Zer proposatzen du mezuaren egileak?",
+      "enonceFrancais": "Que propose l’auteur du message ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Urrutitik datozenak ez onartzea."
+        },
+        {
+          "id": "b",
+          "texte": "Larunbateko saioa kentzea."
+        },
+        {
+          "id": "c",
+          "texte": "Egitarau osoa baztertzea."
+        },
+        {
+          "id": "d",
+          "texte": "Larunbateko saioan atsedenaldi bat sartzea."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le message distingue explicitement une pause de la suppression de la séance.",
+      "explicationBasque": "Saioa ez kentzea, atsedenaldi bat sartzea baizik, proposatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-information-1",
+      "niveau": "B2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre un article argumenté et ses conditions.",
+      "texte": "Udalak erdiguneko trafikoa murrizteko proba egingo du sei hilabetez. Ez da oinezkoentzako eremu iraunkor bat berehala ezarriko: lehenik, hiru kaletan ordutegi mugatua probatuko dute. Merkatariek hornidura-ordutegia adostea eskatu dute, eta bizilagunek salbuespen argiak nahi dituzte mugikortasun-arazoak dituztenentzat. Txostenak dio zarata eta kutsadura murrizteko aukera badagoela, baina beste auzoetara trafikoa lekualdatzeko arriskua ere aztertu beharko dela. Arrakasta ez da soilik erdigunean ibilgailu gutxiago zenbatzearekin neurtuko. Udalak inguruko kaleetako datuak ere bilduko ditu, eta probaren amaieran herritarrei azalpenak emango dizkie. Erabakia hartu aurretik, neurriaren onurak eta albo-ondorioak batera baloratuko dira.",
+      "enonce": "Zein erabakik deskribatzen du hobekien udalaren plana?",
+      "enonceFrancais": "Quelle proposition décrit le mieux le plan municipal ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Erdigune osoa berehala eta behin betiko ixtea."
+        },
+        {
+          "id": "b",
+          "texte": "Aldi baterako proba egin eta ondorioak aztertu ondoren erabakitzea."
+        },
+        {
+          "id": "c",
+          "texte": "Proba amaitu aurretik behin betiko emaitza iragartzea."
+        },
+        {
+          "id": "d",
+          "texte": "Trafikoa beste auzoetara eramatea arrakastaren baldintza bakartzat hartzea."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "La mesure est un essai de six mois soumis à une évaluation plus large que le seul centre.",
+      "explicationBasque": "Sei hilabeteko proba da, eta ondorio guztiak aztertuko dituzte.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-information-2",
+      "niveau": "B2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Comprendre un article argumenté et ses conditions.",
+      "texte": "Udalak erdiguneko trafikoa murrizteko proba egingo du sei hilabetez. Ez da oinezkoentzako eremu iraunkor bat berehala ezarriko: lehenik, hiru kaletan ordutegi mugatua probatuko dute. Merkatariek hornidura-ordutegia adostea eskatu dute, eta bizilagunek salbuespen argiak nahi dituzte mugikortasun-arazoak dituztenentzat. Txostenak dio zarata eta kutsadura murrizteko aukera badagoela, baina beste auzoetara trafikoa lekualdatzeko arriskua ere aztertu beharko dela. Arrakasta ez da soilik erdigunean ibilgailu gutxiago zenbatzearekin neurtuko. Udalak inguruko kaleetako datuak ere bilduko ditu, eta probaren amaieran herritarrei azalpenak emango dizkie. Erabakia hartu aurretik, neurriaren onurak eta albo-ondorioak batera baloratuko dira.",
+      "enonce": "Zergatik bilduko dituzte inguruko kaleetako datuak?",
+      "enonceFrancais": "Pourquoi recueillir aussi les données des rues voisines ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Inguruko kaleetan trafikoa gutxitzea probaren helburu bakarra denez, erdiguneko neurketak bigarren mailan utziko dituztelako."
+        },
+        {
+          "id": "b",
+          "texte": "Erdiguneko datuak baztertzeko."
+        },
+        {
+          "id": "c",
+          "texte": "Kale horietan proba bera dagoeneko amaitu delako."
+        },
+        {
+          "id": "d",
+          "texte": "Trafikoaren arazoa beste leku batera eraman den ikusteko."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le texte mentionne le risque de déplacement du trafic.",
+      "explicationBasque": "Trafikoa beste auzoetara lekualdatzeko arriskua aipatzen da.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-information-3",
+      "niveau": "B2",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Comprendre un article argumenté et ses conditions.",
+      "texte": "Eskola batek etxeko lanen kopurua gutxitu du ikasturte batez. Familien galdetegietan estres txikiagoa ageri da, baina irakasleek gogorarazi dute ikasturte berean tutoretza gehiago ere jarri direla. Ebaluazioak ez du oraindik bereizten bi aldaketen eragina. Zuzendaritzak ez du aurreko eredura berehala itzultzea proposatu; datu gehiago bildu eta ikasleen lan-ohiturak ere aztertuko dituela esan du.",
+      "enonce": "Zer ondorio atera daiteke ebaluaziotik oraingoz?",
+      "enonceFrancais": "Quelle conclusion l’évaluation permet-elle pour l’instant ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Etxeko lanak gutxitzeak bakarrik estresa jaitsi duela ondorioztatu dute, tutoretzen eragina ebaluazioan bereizita dagoelako."
+        },
+        {
+          "id": "b",
+          "texte": "Estresa jaitsi dela ageri da, baina ezin zaio aldaketa bakarrari eragin guztia egotzi."
+        },
+        {
+          "id": "c",
+          "texte": "Tutoretzek ez dute inolako eraginik izan."
+        },
+        {
+          "id": "d",
+          "texte": "Eskolak aurreko eredura itzultzea erabaki du."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Deux changements simultanés empêchent d’attribuer tout l’effet à une seule mesure.",
+      "explicationBasque": "Bi aldaketa batera egin dira; bakoitzaren eragina ez dago bereizita.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-formes-1",
+      "niveau": "B2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Comprendre hypothèse, concession et restriction.",
+      "texte": "Ikastetxeak liburu digitalak erabiliko lituzke ordenagailu gehiago balitu. Oraingoz, ordea, gailuak taldeka banatu behar dituzte, eta irakasleek ez dute paperezko material guztia kendu nahi. Teknologia berriak aukera gehiago ematen dituela onartu arren, ikasle guztiek sarbide bera izatea lehenetsi dute. Planak ez du etxean ordenagailua edukitzea derrigorrezkoa izango dela esan nahi. Ikastetxeak ikasgelan bertan egin ahal izateko jarduerak prestatu ditu. Hurrengo ikasturtean aurrekontua handituko balitz, erabilera zabalduko lukete; bestela, egungo sistema mistoari eutsiko liokete.",
+      "enonce": "Zer adierazten du « ordenagailu gehiago balitu » formak?",
+      "enonceFrancais": "Que signifie la forme « ordenagailu gehiago balitu » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ordenagailu gehiago badituela dagoeneko frogatuta dagoela."
+        },
+        {
+          "id": "b",
+          "texte": "Oraindik beteta ez dagoen baldintza hipotetiko bat."
+        },
+        {
+          "id": "c",
+          "texte": "Iaz ordenagailu guztiak galdu zituela."
+        },
+        {
+          "id": "d",
+          "texte": "Ordenagailuak erostea debekatuta dagoela."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "La construction conditionnelle présente une possibilité, pas un fait réalisé.",
+      "explicationBasque": "Baldintza hipotetikoa da; ez da egiaztatutako egoera.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-formes-2",
+      "niveau": "B2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Comprendre hypothèse, concession et restriction.",
+      "texte": "Ikastetxeak liburu digitalak erabiliko lituzke ordenagailu gehiago balitu. Oraingoz, ordea, gailuak taldeka banatu behar dituzte, eta irakasleek ez dute paperezko material guztia kendu nahi. Teknologia berriak aukera gehiago ematen dituela onartu arren, ikasle guztiek sarbide bera izatea lehenetsi dute. Planak ez du etxean ordenagailua edukitzea derrigorrezkoa izango dela esan nahi. Ikastetxeak ikasgelan bertan egin ahal izateko jarduerak prestatu ditu. Hurrengo ikasturtean aurrekontua handituko balitz, erabilera zabalduko lukete; bestela, egungo sistema mistoari eutsiko liokete.",
+      "enonce": "Zein baieztapenek errespetatzen du planaren esanahia?",
+      "enonceFrancais": "Quelle affirmation respecte le sens du plan ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Aurrekontua handituko ez balitz ere, paperezko materiala kentzeko erabakia dagoeneko hartuta dagoela, sarbidearen arazoa konponduta baitago."
+        },
+        {
+          "id": "b",
+          "texte": "Aurrekontua handitu dela ziurtatzen da."
+        },
+        {
+          "id": "c",
+          "texte": "Etxean ordenagailurik ez dutenek ezingo dute parte hartu."
+        },
+        {
+          "id": "d",
+          "texte": "Sistema mistoa mantendu daiteke aurrekontua handitzen ez bada."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le texte conserve le système mixte comme solution si le financement n’augmente pas.",
+      "explicationBasque": "Aurrekontua handitu ezean, egungo sistema mistoa mantenduko lukete.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-formes-3",
+      "niveau": "B2",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Comprendre hypothèse, concession et restriction.",
+      "texte": "Proiektuak laguntza gehiago jasoko balu, herri txikietara ere iritsiko litzateke. Hala ere, antolatzaileek esan dute dirulaguntza jasotzeak ez lukeela, berez, langile nahikorik bermatuko. Prestakuntza eta kontratazioa ere antolatu beharko lirateke, zerbitzua baldintza egokietan eskaintzeko.",
+      "enonce": "Zer ukatzen du « ez lukeela, berez, ... bermatuko » esapideak?",
+      "enonceFrancais": "Que nie la formule « ez lukeela, berez, ... bermatuko » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Dirulaguntza jasota ere, prestakuntza antolatu behar izatea."
+        },
+        {
+          "id": "b",
+          "texte": "Dirulaguntzarekin langile berriak kontratatzeko aukera egotea."
+        },
+        {
+          "id": "c",
+          "texte": "Herri txikietara iristeko langile gehiago behar izatea."
+        },
+        {
+          "id": "d",
+          "texte": "Dirulaguntza jasotzea langile nahikoak edukitzeko nahikoa izatea."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le financement seul n’est pas une condition suffisante pour disposer du personnel nécessaire.",
+      "explicationBasque": "Diruak bakarrik ez du langile nahikorik bermatzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-liens-1",
+      "niveau": "B2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre contraste, reformulation et conséquence dans un raisonnement.",
+      "texte": "Liburutegiko arduradunak dio ordutegia luzatzeak ez duela zertan langile bakoitzaren lanaldia luzatu. Txandak berrantolatzea proposatu du, langile gehiago kontratatzeko aukerarekin batera. Sindikatuak, aldiz, beldur da plantilla handitu gabe egiteak lan-karga areagotuko ote duen. Bi aldeek zerbitzua hobetzeko helburua partekatzen dute; eztabaida ez dago, beraz, helburuan, hura lortzeko baliabideetan baizik. Beste era batera esanda, liburutegia luzaroago irekita izatea onartzeak ez du automatikoki esan nahi proposatutako antolaketa ere onartzen denik. Horregatik eskatu dute ordutegia eta langileen baldintzak batera negoziatzea, gai independenteak balira bezala tratatu beharrean.",
+      "enonce": "Zer funtzio du « beste era batera esanda » esapideak?",
+      "enonceFrancais": "Quelle fonction la formule « beste era batera esanda » remplit-elle ici ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Helburu partekatuari buruzko adostasuna erretiratu, eta ordutegia luzatzearen aurkako jarrera berria aurkeztea."
+        },
+        {
+          "id": "b",
+          "texte": "Helburu partekatua ukatzea."
+        },
+        {
+          "id": "c",
+          "texte": "Aurreko bereizketa beste hitz batzuekin argitzea."
+        },
+        {
+          "id": "d",
+          "texte": "Lanaldia luzatu dela frogatzea."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La phrase reformule la distinction entre accord sur l’objectif et accord sur les moyens.",
+      "explicationBasque": "Helburua eta antolaketa onartzea gauza bera ez direla argitzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-liens-2",
+      "niveau": "B2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Suivre contraste, reformulation et conséquence dans un raisonnement.",
+      "texte": "Liburutegiko arduradunak dio ordutegia luzatzeak ez duela zertan langile bakoitzaren lanaldia luzatu. Txandak berrantolatzea proposatu du, langile gehiago kontratatzeko aukerarekin batera. Sindikatuak, aldiz, beldur da plantilla handitu gabe egiteak lan-karga areagotuko ote duen. Bi aldeek zerbitzua hobetzeko helburua partekatzen dute; eztabaida ez dago, beraz, helburuan, hura lortzeko baliabideetan baizik. Beste era batera esanda, liburutegia luzaroago irekita izatea onartzeak ez du automatikoki esan nahi proposatutako antolaketa ere onartzen denik. Horregatik eskatu dute ordutegia eta langileen baldintzak batera negoziatzea, gai independenteak balira bezala tratatu beharrean.",
+      "enonce": "Zergatik proposatzen dute bi gaiak batera negoziatzea?",
+      "enonceFrancais": "Pourquoi proposent-ils de négocier les deux questions ensemble ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Langile gehiago kontratatzea debekatuta dagoelako."
+        },
+        {
+          "id": "b",
+          "texte": "Ordutegia eta lan-karga inoiz lotuta ez daudelako."
+        },
+        {
+          "id": "c",
+          "texte": "Ordutegiaren aldaketak langileen baldintzekin lotura duelako."
+        },
+        {
+          "id": "d",
+          "texte": "Bi aldeek zerbitzua hobetzea baztertu dutelako."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Horregatik relie la négociation commune à la question des ressources et de la charge de travail.",
+      "explicationBasque": "Baliabideek eta lan-kargak ordutegiarekin lotura dutelako negoziatu nahi dituzte batera.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-liens-3",
+      "niveau": "B2",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Suivre contraste, reformulation et conséquence dans un raisonnement.",
+      "texte": "Lehiaketak sari bakarra eman zuen iaz. Aurten, ordea, epaimahaiak hiru aipamen berezi ere egin ditu. Horrek ez du esan nahi sari nagusia hirutan banatu dutenik: irabazle bakarra dago oraindik. Aipamenek beste lan batzuen ekarpen zehatzak nabarmentzen dituzte, haien arteko sailkapen osoa ezarri gabe.",
+      "enonce": "Zein bereizketa egiten du testuak?",
+      "enonceFrancais": "Quelle distinction le texte établit-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Aipamenek hiru irabazle nagusi berri izendatzen dituzte."
+        },
+        {
+          "id": "b",
+          "texte": "Aipamen bereziak eta sari nagusia ez dira gauza bera."
+        },
+        {
+          "id": "c",
+          "texte": "Sari nagusia desagertu da."
+        },
+        {
+          "id": "d",
+          "texte": "Lan guztien sailkapen osoa argitaratu da."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Le texte précise que les mentions ne divisent pas le prix principal et ne classent pas toutes les œuvres.",
+      "explicationBasque": "Aipamenak ez dira sari nagusiaren zatiketa, ezta sailkapen oso bat ere.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-interpretation-1",
+      "niveau": "B2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Identifier un point de vue et adapter un registre professionnel.",
+      "texte": "Bezero batek hau idatzi dio antzokiari: « Sarrera erostean gurpil-aulkirako sarbidea bazegoela adierazi zen. Iritsi ginenean, ordea, alboko atea itxita zegoen eta langileak ez zekien giltza non zegoen. Azkenean sartu ahal izan ginen, baina emanaldiaren hasiera galdu genuen. Ez dut langile jakin bat seinalatu nahi; prozedura argiagoa eta hurrengo saiorako sarbidea bermatuko duen erantzuna eskertuko nituzke. » Mezuak gorabehera zehatza deskribatzen du eta etorkizuneko konponbidea eskatzen du. Bezeroak ez du baieztatzen antzokia beti irisgarritasunik gabe dagoenik, eta ez du oraindik dirua itzultzeko eskatu.",
+      "enonce": "Zer eskatzen du bezeroak nagusiki?",
+      "enonceFrancais": "Que demande principalement le client ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Sarrera guztien prezioa igotzea."
+        },
+        {
+          "id": "b",
+          "texte": "Langile jakin bat kaleratzea."
+        },
+        {
+          "id": "c",
+          "texte": "Sarbidea antolatzeko prozedura argiagoa eta hurrengo saiorako bermea."
+        },
+        {
+          "id": "d",
+          "texte": "Antzokia behin betiko ixtea."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Le client centre sa demande sur une amélioration concrète, pas sur la sanction d’une personne.",
+      "explicationBasque": "Prozedura eta sarbidea hobetzea eskatzen du, ez langile bat zigortzea.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-interpretation-2",
+      "niveau": "B2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Identifier un point de vue et adapter un registre professionnel.",
+      "texte": "Bezero batek hau idatzi dio antzokiari: « Sarrera erostean gurpil-aulkirako sarbidea bazegoela adierazi zen. Iritsi ginenean, ordea, alboko atea itxita zegoen eta langileak ez zekien giltza non zegoen. Azkenean sartu ahal izan ginen, baina emanaldiaren hasiera galdu genuen. Ez dut langile jakin bat seinalatu nahi; prozedura argiagoa eta hurrengo saiorako sarbidea bermatuko duen erantzuna eskertuko nituzke. » Mezuak gorabehera zehatza deskribatzen du eta etorkizuneko konponbidea eskatzen du. Bezeroak ez du baieztatzen antzokia beti irisgarritasunik gabe dagoenik, eta ez du oraindik dirua itzultzeko eskatu.",
+      "enonce": "Zein erantzun litzateke egokiena mezuari?",
+      "enonceFrancais": "Quelle réponse serait la mieux adaptée au message ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Beste antzoki guztien prezioak bidali."
+        },
+        {
+          "id": "b",
+          "texte": "Bezeroak edozein kasutan errua duela esan."
+        },
+        {
+          "id": "c",
+          "texte": "Ezinezkoa dela erantzun, egoera aztertu gabe."
+        },
+        {
+          "id": "d",
+          "texte": "Barkamena eskatu, gorabehera aztertu eta hurrengo saiorako sarbidea nola bermatuko den azaldu."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Une réponse pertinente reconnaît le problème et traite la demande de solution.",
+      "explicationBasque": "Erantzunak arazoa aitortu eta eskatutako konponbideari heldu behar dio.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-B2-interpretation-3",
+      "niveau": "B2",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Identifier un point de vue et adapter un registre professionnel.",
+      "texte": "Elkarteko kide batek honela amaitu du mezua: « Egin duzuen lana eskertzen dut. Hala ere, dokumentua bidali aurretik datuen jatorria azaltzea komeniko litzateke. Ez dut emaitza baztertzen; irakurleek oinarria egiaztatu ahal izatea nahi dut. »",
+      "enonce": "Zein da azken mezuaren egilearen jarrera?",
+      "enonceFrancais": "Quelle est la position de l’auteur du dernier message ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Iturrien azalpena nahikoa ez denez, emaitzak baztertu eta egitarau berria prestatzea eskatu du, egindako lana baloratu arren."
+        },
+        {
+          "id": "b",
+          "texte": "Dokumentua ez irakurtzea gomendatzen du."
+        },
+        {
+          "id": "c",
+          "texte": "Lana aintzat hartzen du, baina iturrien gardentasuna hobetu nahi du."
+        },
+        {
+          "id": "d",
+          "texte": "Emaitza guztiak faltsuak direla baieztatzen du."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La réserve porte sur la transparence des sources et ne constitue pas un rejet des résultats.",
+      "explicationBasque": "Iturriak argitzea eskatzen du; ez ditu emaitzak baztertzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-B2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-information-1",
+      "niveau": "C1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Distinguer résultats, réserves méthodologiques et portée d’un compte rendu.",
+      "texte": "Unibertsitateak ikasleen mugikortasunari buruz argitaratu duen txostenak dio bizikletaren erabilera handitu egin dela azken bi urteetan. Inkestatutakoen artean, autobusa erabiltzen zuten batzuek bizikletara jo dute; hala ere, autoa egunero erabiltzen dutenen proportzioa ia ez da aldatu. Egileek azpimarratu dute inkesta borondatez bete dela, eta, hortaz, litekeena dela bizikletaz ibiltzen direnek besteek baino interes handiagoa izatea erantzuteko. Horrek ez du igoera gezurtatzen, baina haren tamaina herritar guztiengan zenbateraino islatzen den zuhurtziaz interpretatzera behartzen du. Txostenak ez du neurri bakar bat arrakastaren kausatzat aurkezten: bide berriak, aparkaleku seguruak eta garraio publikoaren ordutegiak batera aztertzea gomendatzen du. Bestalde, lagin bera hainbat urtez jarraitzea proposatzen du, aldaketak norbanakoen ohituretan gertatzen diren ala erantzuten duten pertsonak urtero aldatzen diren bereizteko. Beraz, lehen emaitzak joera baten zantzu gisa aurkezten ditu, ez politika jakin baten behin betiko froga gisa.",
+      "enonce": "Zein irakurketak gordetzen ditu txostenaren mugak?",
+      "enonceFrancais": "Quelle lecture conserve les limites du rapport ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Inkestak borondatezkoak direnez, egileek ondorioztatu dute bizikletaren erabileraren igoera ez dela gertatu eta jasotako datuak baztertu behar direla."
+        },
+        {
+          "id": "b",
+          "texte": "Igoeraren zantzuak daude, baina laginaren izaerak orokortzea mugatzen du."
+        },
+        {
+          "id": "c",
+          "texte": "Borondatezko inkestak edozein emaitza gezurtatzen du."
+        },
+        {
+          "id": "d",
+          "texte": "Bizikleta-bide berriak dira igoeraren kausa bakar frogatua."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Le rapport reconnaît une tendance sans garantir sa représentativité ni une cause unique.",
+      "explicationBasque": "Joeraren zantzuak onartzen ditu, baina ez ordezkagarritasun osoa edo kausa bakarra.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-information-2",
+      "niveau": "C1",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Distinguer résultats, réserves méthodologiques et portée d’un compte rendu.",
+      "texte": "Unibertsitateak ikasleen mugikortasunari buruz argitaratu duen txostenak dio bizikletaren erabilera handitu egin dela azken bi urteetan. Inkestatutakoen artean, autobusa erabiltzen zuten batzuek bizikletara jo dute; hala ere, autoa egunero erabiltzen dutenen proportzioa ia ez da aldatu. Egileek azpimarratu dute inkesta borondatez bete dela, eta, hortaz, litekeena dela bizikletaz ibiltzen direnek besteek baino interes handiagoa izatea erantzuteko. Horrek ez du igoera gezurtatzen, baina haren tamaina herritar guztiengan zenbateraino islatzen den zuhurtziaz interpretatzera behartzen du. Txostenak ez du neurri bakar bat arrakastaren kausatzat aurkezten: bide berriak, aparkaleku seguruak eta garraio publikoaren ordutegiak batera aztertzea gomendatzen du. Bestalde, lagin bera hainbat urtez jarraitzea proposatzen du, aldaketak norbanakoen ohituretan gertatzen diren ala erantzuten duten pertsonak urtero aldatzen diren bereizteko. Beraz, lehen emaitzak joera baten zantzu gisa aurkezten ditu, ez politika jakin baten behin betiko froga gisa.",
+      "enonce": "Zertarako proposatzen dute lagin bera jarraitzea?",
+      "enonceFrancais": "Pourquoi proposent-ils de suivre le même échantillon ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Bizikletaz ibiltzen diren parte-hartzaileak bakarrik mantentzeko, horrela gainerako herritarren ohiturak zuzenean neurtuko direlako."
+        },
+        {
+          "id": "b",
+          "texte": "Urtero galdera guztiak ezabatzeko."
+        },
+        {
+          "id": "c",
+          "texte": "Aurreko inkestak automatikoki baliogabetzeko."
+        },
+        {
+          "id": "d",
+          "texte": "Ohitura-aldaketa eta erantzuleen aldaketa bereizteko."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le suivi des mêmes personnes distingue un changement individuel d’un changement de composition du groupe.",
+      "explicationBasque": "Pertsona berberen ohitura-aldaketa eta taldearen osaera-aldaketa bereizten ditu.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-information-3",
+      "niveau": "C1",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Distinguer résultats, réserves méthodologiques et portée d’un compte rendu.",
+      "texte": "Irakurketa-programaren ebaluazioan, parte-hartzaileen puntuazioak hobetu dira. Txostenak, ordea, ez du pareko kontrol-talderik erabili, eta parte hartzaile batzuek aldi berean beste ikastaro bat egin dute. Egileek programaren balioa ukatu gabe diote hobekuntza osoa hari egoztea goizegi dela. Horregatik, datorren urtean baldintza antzekoetan dauden bi talderen bilakaera alderatuko dute. Parte hartzaileek gustura jardun dutela ere jaso dute, baina gogobetetasuna eta ikaskuntza-emaitza ez dituzte neurri baliokidetzat hartzen.",
+      "enonce": "Zein ondoriok gordetzen du txostenaren zuhurtzia?",
+      "enonceFrancais": "Quelle conclusion conserve la prudence du rapport ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Gogobetetasuna neurtzeak programaren eragin bereizia frogatzen du, beste alderaketarik gabe."
+        },
+        {
+          "id": "b",
+          "texte": "Hobekuntza ikusi da, baina programaren eragin bereizia oraindik ez dago zehaztuta."
+        },
+        {
+          "id": "c",
+          "texte": "Parte-hartzaileen hobekuntza programari bakarrik dagokio, aldi bereko ikastaroa gorabehera."
+        },
+        {
+          "id": "d",
+          "texte": "Kontrol-talderik ez dagoenez, puntuazioetan ikusi den hobekuntza ezin da benetakotzat hartu."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "L’amélioration observée est distinguée de son attribution causale à la seule intervention.",
+      "explicationBasque": "Ikusitako hobekuntza eta programari egoztea bereizten dira.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-formes-1",
+      "niveau": "C1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Interpréter modalité, condition et quantification dans un texte complexe.",
+      "texte": "Batzordeak ez du proposamena baztertu, baina ez du baldintzarik gabe onartu ere. Haren iritziz, egitasmoa bideragarria izan liteke, baldin eta finantzaketaren jarraitutasuna bermatuko balitz eta gastuen kontrol independentea ezarriko balitz. Bi baldintza horiek ez dira gauza bera: lehenak proiektuak urte bat baino gehiago iraun ahal izatea du xede; bigarrenak, berriz, dirua nola erabiltzen den egiaztatu ahal izatea. Txostenean ez da esaten baldintzak betetzeak arrakasta ziurtatuko lukeenik; betetzea beharrezkoa dela esaten da, egitasmoa arduraz abiarazteko. Halaber, onuradun guztiek laguntza bera jasoko dutenik ez da aurreikusten, haien beharrak ez direlako berdinak. Zenbatekoak zehazteko irizpideak argitaratzea proposatu dute, berdintasuna kasu guztietan kopuru berdina ematearekin nahasi ez dadin. Azken erabakia hurrengo bilerarako utzi dute.",
+      "enonce": "Zer balio du « bideragarria izan liteke » esapideak?",
+      "enonceFrancais": "Quelle valeur a la formule « bideragarria izan liteke » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Bideragarritasun posiblea adierazten du, baldintzen menpe."
+        },
+        {
+          "id": "b",
+          "texte": "Proiektua dagoeneko bideragarritzat jo dela adierazten du, eta aipatutako baldintzak ondorengo kudeaketa formalari baino ez dagozkiola."
+        },
+        {
+          "id": "c",
+          "texte": "Arrakasta ziurra eta baldintzarik gabea adierazten du."
+        },
+        {
+          "id": "d",
+          "texte": "Finantzaketa dagoeneko bermatuta dagoela frogatzen du."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "La possibilité modale reste soumise aux conditions énoncées.",
+      "explicationBasque": "Aukera baldintzen menpe aurkezten du; ez du arrakasta ziurtatzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-formes-2",
+      "niveau": "C1",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Interpréter modalité, condition et quantification dans un texte complexe.",
+      "texte": "Batzordeak ez du proposamena baztertu, baina ez du baldintzarik gabe onartu ere. Haren iritziz, egitasmoa bideragarria izan liteke, baldin eta finantzaketaren jarraitutasuna bermatuko balitz eta gastuen kontrol independentea ezarriko balitz. Bi baldintza horiek ez dira gauza bera: lehenak proiektuak urte bat baino gehiago iraun ahal izatea du xede; bigarrenak, berriz, dirua nola erabiltzen den egiaztatu ahal izatea. Txostenean ez da esaten baldintzak betetzeak arrakasta ziurtatuko lukeenik; betetzea beharrezkoa dela esaten da, egitasmoa arduraz abiarazteko. Halaber, onuradun guztiek laguntza bera jasoko dutenik ez da aurreikusten, haien beharrak ez direlako berdinak. Zenbatekoak zehazteko irizpideak argitaratzea proposatu dute, berdintasuna kasu guztietan kopuru berdina ematearekin nahasi ez dadin. Azken erabakia hurrengo bilerarako utzi dute.",
+      "enonce": "Zein baieztapen dator bat onuradunei buruzko pasartearekin?",
+      "enonceFrancais": "Quelle affirmation correspond au passage sur les bénéficiaires ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Zenbatekoak ez dira irizpideen arabera zehaztuko."
+        },
+        {
+          "id": "b",
+          "texte": "Beharrak berdinak direla baieztatzen da."
+        },
+        {
+          "id": "c",
+          "texte": "Onuradun guztiek kopuru bera jasoko dute."
+        },
+        {
+          "id": "d",
+          "texte": "Tratamendu bidezkoak ez du nahitaez zenbateko bera esan nahi."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le passage distingue équité et égalité mécanique des montants.",
+      "explicationBasque": "Beharrak desberdinak direnez, bidezko tratamendua ez da beti kopuru bera.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-formes-3",
+      "niveau": "C1",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Interpréter modalité, condition et quantification dans un texte complexe.",
+      "texte": "Kontseiluak azaldu du baimena emateak ez dakarrela jarduera edozein ordutegitan egiteko eskubidea. Baimendutako ordutegiaren barruan ere, zarata-mugak bete behar dira. Muga horiek betetzen direla egiaztatuko balitz, ez litzateke horregatik bakarrik baimen mugagabea emango: gainerako baldintzek indarrean jarraituko lukete. Eskaerak banan-banan aztertuko direla ere argitu dute, aurrekari bakar bat arau orokor bihur ez dadin.",
+      "enonce": "Zein ondorio ateratzea eragozten du testuak?",
+      "enonceFrancais": "Quelle déduction le texte empêche-t-il de faire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Baimendutako orduetan ere zarata-mugak bete behar direla."
+        },
+        {
+          "id": "b",
+          "texte": "Aurrekari bat aintzat hartuta ere, eskaera berria bere baldintzetan aztertuko dela."
+        },
+        {
+          "id": "c",
+          "texte": "Zarata-mugak betetzeak, berez, baimen mugagabea dakarrela."
+        },
+        {
+          "id": "d",
+          "texte": "Zarata-mugak betetzen direla egiaztatu ondoren gainerako baldintzak indarrean geratzen direla."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Respecter une condition ne suffit pas à faire disparaître les autres.",
+      "explicationBasque": "Baldintza bat betetzeak ez ditu gainerakoak indargabetzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-liens-1",
+      "niveau": "C1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Identifier une reprise, une reformulation et une progression argumentative.",
+      "texte": "Artikuluak administrazioaren gardentasuna ez du dokumentu guztiak sarean jartzearekin parekatzen. Egilearen ustez, datuak eskuragarri egotea ezinbesteko lehen urratsa da, baina ez da nahikoa herritarrek erabakiak ulertzeko. Informazio kopuru handiak, antolatu gabe emanez gero, argitu beharrean ilundu egin dezake erabakiaren oinarria. Horrek ez du esan nahi dokumentu gutxiago argitaratu behar direnik; aitzitik, dokumentuen arteko harremanak eta erabilitako irizpideak azaltzea eskatzen du. Bestela esanda, gardentasunaren kalitatea ez litzateke fitxategi kopuruarekin soilik neurtu behar, baizik eta datuak egiaztatzeko eta erabakiaren logika berreraikitzeko ematen duten aukerarekin. Ildo horretatik, artikuluak datu gordinak eta azalpen ulergarriak osagarritzat jotzen ditu. Azalpenak ez luke jatorrizko informazioa ordeztu behar, eta datu gordinek ez lukete azalpena beharrezkoa ez dela esateko aitzakia izan behar.",
+      "enonce": "Zeri egiten dio erreferentzia « horrek » hitzak?",
+      "enonceFrancais": "À quoi renvoie « horrek » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Dokumentu gutxiago argitaratzeko hartu den erabakiari, aurreko esaldiek informazioa ez zabaltzea proposatzen baitute."
+        },
+        {
+          "id": "b",
+          "texte": "Dokumentu guztiak ezabatzeko proposamenari."
+        },
+        {
+          "id": "c",
+          "texte": "Antolatu gabeko informazioak erabakiaren oinarria ilun dezakeen ideiari."
+        },
+        {
+          "id": "d",
+          "texte": "Azalpenak inoiz beharrezkoak ez diren baieztapenari."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La reprise vise le risque d’opacité créé par une accumulation non structurée.",
+      "explicationBasque": "Antolatu gabeko informazioaren iluntasun-arriskua berreskuratzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-liens-2",
+      "niveau": "C1",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Identifier une reprise, une reformulation et une progression argumentative.",
+      "texte": "Artikuluak administrazioaren gardentasuna ez du dokumentu guztiak sarean jartzearekin parekatzen. Egilearen ustez, datuak eskuragarri egotea ezinbesteko lehen urratsa da, baina ez da nahikoa herritarrek erabakiak ulertzeko. Informazio kopuru handiak, antolatu gabe emanez gero, argitu beharrean ilundu egin dezake erabakiaren oinarria. Horrek ez du esan nahi dokumentu gutxiago argitaratu behar direnik; aitzitik, dokumentuen arteko harremanak eta erabilitako irizpideak azaltzea eskatzen du. Bestela esanda, gardentasunaren kalitatea ez litzateke fitxategi kopuruarekin soilik neurtu behar, baizik eta datuak egiaztatzeko eta erabakiaren logika berreraikitzeko ematen duten aukerarekin. Ildo horretatik, artikuluak datu gordinak eta azalpen ulergarriak osagarritzat jotzen ditu. Azalpenak ez luke jatorrizko informazioa ordeztu behar, eta datu gordinek ez lukete azalpena beharrezkoa ez dela esateko aitzakia izan behar.",
+      "enonce": "Zein harreman proposatzen du datu gordinen eta azalpenen artean?",
+      "enonceFrancais": "Quelle relation propose-t-il entre données brutes et explications ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Azalpenek datu guztiak ordeztea."
+        },
+        {
+          "id": "b",
+          "texte": "Datu gordinek azalpen oro alferrikako bihurtzea."
+        },
+        {
+          "id": "c",
+          "texte": "Elkar osatzea, bata bestearen ordezko bihurtu gabe."
+        },
+        {
+          "id": "d",
+          "texte": "Bien artean loturarik ez dagoela."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La double réserve finale refuse de remplacer l’un par l’autre.",
+      "explicationBasque": "Amaierako bi oharrek elkarren osagarri direla zehazten dute.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-liens-3",
+      "niveau": "C1",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Identifier une reprise, une reformulation et une progression argumentative.",
+      "texte": "Txosten berriak dio zerbitzuaren erabilera jaitsi dela. Aurrekoak, berriz, erabiltzaileen gogobetetasuna handia zela zioen. Itxuraz aurkakoak diruditen arren, bi emaitzek ez dute elkar gezurtatzen: bata erabileraren maiztasunari dagokio; bestea, zerbitzua erabili dutenen balorazioari. Bereizketa hori baztertuz gero, datuek erakusten ez duten kontraesan bat sortuko genuke.",
+      "enonce": "Zein funtzio du azken testuko bi puntuen ondoko azalpenak?",
+      "enonceFrancais": "Quelle fonction remplit l’explication après les deux-points du dernier texte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Erabilera jaitsi dela ikusita, aurreko gogobetetasun-neurketa baliogabetu eta bi emaitzak neurri bakarrean ordeztea justifikatzea."
+        },
+        {
+          "id": "b",
+          "texte": "Bi emaitzak zergatik ez diren kontraesankorrak argitzea."
+        },
+        {
+          "id": "c",
+          "texte": "Aurreko txostena gezurra dela baieztatzea."
+        },
+        {
+          "id": "d",
+          "texte": "Gogobetetasuna jaitsi dela frogatzea."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "L’explication distingue les objets mesurés par les deux rapports.",
+      "explicationBasque": "Bi txostenek neurtzen dituzten alderdiak bereizten ditu.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-interpretation-1",
+      "niveau": "C1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Interpréter une réserve implicite et le registre d’une prise de position.",
+      "texte": "Batzarraren hasieran, hiru kidek proiektuaren garrantzia azpimarratu dute, baina inork ez du hurrengo asteko lan-txandetarako izena eman. Arduradunak guztiei eskertu dizkie aldeko hitzak. « Pozgarria da hainbeste babes entzutea; are pozgarriagoa litzateke babesa hurrengo asteko lan-txandetan ere ikustea », gehitu du, zerrenda mahai gainean utzita. Aurreko astean lagundu zuen kide batek beste egun bat aukeratu du; beste batek galdetu du etxetik egin daitekeen lanik badagoen. Arduradunak baietz erantzun dio eta zerrendari beste zutabe bat erantsi dio. Bileraren amaieran, hutsik geratzen ziren txandak posta bidez bidaltzea adostu dute. Aktan jasota geratu da parte hartzea borondatezkoa izango dela.",
+      "enonce": "Zein asmo dago ondoen sostengatuta arduradunaren hitzetan?",
+      "enonceFrancais": "Quelle intention est la mieux étayée par les propos du responsable ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Pertsona jakin bat umiliatu nahi duela ziurtatzea."
+        },
+        {
+          "id": "b",
+          "texte": "Orain arteko lan guztia alferrikakoa dela adieraztea."
+        },
+        {
+          "id": "c",
+          "texte": "Ahozko babesari ekarpen praktikoa gehitzeko eskatzea."
+        },
+        {
+          "id": "d",
+          "texte": "Boluntario guztiak derrigortzeko erabakia hartzea."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La phrase appelle une participation concrète sans désigner une cible individuelle.",
+      "explicationBasque": "Ekarpen praktikoa eskatzen du, inor zehazki seinalatu gabe.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-interpretation-2",
+      "niveau": "C1",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Interpréter une réserve implicite et le registre d’une prise de position.",
+      "texte": "Batzarraren hasieran, hiru kidek proiektuaren garrantzia azpimarratu dute, baina inork ez du hurrengo asteko lan-txandetarako izena eman. Arduradunak guztiei eskertu dizkie aldeko hitzak. « Pozgarria da hainbeste babes entzutea; are pozgarriagoa litzateke babesa hurrengo asteko lan-txandetan ere ikustea », gehitu du, zerrenda mahai gainean utzita. Aurreko astean lagundu zuen kide batek beste egun bat aukeratu du; beste batek galdetu du etxetik egin daitekeen lanik badagoen. Arduradunak baietz erantzun dio eta zerrendari beste zutabe bat erantsi dio. Bileraren amaieran, hutsik geratzen ziren txandak posta bidez bidaltzea adostu dute. Aktan jasota geratu da parte hartzea borondatezkoa izango dela.",
+      "enonce": "Zer bereizketa gorde behar du interpretazio zuhur batek?",
+      "enonceFrancais": "Quelle distinction une interprétation prudente doit-elle conserver ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Arduradunak boluntarioen zerrenda zabaldu duenez, orain arteko parte-hartzaileek laguntzeko betebeharra onartu dutela ondorioztatzea."
+        },
+        {
+          "id": "b",
+          "texte": "Zeharkako eskaera oro mehatxu juridikoa dela esatea."
+        },
+        {
+          "id": "c",
+          "texte": "Eskaera zeharkakoa ulertzea eta asmo pertsonal ziurra egoztea bereiztea."
+        },
+        {
+          "id": "d",
+          "texte": "Boluntarioen zerrendak derrigortasuna frogatzen duela esatea."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Un sens indirect peut être soutenu sans rendre certaine une intention psychologique précise.",
+      "explicationBasque": "Zeharkako esanahia ondoriozta daiteke, asmo pertsonal zehatza ziurtatu gabe.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C1-interpretation-3",
+      "niveau": "C1",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Interpréter une réserve implicite et le registre d’une prise de position.",
+      "texte": "Irakurle batek txostenaren egileari idatzi dio, galdetegiari erantzun ez diotenen egoera ondorioetan kontuan hartu ote duen galdetzeko. Egileak honela erantzun dio: « Eskertzen dut irakurketa arretatsua. Ondorio nagusia mantentzen dut, baina erabilitako laginaren mugak argiago azalduko ditut. Erantzun ez dutenen iritzia ez dugu jaso; ez litzateke zuzena haiena ere badakigula iradokitzea. Hurrengo bertsioan datuak nori dagozkion zehaztuko dut, emaitza orokortzat har ez dadin. » Amaieran, egileak zuzendutako pasartea berriz bidaliko diola esan dio irakurleari.",
+      "enonce": "Zein laburpenek errespetatzen du egilearen erantzuna?",
+      "enonceFrancais": "Quel résumé respecte la réponse de l’auteur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ondorio osoa bertan behera utzi du."
+        },
+        {
+          "id": "b",
+          "texte": "Laginak inolako mugarik ez duela frogatu du."
+        },
+        {
+          "id": "c",
+          "texte": "Ondorioa mantentzen du, baina mugen azalpena hobetu nahi du."
+        },
+        {
+          "id": "d",
+          "texte": "Irakurlea ezgaitzat jo du."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "L’auteur accepte de préciser une limite sans renoncer à toute sa conclusion.",
+      "explicationBasque": "Muga argitu nahi du, ondorio nagusia baztertu gabe.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C1-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-information-1",
+      "niveau": "C2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Reconstruire fidèlement une argumentation abstraite à portée restreinte.",
+      "texte": "Saiakerak ez du zalantzan jartzen neurketek erabaki publikoetan duten balioa; zalantzan jartzen duena da neurtzen erraza dena garrantzitsuena dela oharkabean onartzea. Adibide gisa, liburutegi baten balioa mailegu kopuruarekin bakarrik identifikatzea aipatzen du. Zenbaki horrek erabileraren alderdi bat argitzen du, baina ez du berez jasotzen bakarrik dagoen pertsona batek han aurkitzen duen harremana, ezta etxean ikasteko tokirik ez duenak aurkitzen duen aukera ere. Egileak ez du eskatzen alderdi horiek guztiak adierazle bakarrean sartzeko ahalegin are handiagoa egitea: beste adierazle batek ere bere hautapenak eta itsuguneak izango lituzkeela ohartarazten du. Horregatik, datuak baztertu ordez, datuek zer erakusten duten eta zer uzten duten kanpoan eztabaidatzeko tokia aldarrikatzen du. Arrazoi emate hori ez litzateke teknikarien hutsegitearen froga izango, erabakiaren izaera politikoaren aitortza baizik. Saiakeraren ondorioa, beraz, ez da neurketarik gabe erabakitzea, neurketak erabakiaren ordez erabakitzen ari direla ez sinestea baizik.",
+      "enonce": "Zein laburpen da egilearen ondorioarekiko leialena?",
+      "enonceFrancais": "Quel résumé est le plus fidèle à la conclusion ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Neurketa zaharren ordez adierazle bakar zehatzago bat prestatzea, hark balio guztiak bildu eta erabaki politikoaren beharra gaindituko lukeelako."
+        },
+        {
+          "id": "b",
+          "texte": "Teknikarien hutsak dira erabaki politiko guztien kausa bakarra."
+        },
+        {
+          "id": "c",
+          "texte": "Adierazle bakar hobe batek balio guztien eztabaida amaituko luke."
+        },
+        {
+          "id": "d",
+          "texte": "Neurketak erabili behar dira, haien mugak eta erabakiaren erantzukizuna esplizitatuz."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "La conclusion conserve les mesures mais refuse de leur déléguer entièrement le jugement.",
+      "explicationBasque": "Neurketak mantentzen ditu, baina ez erabakiaren erantzukizunaren ordezko gisa.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-information-2",
+      "niveau": "C2",
+      "competence": "information",
+      "difficulte": 1,
+      "objectif": "Reconstruire fidèlement une argumentation abstraite à portée restreinte.",
+      "texte": "Saiakerak ez du zalantzan jartzen neurketek erabaki publikoetan duten balioa; zalantzan jartzen duena da neurtzen erraza dena garrantzitsuena dela oharkabean onartzea. Adibide gisa, liburutegi baten balioa mailegu kopuruarekin bakarrik identifikatzea aipatzen du. Zenbaki horrek erabileraren alderdi bat argitzen du, baina ez du berez jasotzen bakarrik dagoen pertsona batek han aurkitzen duen harremana, ezta etxean ikasteko tokirik ez duenak aurkitzen duen aukera ere. Egileak ez du eskatzen alderdi horiek guztiak adierazle bakarrean sartzeko ahalegin are handiagoa egitea: beste adierazle batek ere bere hautapenak eta itsuguneak izango lituzkeela ohartarazten du. Horregatik, datuak baztertu ordez, datuek zer erakusten duten eta zer uzten duten kanpoan eztabaidatzeko tokia aldarrikatzen du. Arrazoi emate hori ez litzateke teknikarien hutsegitearen froga izango, erabakiaren izaera politikoaren aitortza baizik. Saiakeraren ondorioa, beraz, ez da neurketarik gabe erabakitzea, neurketak erabakiaren ordez erabakitzen ari direla ez sinestea baizik.",
+      "enonce": "Zer ukatzen du adierazle bakar berriari buruzko oharrak?",
+      "enonceFrancais": "Que refuse la remarque sur un nouvel indicateur unique ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Datuak alderdi batzuk argitzeko erabil daitezkeela."
+        },
+        {
+          "id": "b",
+          "texte": "Liburutegien erabilera azter daitekeela."
+        },
+        {
+          "id": "c",
+          "texte": "Erabakiaren oinarriak azaldu behar direla."
+        },
+        {
+          "id": "d",
+          "texte": "Adierazle berriak hautapen eta itsugune guztiak desagerraraziko lituzkeela."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le texte refuse une solution totale par un seul indicateur, sans rejeter les données.",
+      "explicationBasque": "Adierazle bakarraren konponbide osoa ukatzen du, datuen balioa ukatu gabe.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-information-3",
+      "niveau": "C2",
+      "competence": "information",
+      "difficulte": 2,
+      "objectif": "Reconstruire fidèlement une argumentation abstraite à portée restreinte.",
+      "texte": "Artikuluak dio arau baten salbuespena onartzeak ez duela nahitaez araua hutsaltzen. Salbuespena arrazoitu gabe zabaltzeak bai, ordea: orduan ez litzateke jakingo arauak zer egoera bereizten dituen. Egilearen ustez, kasu zail batek ez du arau orokor baten beharra ezabatzen; haren aplikazioa azaltzeko betebeharra areagotzen du. Horregatik, testuak ez du malgutasuna eta arbitrariotasuna parekatzen. Lehenak irizpideak egoerara egokitzea eskatzen du; bigarrenak, irizpiderik eman gabe erabakitzea.",
+      "enonce": "Zein ondoriok gordetzen du malgutasunaren eta arbitrariotasunaren arteko bereizketa?",
+      "enonceFrancais": "Quelle conclusion conserve la distinction entre souplesse et arbitraire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Arauaren salbuespena arrazoituta onartzen den bakoitzean, antzeko eskaera guztiak azalpen gehigarririk gabe onartu behar direla."
+        },
+        {
+          "id": "b",
+          "texte": "Salbuespen bakoitzak arau guztien balioa ezabatzen du."
+        },
+        {
+          "id": "c",
+          "texte": "Egoera bereziak kontuan hartzeak irizpideak azaltzea eskatzen du."
+        },
+        {
+          "id": "d",
+          "texte": "Malgutasunak edozein azalpen baztertzea eskatzen du."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "La souplesse motivée conserve l’exigence de justification.",
+      "explicationBasque": "Malgutasunak ez du arrazoitzeko betebeharra kentzen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-formes-1",
+      "niveau": "C2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Préserver la portée de la négation, des restrictions et des modalités.",
+      "texte": "« Ez dute aztertutako neurri guztiek emaitza bera eman », dio behin-behineko txostenaren lehen ondorioak. Aurrekontu handieneko bi egitasmoetan hobekuntza apala jaso da; kostu txikiagoko beste batean, berriz, hasierako helburua gainditu dute. Azken horretako arduradunak ohartarazi du taldeak lehendik ere bazuela antzeko lanetan esperientzia. Batzordearen oharrean honela jaso dute: « Kostua jaistea ez da nahitaez emaitza hobetzeko oztopo, baina ez dugu oztoporik ez egotea hobekuntzaren bermetzat hartuko. » Datorren urteko aurrekontua zehazteko eskatu dietenean, egileek oraingoz gastuaren eta emaitzaren arteko lotura bakun bat ez ezartzea gomendatu dute. Beste hamabi hilabeteko jarraipena egingo da, taldeetako kideak aldatu ondoren emaitzek irauten duten ikusteko. Eranskinean egitasmo bakoitzaren neurriak jaso dira, batezbesteko orokor batek haien arteko aldea ezkuta ez dezan.",
+      "enonce": "Zer ondorioztatzen da lehen esalditik, haren esanahia indartu gabe?",
+      "enonceFrancais": "Que déduit-on de la première phrase sans en renforcer le sens ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Neurri guztien emaitzak ez direla berdinak izan."
+        },
+        {
+          "id": "b",
+          "texte": "Aztertutako neurrietatik bakar batek ere ez duela aurreikusitako emaitzarik lortu, eta txostenak porrot orokor hori baieztatzen duela."
+        },
+        {
+          "id": "c",
+          "texte": "Emaitzak ezin direla inolaz alderatu."
+        },
+        {
+          "id": "d",
+          "texte": "Neurri bakar batek ere ez duela emaitzarik izan."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "La négation de l’uniformité ne signifie pas un échec universel.",
+      "explicationBasque": "Berdintasun osoa ukatzea ez da porrot orokorra baieztatzea.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-formes-2",
+      "niveau": "C2",
+      "competence": "formes",
+      "difficulte": 1,
+      "objectif": "Préserver la portée de la négation, des restrictions et des modalités.",
+      "texte": "« Ez dute aztertutako neurri guztiek emaitza bera eman », dio behin-behineko txostenaren lehen ondorioak. Aurrekontu handieneko bi egitasmoetan hobekuntza apala jaso da; kostu txikiagoko beste batean, berriz, hasierako helburua gainditu dute. Azken horretako arduradunak ohartarazi du taldeak lehendik ere bazuela antzeko lanetan esperientzia. Batzordearen oharrean honela jaso dute: « Kostua jaistea ez da nahitaez emaitza hobetzeko oztopo, baina ez dugu oztoporik ez egotea hobekuntzaren bermetzat hartuko. » Datorren urteko aurrekontua zehazteko eskatu dietenean, egileek oraingoz gastuaren eta emaitzaren arteko lotura bakun bat ez ezartzea gomendatu dute. Beste hamabi hilabeteko jarraipena egingo da, taldeetako kideak aldatu ondoren emaitzek irauten duten ikusteko. Eranskinean egitasmo bakoitzaren neurriak jaso dira, batezbesteko orokor batek haien arteko aldea ezkuta ez dezan.",
+      "enonce": "Zer aldatuko litzateke « oraingoz » kenduta?",
+      "enonceFrancais": "Que changerait la suppression de « oraingoz » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ondorioa kontrakoa bihurtuko litzateke nahitaez."
+        },
+        {
+          "id": "b",
+          "texte": "Kostu txikiagoa ezin dela egon adieraziko litzateke."
+        },
+        {
+          "id": "c",
+          "texte": "Ondorioaren behin-behinekotasuna gutxiago markatuko litzateke."
+        },
+        {
+          "id": "d",
+          "texte": "Aurreko datuak automatikoki ezabatuko lirateke."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Le marqueur limite temporellement la conclusion ; le retirer efface cette réserve.",
+      "explicationBasque": "Ondorioa denboran mugatzen du; kentzeak muga hori ezkutatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-formes-3",
+      "niveau": "C2",
+      "competence": "formes",
+      "difficulte": 2,
+      "objectif": "Préserver la portée de la négation, des restrictions et des modalités.",
+      "texte": "Taldeko zenbait kide ez daude erabakiaren aurka, erabakia hartzeko moduaren aurka baizik. Idazkariak ohartarazi du « ez daude aurka » aipatzeak bakarrik ez duela haien jarrera behar bezala jasotzen: objekzioaren xedea da gakoa. Aldi berean, « zenbait » ordez « guztiak » jartzeak desadostasunaren hedadura handituko luke. Bi aldaketak txikiak dirudite hitz kopuruari begiratuta, baina jarrera kolektiboaren irudi desberdina emango lukete.",
+      "enonce": "Zein laburpenek gordetzen ditu azken testuko bi mugak?",
+      "enonceFrancais": "Quel résumé conserve les deux restrictions du dernier texte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Talde osoak erabakiaren edukia onartzen duela, nahiz eta kide batzuek haien iritzia jasotzeko erabilitako hitzak aldatu nahi dituzten."
+        },
+        {
+          "id": "b",
+          "texte": "Kide guztiek prozedura eta erabakia baldintzarik gabe onartzen dituzte."
+        },
+        {
+          "id": "c",
+          "texte": "Kide batzuek erabakia hartzeko modua kritikatzen dute, ez erabakia bera."
+        },
+        {
+          "id": "d",
+          "texte": "Inork ez du erabakitzeko moduari buruzko objekziorik."
+        }
+      ],
+      "reponseID": "c",
+      "explication": "Il faut conserver à la fois la portée de certains et l’objet exact de la critique.",
+      "explicationBasque": "Zenbait kide direla eta kritikaren xedea prozedura dela gorde behar dira.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-liens-1",
+      "niveau": "C2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Distinguer les voix, les reprises et un retournement argumentatif.",
+      "texte": "Kritikariak honela amaitu du eleberriari buruzko iruzkina: « Amaiera lasaigarria da, baina ez pertsonaiek bakea aurkitu dutelako. Anaiak ez dio arrebari erantzuten eta azken gutuna zabaldu gabe geratzen da. Narratzaileak, ordura arte denaren giltza izango zuela zirudien hark, ez digu azken giltzarik eskaintzen. Hori eskertzen diot: pertsonaien arteko tartea gure ordez ez ixtea. » Handik astebetera, argitaletxeak iruzkinaren aipua jarri du azalean: « Amaiera lasaigarria. » Iragarkiko irudian bi anai-arreba besarkatuta agertzen dira. Kritikariak editoreari idatzi dio aipuaren hitzak bereak direla aitortuz, baina haren ondoko esaldiak ere jasotzeko eskatuz. Editoreak erantzun dio azalean ez dagoela iruzkin osoarentzako tokirik. Kritikariak, orduan, aipua kentzeko edo irudia aldatzeko aukera eskaini dio. Ez du eleberriaren amaiera berridaztea eskatu.",
+      "enonce": "Zeri dagokio « lasaigarria » kritikariaren erabileran?",
+      "enonceFrancais": "À quoi se rapporte « lasaigarria » dans l’usage du critique ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Narratzaileak gatazka azalpen orojakile batez ez ixteari."
+        },
+        {
+          "id": "b",
+          "texte": "Pertsonaien arteko azken adiskidetzeari, narratzaileak gatazkaren azalpen orojakilea eman ondoren irakurleari bakea eskaintzen diolako."
+        },
+        {
+          "id": "c",
+          "texte": "Gatazkaren azalpen bakarra frogatzeari."
+        },
+        {
+          "id": "d",
+          "texte": "Argitaletxeak eleberria berridatzi izanari."
+        }
+      ],
+      "reponseID": "a",
+      "explication": "Le commentaire attribue la valeur à un choix narratif, pas à une réconciliation des personnages.",
+      "explicationBasque": "Balorazioa hautu narratiboari dagokio, ez pertsonaien adiskidetzeari.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-liens-2",
+      "niveau": "C2",
+      "competence": "liens",
+      "difficulte": 1,
+      "objectif": "Distinguer les voix, les reprises et un retournement argumentatif.",
+      "texte": "Kritikariak honela amaitu du eleberriari buruzko iruzkina: « Amaiera lasaigarria da, baina ez pertsonaiek bakea aurkitu dutelako. Anaiak ez dio arrebari erantzuten eta azken gutuna zabaldu gabe geratzen da. Narratzaileak, ordura arte denaren giltza izango zuela zirudien hark, ez digu azken giltzarik eskaintzen. Hori eskertzen diot: pertsonaien arteko tartea gure ordez ez ixtea. » Handik astebetera, argitaletxeak iruzkinaren aipua jarri du azalean: « Amaiera lasaigarria. » Iragarkiko irudian bi anai-arreba besarkatuta agertzen dira. Kritikariak editoreari idatzi dio aipuaren hitzak bereak direla aitortuz, baina haren ondoko esaldiak ere jasotzeko eskatuz. Editoreak erantzun dio azalean ez dagoela iruzkin osoarentzako tokirik. Kritikariak, orduan, aipua kentzeko edo irudia aldatzeko aukera eskaini dio. Ez du eleberriaren amaiera berridaztea eskatu.",
+      "enonce": "Zergatik da arazoa publizitateko aipua?",
+      "enonceFrancais": "Pourquoi la citation publicitaire pose-t-elle problème ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Kritikariak lasaigarri hitza ez erabiltzea erabaki zuelako, iruzkina bukatu aurretik."
+        },
+        {
+          "id": "b",
+          "texte": "Hitz berak gordeta ere, balorazioaren erreferentzia eta arrazoibidea aldatu dituelako."
+        },
+        {
+          "id": "c",
+          "texte": "Aipuak eleberriaren amaiera aldatzeko eskaera egiten duelako, kritikariaren onespenik gabe."
+        },
+        {
+          "id": "d",
+          "texte": "Kritikariak iruzkin osoa azalean ematea ezinbestekotzat jo duelako, beste aukerarik onartu gabe."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "La fidélité littérale ne suffit pas si la relation qui détermine le sens est supprimée.",
+      "explicationBasque": "Hitzak gordetzea ez da nahikoa haien esanahia zehazten duen lotura kentzen bada.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-liens-3",
+      "niveau": "C2",
+      "competence": "liens",
+      "difficulte": 2,
+      "objectif": "Distinguer les voix, les reprises et un retournement argumentatif.",
+      "texte": "Zutabeak udalaren agerraldiko esaldiarekin egiten du sarrera: « Inor ez da atzean geratuko. » Ondoren, ordutegi berria ezarri zenetik gaueko langile batek etxera itzultzeko bi autobus hartu behar dituela kontatzen du, lehen bakarra hartzen zuen lekuan. Udalaren arabera, erabiltzaile gehienen bidaia laburtu da; langileak ez du datu hori ukatzen, baina bere azken lotura galdu duela dio. Zutabegileak azken autobusa joaten ikusten du geralekutik. Amaierako lerroa hau da: « Inor ez da atzean geratuko? »",
+      "enonce": "Zer egiten du hasierako esaldiaren azken errepikapenak?",
+      "enonceFrancais": "Que fait la reprise finale de la phrase initiale ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Udalak aipatutako langileei nahita oztopoak jarri dizkiela ondorioztatzen du, galdera-ikurrak asmo hori frogatzen duelako."
+        },
+        {
+          "id": "b",
+          "texte": "Aldarrikapena kasu zehatzen aurrean zalantzan jartzen du."
+        },
+        {
+          "id": "c",
+          "texte": "Udalaren esaldia daturik gabe berresten du."
+        },
+        {
+          "id": "d",
+          "texte": "Udalak nahita kalte egin duela frogatzen du."
+        }
+      ],
+      "reponseID": "b",
+      "explication": "Le point d’interrogation réoriente la citation à la lumière des obstacles décrits.",
+      "explicationBasque": "Galdera-ikurrak aldarrikapena aurreko oztopoen argitan aztertzea eskatzen du.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-interpretation-1",
+      "niveau": "C2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Interpréter ironie, sous-entendu et prise de distance sans surinterpréter.",
+      "texte": "Batzordeak urtebete eman du erabaki bat hartzeko. Lehen hiru hilabeteak txosten bat eskatzera joan ziren; hura iritsita, beste lantalde bat osatzea hobetsi zuten, txostenaren ondorioak aztertzeko. Lantaldeak garaiz amaitu zuen lana, baina azken bileran arazo nagusia datorren urterako uztea adostu dute. Orduan, kide batek paperak poliki bildu eta esan du: « Zorionez, azkartasunak ez gaitu gehiegi nekatu. » Ondokoak irribarre egin du; idazkariak, berriz, akta noiz bidali galdetu du. « Beste urtebete behintzat ez dezagun behar », erantsi du lehen kideak, bidalketari buruz ari ote zen argitu gabe. Mahaiburuak hurrengo bileraren data proposatu du, baina ez du aurreratu zer irtenbide aztertuko duten, ezta zer baliabide izango dituzten ere. Kideek data onartu dute. Atean, kazetari batek erabakiaren edukiaz galdetu dionean, kide berak esan dio aktaren zain egongo dela.",
+      "enonce": "Zein interpretazio dago hobekien oinarrituta?",
+      "enonceFrancais": "Quelle interprétation est la mieux étayée ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Kideak txostenen azkartasuna eskertzen du, arazoa argitzeko lana amaitutzat emanda."
+        },
+        {
+          "id": "b",
+          "texte": "Kideak idazkariaren bidalketa hutsa kritikatzen du, aurreko urteko prozesua ontzat emanda."
+        },
+        {
+          "id": "c",
+          "texte": "Kideak bileren erritmo pausatua defendatzen du, erabakia atzeratzea zuhurtziaren seinaletzat hartuta."
+        },
+        {
+          "id": "d",
+          "texte": "Kideak erabakitzeko geldotasuna ironiaz kritikatzen du."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "Le décalage avec le retard répété soutient la critique ironique, sans établir d’autres intentions.",
+      "explicationBasque": "Atzerapenaren testuinguruak geldotasunaren kritika sostengatzen du, ez beste asmo ziurrik.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-interpretation-2",
+      "niveau": "C2",
+      "competence": "interpretation",
+      "difficulte": 1,
+      "objectif": "Interpréter ironie, sous-entendu et prise de distance sans surinterpréter.",
+      "texte": "Batzordeak urtebete eman du erabaki bat hartzeko. Lehen hiru hilabeteak txosten bat eskatzera joan ziren; hura iritsita, beste lantalde bat osatzea hobetsi zuten, txostenaren ondorioak aztertzeko. Lantaldeak garaiz amaitu zuen lana, baina azken bileran arazo nagusia datorren urterako uztea adostu dute. Orduan, kide batek paperak poliki bildu eta esan du: « Zorionez, azkartasunak ez gaitu gehiegi nekatu. » Ondokoak irribarre egin du; idazkariak, berriz, akta noiz bidali galdetu du. « Beste urtebete behintzat ez dezagun behar », erantsi du lehen kideak, bidalketari buruz ari ote zen argitu gabe. Mahaiburuak hurrengo bileraren data proposatu du, baina ez du aurreratu zer irtenbide aztertuko duten, ezta zer baliabide izango dituzten ere. Kideek data onartu dute. Atean, kazetari batek erabakiaren edukiaz galdetu dionean, kide berak esan dio aktaren zain egongo dela.",
+      "enonce": "Zein baieztapenek gainditzen du testuak baimentzen duena?",
+      "enonceFrancais": "Quelle affirmation dépasse ce que le texte permet de conclure ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Kideak hurrengo erabakia urtebete baino lehen hartu nahi duela iradokitzen du."
+        },
+        {
+          "id": "b",
+          "texte": "Kideak ustezko lasaitasuna aipatzen du, batzordearen erritmoa zalantzan jartzeko."
+        },
+        {
+          "id": "c",
+          "texte": "Kidearen azken esaldiak epeari buruzko kexa aurreko esaldiarekin lotzen du."
+        },
+        {
+          "id": "d",
+          "texte": "Kideak nahi duen irtenbide zehatza esalditik bakarrik ezagutzen dugu."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "L’énoncé critique le délai sans donner le contenu d’une solution précise.",
+      "explicationBasque": "Epea kritikatzen du, baina ez du irtenbidearen eduki zehatza ematen.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    },
+    {
+      "id": "pos2-C2-interpretation-3",
+      "niveau": "C2",
+      "competence": "interpretation",
+      "difficulte": 2,
+      "objectif": "Interpréter ironie, sous-entendu et prise de distance sans surinterpréter.",
+      "texte": "Elkarrizketatzaileak galdetu dio idazleari zergatik iruditzen zaion hain sinesgarria eleberriko narratzailea, gertaera bera hiru bertsio desberdinetan kontatzen badu. Idazleak barre egin du: « Nire pertsonaiak beti egia esaten du; komeni zaion zatia, behintzat. » Ondoren, narratzaileak gutunaren data ematen duela gogorarazi du, baina gutuna nori ezkutatu zion aipatu gabe. « Datak egiaztatuta daude », gehitu du, « baina irakurleak beste lan bat ere badu. » Elkarrizketatzaileak hurrengo galderara jo du, pertsonaiari gezurti deitu gabe.",
+      "enonce": "Zein ñabardura sartzen du « komeni zaion zatia, behintzat » esaldiak?",
+      "enonceFrancais": "Quelle nuance introduit « komeni zaion zatia, behintzat » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Pertsonaiak egiazko datuak erabiltzen dituenez, besteei ematen dien irudia osoa eta interesik gabea dela bermatzen duela."
+        },
+        {
+          "id": "b",
+          "texte": "Pertsonaiak datu guztiak osorik ematen dituela."
+        },
+        {
+          "id": "c",
+          "texte": "Tonu arinak kritikaren esanahia ezabatzen duela."
+        },
+        {
+          "id": "d",
+          "texte": "Egiazko informazio partzialak ere irudi interesatua sor dezakeela."
+        }
+      ],
+      "reponseID": "d",
+      "explication": "La restriction porte sur la sélection d’une partie de la vérité, pas nécessairement sur un mensonge factuel.",
+      "explicationBasque": "Egiaren zati interesatua hautatzea kritikatzen du, ez nahitaez baieztapen faltsu bat.",
+      "reference": "CECRL-2020-lecture;HEOC-2021-C2-irakurmena",
+      "validationPedagogique": "a_relire"
+    }
+  ]
+}
