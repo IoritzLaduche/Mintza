@@ -1,0 +1,1326 @@
+{
+  "version": "2026-12-02-repetition-v1",
+  "description": "Écouter puis répéter, A1–B1 uniquement. Brouillons à relire et audios à produire.",
+  "exercices": [
+    {
+      "cleContenu": "mintza-oral-a1-saluer-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-saluer",
+        "titreLecon": "Saluer et faire connaissance",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Kaixo, egun on.",
+        "traduction": {
+          "fr": "Bonjour."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-saluer-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Kaixo, egun on."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-saluer-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-saluer",
+        "titreLecon": "Saluer et faire connaissance",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Ongi nago, eskerrik asko.",
+        "traduction": {
+          "fr": "Je vais bien, merci."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-saluer-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Ongi nago, eskerrik asko."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-cafe-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-cafe",
+        "titreLecon": "Commander au café",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Kafe bat, mesedez.",
+        "traduction": {
+          "fr": "Un café, s’il vous plaît."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-cafe-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Kafe bat, mesedez."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-cafe-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-cafe",
+        "titreLecon": "Commander au café",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Kontua, mesedez.",
+        "traduction": {
+          "fr": "L’addition, s’il vous plaît."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-cafe-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Kontua, mesedez."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-erosketak-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-erosketak",
+        "titreLecon": "Acheter et compter",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Bi sagar nahi ditut.",
+        "traduction": {
+          "fr": "Je voudrais deux pommes."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-erosketak-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Bi sagar nahi ditut."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-erosketak-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-erosketak",
+        "titreLecon": "Acheter et compter",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Zenbat balio du ogiak?",
+        "traduction": {
+          "fr": "Combien coûte le pain ?"
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-erosketak-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Zenbat balio du ogiak?"
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-lekuak-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-lekuak",
+        "titreLecon": "Trouver un lieu et lire un horaire",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Non dago liburutegia?",
+        "traduction": {
+          "fr": "Où est la bibliothèque ?"
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-lekuak-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Non dago liburutegia?"
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-lekuak-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-lekuak",
+        "titreLecon": "Trouver un lieu et lire un horaire",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Autobusa zortzietan dator.",
+        "traduction": {
+          "fr": "Le bus arrive à huit heures."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-lekuak-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Autobusa zortzietan dator."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-ohiturak-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-ohiturak",
+        "titreLecon": "Parler de ses habitudes",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Goizero zazpietan jaikitzen naiz.",
+        "traduction": {
+          "fr": "Chaque matin, je me lève à sept heures."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-ohiturak-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Goizero zazpietan jaikitzen naiz."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-ohiturak-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-ohiturak",
+        "titreLecon": "Parler de ses habitudes",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Asteburuetan lagunekin paseatzen dut.",
+        "traduction": {
+          "fr": "Le week-end, je me promène avec mes amis."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-ohiturak-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Asteburuetan lagunekin paseatzen dut."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-hitzordua-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-hitzordua",
+        "titreLecon": "Fixer et déplacer un rendez-vous",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Bihar seietan elkartuko gara.",
+        "traduction": {
+          "fr": "Nous nous retrouverons demain à six heures."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-hitzordua-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Bihar seietan elkartuko gara."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-hitzordua-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-hitzordua",
+        "titreLecon": "Fixer et déplacer un rendez-vous",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Ezin naiz gaur etorri. Bihar etorriko naiz.",
+        "traduction": {
+          "fr": "Je ne peux pas venir aujourd’hui. Je viendrai demain."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-hitzordua-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Ezin naiz gaur etorri. Bihar etorriko naiz."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-atzo-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-atzo",
+        "titreLecon": "Raconter une sortie passée",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Atzo lagunekin mendira joan nintzen.",
+        "traduction": {
+          "fr": "Hier, je suis allé à la montagne avec mes amis."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-atzo-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Atzo lagunekin mendira joan nintzen."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-atzo-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-atzo",
+        "titreLecon": "Raconter une sortie passée",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Euria egin zuen, baina ondo pasatu genuen.",
+        "traduction": {
+          "fr": "Il a plu, mais nous avons passé un bon moment."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-atzo-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Euria egin zuen, baina ondo pasatu genuen."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-bidea-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-bidea",
+        "titreLecon": "Comprendre un trajet et une consigne",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Zuzen joan eta gero ezkerrera biratu.",
+        "traduction": {
+          "fr": "Allez tout droit, puis tournez à gauche."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-bidea-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Zuzen joan eta gero ezkerrera biratu."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-bidea-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-bidea",
+        "titreLecon": "Comprendre un trajet et une consigne",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Autobusetik jaitsi ondoren, zubia zeharkatu.",
+        "traduction": {
+          "fr": "Après être descendu du bus, traversez le pont."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-bidea-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Autobusetik jaitsi ondoren, zubia zeharkatu."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-esperientzia-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-esperientzia",
+        "titreLecon": "Raconter une expérience et une difficulté",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Hasieran zaila iruditu zitzaidan, baina laguntzarekin ikasi nuen.",
+        "traduction": {
+          "fr": "Au début, cela m’a semblé difficile, mais j’ai appris avec de l’aide."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-esperientzia-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Hasieran zaila iruditu zitzaidan, baina laguntzarekin ikasi nuen."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-esperientzia-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-esperientzia",
+        "titreLecon": "Raconter une expérience et une difficulté",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Trena galdu nuenez, hurrengoaren zain geratu nintzen.",
+        "traduction": {
+          "fr": "Comme j’avais raté le train, j’ai attendu le suivant."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-esperientzia-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Trena galdu nuenez, hurrengoaren zain geratu nintzen."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-iritzia-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-iritzia",
+        "titreLecon": "Donner son avis et le justifier",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Nire ustez, liburutegia beranduago ixtea komeni da.",
+        "traduction": {
+          "fr": "À mon avis, il convient de fermer la bibliothèque plus tard."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-iritzia-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Nire ustez, liburutegia beranduago ixtea komeni da."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-iritzia-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-iritzia",
+        "titreLecon": "Donner son avis et le justifier",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Proposamena gustatzen zait, jende gehiagok parte hartu ahal izango duelako.",
+        "traduction": {
+          "fr": "La proposition me plaît, car davantage de personnes pourront participer."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-iritzia-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Proposamena gustatzen zait, jende gehiagok parte hartu ahal izango duelako."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-planak-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-planak",
+        "titreLecon": "Prévoir et poser une condition",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Eguraldi ona egiten badu, oinez joango gara.",
+        "traduction": {
+          "fr": "S’il fait beau, nous irons à pied."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-planak-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Eguraldi ona egiten badu, oinez joango gara."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-planak-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-planak",
+        "titreLecon": "Prévoir et poser une condition",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Euria egiten badu, museoa bisitatuko dugu.",
+        "traduction": {
+          "fr": "S’il pleut, nous visiterons le musée."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-planak-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Euria egiten badu, museoa bisitatuko dugu."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-albistea-01",
+      "lecon": {
+        "cleContenu": "mintza-20261119-albistea",
+        "titreLecon": "Rapporter un message et vérifier une information",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Anek esan du bilera bihar izango dela.",
+        "traduction": {
+          "fr": "Ane a dit que la réunion aurait lieu demain."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-albistea-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Anek esan du bilera bihar izango dela."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-albistea-02",
+      "lecon": {
+        "cleContenu": "mintza-20261119-albistea",
+        "titreLecon": "Rapporter un message et vérifier une information",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Ez dakit ordutegia aldatu duten; galdetu egingo dut.",
+        "traduction": {
+          "fr": "Je ne sais pas s’ils ont changé l’horaire ; je vais demander."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-albistea-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Ez dakit ordutegia aldatu duten; galdetu egingo dut."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-historique-a1-01",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Premiers mots dans les commerces",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Egun on, ogi bat nahi dut.",
+        "traduction": {
+          "fr": "Bonjour, je voudrais un pain."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-historique-a1-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Egun on, ogi bat nahi dut."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a1-historique-a1-02",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Premiers mots dans les commerces",
+        "niveauLecon": "A1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Eskerrik asko eta agur.",
+        "traduction": {
+          "fr": "Merci et au revoir."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a1-historique-a1-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Eskerrik asko eta agur."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-historique-a2-01",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Se débrouiller au quotidien",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Arratsaldean dendara joango naiz ogia erostera.",
+        "traduction": {
+          "fr": "Cet après-midi, j’irai au magasin acheter du pain."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-historique-a2-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Arratsaldean dendara joango naiz ogia erostera."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-a2-historique-a2-02",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Se débrouiller au quotidien",
+        "niveauLecon": "A2"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Atzo itxita zegoenez, gaur itzuliko naiz.",
+        "traduction": {
+          "fr": "Comme c’était fermé hier, je reviendrai aujourd’hui."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-a2-historique-a2-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Atzo itxita zegoenez, gaur itzuliko naiz."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-historique-b1-01",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Expliquer et organiser ses échanges",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1001,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Dendan esan didate eskaera ostiralean iritsiko dela.",
+        "traduction": {
+          "fr": "On m’a dit au magasin que la commande arriverait vendredi."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-historique-b1-01",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Dendan esan didate eskaera ostiralean iritsiko dela."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    },
+    {
+      "cleContenu": "mintza-oral-b1-historique-b1-02",
+      "lecon": {
+        "cleContenu": null,
+        "titreLecon": "Expliquer et organiser ses échanges",
+        "niveauLecon": "B1"
+      },
+      "ordreExo": 1002,
+      "typeExo": "ecouter_repeter",
+      "publie": false,
+      "libelleExo": "Écoute la phrase, puis répète-la à voix haute.",
+      "contenuExo": {
+        "version": 1,
+        "consigne": {
+          "fr": "Écoute la phrase, puis répète-la à voix haute.",
+          "eu": "Entzun esaldia, eta gero errepikatu ozen."
+        },
+        "phrase": "Berandu iristen banaiz, deituko dizut abisatzeko.",
+        "traduction": {
+          "fr": "Si j’arrive en retard, je t’appellerai pour te prévenir."
+        },
+        "audioReference": {
+          "cle": "mintza-oral-b1-historique-b1-02",
+          "url": null,
+          "statut": "a_produire",
+          "source": null,
+          "licence": null
+        },
+        "langueAudio": "eu",
+        "dureeMaxSecondes": 15,
+        "validationPedagogique": "a_relire",
+        "explication": {
+          "fr": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation.",
+          "eu": "Errepikatu entzundako esaldia. Hitzen ezagutzak ez du ahoskeraren nota ematen."
+        }
+      },
+      "reponseExo": {
+        "mode": "repetition_guidee",
+        "textesAcceptes": [
+          "Berandu iristen banaiz, deituko dizut abisatzeko."
+        ]
+      },
+      "explicationExo": "Répète la phrase entendue. La reconnaissance des mots ne constitue pas une note de prononciation."
+    }
+  ]
+}

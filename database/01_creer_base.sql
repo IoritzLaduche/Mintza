@@ -1,6 +1,7 @@
 -- Mintza : création de la base et des six tables de la maquette.
 -- Les tables existantes sont conservées ; ce script ne modifie pas leur structure.
 -- Compatible avec le schéma attendu par exercices_60_a1_c2.sql.
+-- Les gardes du format oral sont installées par 04_repetition_orale.sql.
 CREATE DATABASE IF NOT EXISTS mintza_maquette
     CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE mintza_maquette;
@@ -29,7 +30,7 @@ CREATE TABLE IF NOT EXISTS Lecon (
 CREATE TABLE IF NOT EXISTS Exercice (
     idExo INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     idLecon INT UNSIGNED NOT NULL,
-    typeExo ENUM('qcm','vrai_faux','phrase_trou','dialogue','association','ordre_mots','comprehension_ecrite') NOT NULL,
+    typeExo ENUM('qcm','vrai_faux','phrase_trou','dialogue','association','ordre_mots','comprehension_ecrite','ecouter_repeter') NOT NULL,
     cleContenu VARCHAR(100) NULL,
     publie BOOLEAN NOT NULL DEFAULT TRUE,
     UNIQUE KEY uq_exercice_cle_contenu (cleContenu),
