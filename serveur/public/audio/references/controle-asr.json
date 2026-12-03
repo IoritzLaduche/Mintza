@@ -1,0 +1,246 @@
+{
+  "modeleASR": "HiTZ/stt_eu_conformer_transducer_large_v2",
+  "limite": "Contrôle automatique, ni écoute humaine ni validation de prononciation.",
+  "resultats": [
+    {
+      "cleContenu": "mintza-oral-a1-saluer-01",
+      "reference": "Kaixo, egun on.",
+      "transcription": "kaixo egun on",
+      "motsReference": 3,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-saluer-02",
+      "reference": "Ongi nago, eskerrik asko.",
+      "transcription": "ongi nago eskerrik asko",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-cafe-01",
+      "reference": "Kafe bat, mesedez.",
+      "transcription": "kafe bat mesedez",
+      "motsReference": 3,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-cafe-02",
+      "reference": "Kontua, mesedez.",
+      "transcription": "kontua mesedez",
+      "motsReference": 2,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-erosketak-01",
+      "reference": "Bi sagar nahi ditut.",
+      "transcription": "bi sagar nahi ditut",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-erosketak-02",
+      "reference": "Zenbat balio du ogiak?",
+      "transcription": "zenbat balio du ogiak",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-lekuak-01",
+      "reference": "Non dago liburutegia?",
+      "transcription": "non dago liburutegia",
+      "motsReference": 3,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-lekuak-02",
+      "reference": "Autobusa zortzietan dator.",
+      "transcription": "autobusa zortzietan dator",
+      "motsReference": 3,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-ohiturak-01",
+      "reference": "Goizero zazpietan jaikitzen naiz.",
+      "transcription": "goizero zazpietan jaikitzen naiz",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-ohiturak-02",
+      "reference": "Asteburuetan lagunekin paseatzen dut.",
+      "transcription": "asteburuetan lagunekin paseatzen dut",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-hitzordua-01",
+      "reference": "Bihar seietan elkartuko gara.",
+      "transcription": "bihar seietan elkartuko gara",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-hitzordua-02",
+      "reference": "Ezin naiz gaur etorri. Bihar etorriko naiz.",
+      "transcription": "ezin naiz gaur etorri bihar etorriko naiz",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-atzo-01",
+      "reference": "Atzo lagunekin mendira joan nintzen.",
+      "transcription": "atzo lagunekin mendira joan nintzen",
+      "motsReference": 5,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-atzo-02",
+      "reference": "Euria egin zuen, baina ondo pasatu genuen.",
+      "transcription": "euria egin zuen baina ondo pasatu genuen",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-bidea-01",
+      "reference": "Zuzen joan eta gero ezkerrera biratu.",
+      "transcription": "zuzen joan eta gero ezkerrera biratu",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-bidea-02",
+      "reference": "Autobusetik jaitsi ondoren, zubia zeharkatu.",
+      "transcription": "autobusetik jaitsi ondoren zubia zeharkatu",
+      "motsReference": 5,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-esperientzia-01",
+      "reference": "Hasieran zaila iruditu zitzaidan, baina laguntzarekin ikasi nuen.",
+      "transcription": "hasieran zaila iruditu zitzaidan baina laguntzarekin ikasi nuen",
+      "motsReference": 8,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-esperientzia-02",
+      "reference": "Trena galdu nuenez, hurrengoaren zain geratu nintzen.",
+      "transcription": "trena galdu nuenez hurrengoaren zain geratu nintzen",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-iritzia-01",
+      "reference": "Nire ustez, liburutegia beranduago ixtea komeni da.",
+      "transcription": "nire ustez liburutegia beranduago ixtea komeni da",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-iritzia-02",
+      "reference": "Proposamena gustatzen zait, jende gehiagok parte hartu ahal izango duelako.",
+      "transcription": "proposamena gustatzen zait jende gehiagok parte hartu ahal izango duelako",
+      "motsReference": 10,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-planak-01",
+      "reference": "Eguraldi ona egiten badu, oinez joango gara.",
+      "transcription": "eguraldi ona egiten badu oinez joango gara",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-planak-02",
+      "reference": "Euria egiten badu, museoa bisitatuko dugu.",
+      "transcription": "euria egiten badu museoa bisitatuko dugu",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-albistea-01",
+      "reference": "Anek esan du bilera bihar izango dela.",
+      "transcription": "anek esan du bilera bihar izango dela",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-albistea-02",
+      "reference": "Ez dakit ordutegia aldatu duten; galdetu egingo dut.",
+      "transcription": "ez dakit ordutegia aldatu duten galdetu egingo dut",
+      "motsReference": 8,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-historique-a1-01",
+      "reference": "Egun on, ogi bat nahi dut.",
+      "transcription": "egun on ogi bat nahi dut",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a1-historique-a1-02",
+      "reference": "Eskerrik asko eta agur.",
+      "transcription": "eskerrik asko eta agur",
+      "motsReference": 4,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-historique-a2-01",
+      "reference": "Arratsaldean dendara joango naiz ogia erostera.",
+      "transcription": "arratsaldean dendara joango naiz ogia erostera",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-a2-historique-a2-02",
+      "reference": "Atzo itxita zegoenez, gaur itzuliko naiz.",
+      "transcription": "atzo itxita zegoenez gaur itzuliko naiz",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-historique-b1-01",
+      "reference": "Dendan esan didate eskaera ostiralean iritsiko dela.",
+      "transcription": "dendan esan didate eskaera ostiralean iritsiko dela",
+      "motsReference": 7,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    },
+    {
+      "cleContenu": "mintza-oral-b1-historique-b1-02",
+      "reference": "Berandu iristen banaiz, deituko dizut abisatzeko.",
+      "transcription": "berandu iristen banaiz deituko dizut abisatzeko",
+      "motsReference": 6,
+      "erreursMots": 0,
+      "identiqueApresNormalisation": true
+    }
+  ]
+}

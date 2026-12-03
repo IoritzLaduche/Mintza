@@ -1,0 +1,5 @@
+# Environnement de génération ponctuelle, séparé du service ASR NeMo.
+# Versions utilisées pour les références du 2 décembre 2026, sous Python 3.11.
+piper-tts==1.8.0
+onnxruntime==1.32.0
+numpy==2.4.6
