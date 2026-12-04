@@ -1,6 +1,6 @@
 # API PHP Mintza — première étape
 
-PHP 8.1+ ; le catalogue fonctionne sans Composer. La connexion Google nécessite les dépendances de `composer.json`. Les fichiers sont préparés localement : aucun déploiement sur la VM n’a été effectué.
+PHP 8.1+ ; le catalogue fonctionne sans Composer. La connexion Google nécessite les dépendances de `composer.json`. La mise à jour du catalogue nécessite d’importer database/03_contenus_pedagogiques.sql avant de déployer les lectures PHP.
 
 ## Organisation
 
@@ -33,11 +33,11 @@ Laisser ce terminal ouvert. Dans un deuxième terminal sur la même machine :
 ```bash
 curl -i 'http://127.0.0.1:8000/index.php?route=sante'
 curl 'http://127.0.0.1:8000/index.php?route=lecons'
-curl 'http://127.0.0.1:8000/index.php?route=exercices&idLecon=1'
+curl 'http://127.0.0.1:8000/index.php?route=exercices&idLecon=7'
 curl 'http://127.0.0.1:8000/index.php?route=commerces'
 ```
 
-`sante` retourne `{"statut":"ok","application":"Mintza","mode":"demonstration"}`. Il confirme que PHP fonctionne, pas que MariaDB est accessible. Le mode `demonstration`, utilisé par défaut, fournit 6 leçons, 24 exercices et 4 commerces validés issus du SQL simplifié. Aucun SQL ni compte n’est nécessaire. Les données de démonstration sont fixes, sans enregistrement des modifications.
+`sante` retourne `{"statut":"ok","application":"Mintza","mode":"demonstration"}`. Il confirme que PHP fonctionne, pas que MariaDB est accessible. Le mode `demonstration`, utilisé par défaut, fournit 30 leçons, 204 exercices et 4 commerces validés issus des sources JSON pédagogiques. Aucun SQL ni compte n’est nécessaire. Les données de démonstration sont fixes, sans enregistrement des modifications.
 
 Arrêter le serveur de test avec Ctrl+C. Pour lancer les vérifications :
 
@@ -53,7 +53,7 @@ Le serveur PHP intégré sert aux essais. Apache servira ensuite l’API sur la 
 |---|---|---|
 | GET | `index.php?route=sante` | Objet de diagnostic PHP |
 | GET | `index.php?route=lecons` | Tableau des leçons |
-| GET | `index.php?route=exercices&idLecon=1` | Tableau des exercices de la leçon |
+| GET | `index.php?route=exercices&idLecon=7` | Tableau des exercices de la leçon |
 | GET | `index.php?route=commerces` | Tableau des commerces validés |
 
 `route` est un paramètre d’URL ; aucune réécriture Apache n’est nécessaire. Cette convention remplace les routes en fichiers séparés proposées précédemment. Toujours citer l’URL entre guillemets dans le shell quand elle contient `&`.
@@ -167,3 +167,7 @@ Le dossier local `backend` a été renommé `serveur`. La route `health` devient
 La configuration privée utilise désormais `/etc/mintza/base_de_donnees.php` avec les clés `chaineConnexion`, `utilisateur` et `motDePasse` (voir le modèle). L’ancien fichier `/etc/mintza/database.php` et ses clés `dsn`, `user`, `password` ne sont plus lus automatiquement. La variable de chemin facultative est maintenant `MINTZA_CONFIGURATION_BDD`.
 
 Les mots-clés PHP (`function`, `return`, etc.), fonctions natives (`json_encode`, etc.), méthodes PDO, en-têtes HTTP et directives Apache gardent leurs noms imposés. Les identifiants du projet sont en français sans accents pour faciliter la saisie. Le schéma SQL existant et ses champs restent inchangés.
+
+## Entraînement oral iOS
+
+Les routes oral-exercices, oral-session et oral-transcrire servent le nouveau parcours A1–B1. Le modèle HiTZ reste chargé dans un service privé sur localhost, sans modifier le catalogue écrit. Voir [VOCAL_IOS.md](VOCAL_IOS.md) pour le contrat, l’installation et les contrôles.

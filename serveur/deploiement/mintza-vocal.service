@@ -1,0 +1,35 @@
+[Unit]
+Description=Mintza - transcription basque HiTZ
+After=network.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=mintza-vocal
+Group=mintza-vocal
+WorkingDirectory=/var/lib/mintza-vocal
+EnvironmentFile=/etc/mintza/vocal.env
+Environment=OMP_NUM_THREADS=1
+Environment=MKL_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=NUMBA_NUM_THREADS=1
+Environment=HF_HUB_OFFLINE=1
+Environment=TMPDIR=/var/lib/mintza-vocal/tmp
+ExecStart=/opt/mintza/vocal-service/venv/bin/python -u /opt/mintza/serveur/vocal/service_hitz.py
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=120
+TimeoutStopSec=15
+MemoryHigh=1500M
+MemoryMax=1700M
+TasksMax=128
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=mintza-vocal
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
