@@ -137,6 +137,23 @@
       },
       "extractionState": "manual"
     },
+    "%lld / %lld phrases reconnues": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld phrases reconnues"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld esaldi ezagutu dira"
+          }
+        }
+      }
+    },
     "%lld exercices": {
       "extractionState": "manual",
       "localizations": {
@@ -647,6 +664,23 @@
         }
       }
     },
+    "Arrêter l’enregistrement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter l’enregistrement"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelditu grabazioa"
+          }
+        }
+      }
+    },
     "Au café": {
       "extractionState": "manual",
       "localizations": {
@@ -698,6 +732,23 @@
         }
       }
     },
+    "Aucun enregistrement disponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun enregistrement disponible."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez dago grabaziorik erabilgarri."
+          }
+        }
+      }
+    },
     "Aucun favori": {
       "extractionState": "manual",
       "localizations": {
@@ -711,6 +762,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ez dago gogokorik"
+          }
+        }
+      }
+    },
+    "Aucun microphone disponible. Vérifiez l’entrée audio de l’appareil.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun microphone disponible. Vérifiez l’entrée audio de l’appareil."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez dago mikrofonorik erabilgarri. Egiaztatu gailuaren audio-sarrera."
           }
         }
       }
@@ -749,6 +817,40 @@
         }
       }
     },
+    "Aucune parole reconnue. Vous pouvez réessayer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune parole reconnue. Vous pouvez réessayer."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez da hizketarik ezagutu. Berriro saia zaitezke."
+          }
+        }
+      }
+    },
+    "Aucune phrase orale disponible": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune phrase orale disponible"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez dago ahozko esaldirik erabilgarri"
+          }
+        }
+      }
+    },
     "Augmenter l’objectif": {
       "extractionState": "manual",
       "localizations": {
@@ -762,6 +864,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "Helburua handitu"
+          }
+        }
+      }
+    },
+    "Autorisation du microphone…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisation du microphone…"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mikrofonoaren baimena…"
+          }
+        }
+      }
+    },
+    "Autorisez le microphone dans les réglages pour répéter la phrase.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez le microphone dans les réglages pour répéter la phrase."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baimendu mikrofonoa ezarpenetan esaldia errepikatzeko."
           }
         }
       }
@@ -1208,6 +1344,23 @@
         }
       }
     },
+    "Chargement des phrases…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement des phrases…"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esaldiak kargatzen…"
+          }
+        }
+      }
+    },
     "Choisir cet emplacement": {
       "extractionState": "manual",
       "localizations": {
@@ -1650,6 +1803,23 @@
         }
       }
     },
+    "Connectez-vous pour vous entraîner": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectez-vous pour vous entraîner"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasi saioa praktikatzeko"
+          }
+        }
+      }
+    },
     "Connexion": {
       "localizations": {
         "fr": {
@@ -1765,6 +1935,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Google-rekin jarraitu"
+          }
+        }
+      }
+    },
+    "Continuer l’entraînement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer l’entraînement"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jarraitu praktikatzen"
           }
         }
       }
@@ -2160,6 +2347,23 @@
         }
       }
     },
+    "Enregistrement · %lld / %lld s": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrement · %lld / %lld s"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabatzen · %lld / %lld s"
+          }
+        }
+      }
+    },
     "Enregistrer": {
       "extractionState": "manual",
       "localizations": {
@@ -2228,6 +2432,40 @@
         }
       }
     },
+    "Enregistrer ma voix": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer ma voix"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabatu nire ahotsa"
+          }
+        }
+      }
+    },
+    "Entraînement oral terminé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entraînement oral terminé"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko praktika amaitu da"
+          }
+        }
+      }
+    },
     "Envoyer ma demande": {
       "extractionState": "manual",
       "localizations": {
@@ -2241,6 +2479,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nire eskaera bidali"
+          }
+        }
+      }
+    },
+    "Envoyer pour reconnaître les mots": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer pour reconnaître les mots"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bidali hitzak ezagutzeko"
           }
         }
       }
@@ -2636,6 +2891,40 @@
         }
       }
     },
+    "Impossible de créer l’enregistrement audio. Réessayez.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de créer l’enregistrement audio. Réessayez."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da audio-grabazioa sortu. Saiatu berriro."
+          }
+        }
+      }
+    },
+    "Impossible de démarrer le microphone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de démarrer le microphone."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da mikrofonoa abiarazi."
+          }
+        }
+      }
+    },
     "Impossible de fermer la session sur cet appareil.": {
       "extractionState": "manual",
       "localizations": {
@@ -2670,6 +2959,40 @@
         }
       }
     },
+    "Impossible de joindre le service vocal. Vérifiez le Wi-Fi UPPA ou le VPN.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de joindre le service vocal. Vérifiez le Wi-Fi UPPA ou le VPN."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da ahozko zerbitzuarekin konektatu. Egiaztatu UPPAko Wi-Fi sarea edo VPNa."
+          }
+        }
+      }
+    },
+    "Impossible de lire cet audio.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de lire cet audio."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da audio hau erreproduzitu."
+          }
+        }
+      }
+    },
     "Impossible de lire la session. Déverrouillez l’iPhone et réessayez.": {
       "extractionState": "manual",
       "localizations": {
@@ -2700,6 +3023,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezin dira sarbide-datuak irakurri gailu honetan."
+          }
+        }
+      }
+    },
+    "Impossible de préparer l’enregistrement audio. Réessayez.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de préparer l’enregistrement audio. Réessayez."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da audio-grabazioa prestatu. Saiatu berriro."
           }
         }
       }
@@ -3044,6 +3384,23 @@
         }
       }
     },
+    "La connexion vocale nécessite HTTPS.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La connexion vocale nécessite HTTPS."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko zerbitzuarekin konektatzeko HTTPS behar da."
+          }
+        }
+      }
+    },
     "La fiche a été retirée de la carte par l’administration.": {
       "extractionState": "manual",
       "localizations": {
@@ -3129,6 +3486,23 @@
         }
       }
     },
+    "La phrase a été reconnue !": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La phrase a été reconnue !"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esaldia ezagutu da!"
+          }
+        }
+      }
+    },
     "La progression est enregistrée sur cet appareil.": {
       "extractionState": "manual",
       "localizations": {
@@ -3142,6 +3516,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aurrerapena gailu honetan gordetzen da."
+          }
+        }
+      }
+    },
+    "La session audio ne peut pas être activée. Réessayez après avoir fermé les autres applications audio.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La session audio ne peut pas être activée. Réessayez après avoir fermé les autres applications audio."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da audio-saioa aktibatu. Itxi beste audio-aplikazioak eta saiatu berriro."
           }
         }
       }
@@ -3193,6 +3584,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Interfazea euskaraz edo frantsesez erabil dezakezu. Ikasgaiek bi hizkuntzetako hiztegia eskaintzen dute."
+          }
+        }
+      }
+    },
+    "Lancez l’application pour vous entraîner": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancez l’application pour vous entraîner"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abiarazi aplikazioa praktikatzeko"
           }
         }
       }
@@ -3265,6 +3673,40 @@
         }
       }
     },
+    "Le certificat HTTPS du serveur vocal doit être reconnu par cet appareil.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le certificat HTTPS du serveur vocal doit être reconnu par cet appareil."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gailu honek ahozko zerbitzariaren HTTPS ziurtagiria onartu behar du."
+          }
+        }
+      }
+    },
+    "Le contenu de cet exercice oral est indisponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le contenu de cet exercice oral est indisponible."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko ariketa honen edukia ez dago erabilgarri."
+          }
+        }
+      }
+    },
     "Le contenu de l’exercice %lld est incomplet. Signalez-le à l’équipe Mintza.": {
       "extractionState": "manual",
       "localizations": {
@@ -3312,6 +3754,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Audio-fitxategia ezin da irakurri."
+          }
+        }
+      }
+    },
+    "Le fichier audio est trop volumineux.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fichier audio est trop volumineux."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio-fitxategia handiegia da."
           }
         }
       }
@@ -3537,6 +3996,23 @@
         }
       }
     },
+    "Le service vocal est momentanément indisponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service vocal est momentanément indisponible."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko zerbitzua ez dago une honetan erabilgarri."
+          }
+        }
+      }
+    },
     "Le service vocal est occupé. Réessayez dans quelques secondes.": {
       "extractionState": "manual",
       "localizations": {
@@ -3550,6 +4026,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ahozko zerbitzua lanpetuta dago. Saiatu berriro segundo batzuk barru."
+          }
+        }
+      }
+    },
+    "Le service vocal n’a pas répondu correctement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service vocal n’a pas répondu correctement."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko zerbitzuak ez du behar bezala erantzun."
           }
         }
       }
@@ -3618,6 +4111,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Giltzatakoa ez dago erabilgarri. Desblokeatu gailua eta saiatu berriro."
+          }
+        }
+      }
+    },
+    "Lecture en cours…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecture en cours…"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreproduzitzen…"
           }
         }
       }
@@ -3941,6 +4451,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kokapena partekatzea aukerakoa da; mapako kokapen-botoia ukitzean soilik eskatzen da."
+          }
+        }
+      }
+    },
+    "L’aperçu ne lance pas le microphone ni le service vocal.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’aperçu ne lance pas le microphone ni le service vocal."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aurrebistak ez du mikrofonoa edo ahozko zerbitzua abiarazten."
+          }
+        }
+      }
+    },
+    "L’audio de référence est indisponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’audio de référence est indisponible."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreferentziazko audioa ez dago erabilgarri."
+          }
+        }
+      }
+    },
+    "L’exercice oral a été interrompu. Écoutez à nouveau la phrase.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’exercice oral a été interrompu. Écoutez à nouveau la phrase."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko ariketa eten da. Entzun berriro esaldia."
           }
         }
       }
@@ -4523,6 +5084,23 @@
         }
       }
     },
+    "Ouvrir les réglages": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les réglages"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ireki ezarpenak"
+          }
+        }
+      }
+    },
     "Palier maîtrisé non établi : commencez par les bases en A1.": {
       "extractionState": "manual",
       "localizations": {
@@ -4570,6 +5148,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezarpenak"
+          }
+        }
+      }
+    },
+    "Passer cette phrase": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer cette phrase"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saltatu esaldi hau"
+          }
+        }
+      }
+    },
+    "Passer cette phrase sans validation ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer cette phrase sans validation ?"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esaldi hau balioztatu gabe saltatu?"
+          }
+        }
+      }
+    },
+    "Phrase %lld sur %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phrase %lld sur %lld"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld. esaldia, %lld guztira"
           }
         }
       }
@@ -4999,6 +5628,40 @@
         }
       }
     },
+    "Recommencer l’enregistrement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer l’enregistrement"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabatu berriro"
+          }
+        }
+      }
+    },
+    "Reconnaissance des mots…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnaissance des mots…"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitzak ezagutzen…"
+          }
+        }
+      }
+    },
     "Reconnectez-vous.": {
       "extractionState": "manual",
       "localizations": {
@@ -5220,6 +5883,23 @@
         }
       }
     },
+    "Retour à la leçon": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour à la leçon"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Itzuli ikasgaira"
+          }
+        }
+      }
+    },
     "Retrouvez vos résultats, vos objectifs et vos favoris dans votre espace personnel.": {
       "extractionState": "manual",
       "localizations": {
@@ -5403,6 +6083,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bisitatu aurretik berrikusi"
+          }
+        }
+      }
+    },
+    "Réécouter ma voix": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réécouter ma voix"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entzun nire ahotsa"
           }
         }
       }
@@ -6138,6 +6835,23 @@
         }
       }
     },
+    "Une différence peut venir de la reconnaissance. Réécoutez et essayez à nouveau.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une différence peut venir de la reconnaissance. Réécoutez et essayez à nouveau."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aldea ezagutze automatikoaren ondorioa izan daiteke. Entzun eta saiatu berriro."
+          }
+        }
+      }
+    },
     "Une leçon réussie sans erreur !": {
       "extractionState": "manual",
       "localizations": {
@@ -6236,6 +6950,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hiria"
+          }
+        }
+      }
+    },
+    "Voici ce que nous avons compris": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voici ce que nous avons compris"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hau ulertu dugu"
           }
         }
       }
@@ -6355,6 +7086,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zure eskaera baliozkotzeko zain dago. Argitaratutako fitxak lehengo datuekin ikusgai jarraituko du azterketa bitartean."
+          }
+        }
+      }
+    },
+    "Votre enregistrement sert à cet essai puis est supprimé du serveur.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre enregistrement sert à cet essai puis est supprimé du serveur."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabazioa saio honetarako erabiltzen da, eta gero zerbitzaritik ezabatzen da."
           }
         }
       }
@@ -6546,6 +7294,23 @@
         }
       }
     },
+    "Vous pouvez revenir vous entraîner à votre rythme.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez revenir vous entraîner à votre rythme."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nahi duzunean itzul zaitezke praktikatzera."
+          }
+        }
+      }
+    },
     "Vous pouvez suivre son état dans votre espace commerçant.": {
       "extractionState": "manual",
       "localizations": {
@@ -6695,6 +7460,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Laster"
+          }
+        }
+      }
+    },
+    "Écouter le modèle": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter le modèle"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entzun eredua"
+          }
+        }
+      }
+    },
+    "Écouter puis répéter": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter puis répéter"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entzun eta errepikatu"
+          }
+        }
+      }
+    },
+    "Écoutez la phrase avant de vous enregistrer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoutez la phrase avant de vous enregistrer."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entzun esaldia zeure burua grabatu aurretik."
           }
         }
       }

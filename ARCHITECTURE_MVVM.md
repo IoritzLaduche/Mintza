@@ -111,3 +111,6 @@ database/outils/generer_contenus.py régénère la migration idempotente, le cat
 
 Les seuils sont pédagogiques, non étalonnés. Les sources, la compatibilité des anciens résultats et les limites sont détaillées dans [POSITIONNEMENT.md](POSITIONNEMENT.md).
 
+## Écouter puis répéter A1–B1
+
+RepetitionOraleViewModel conduit une séance de deux phrases par leçon. Il dépend des protocoles RepetitionOraleService et AudioRepetitionService, implémentés par ServiceRepetitionOrale (HTTPS) et AudioRepetition (AVFoundation). VueRepetitionOrale gère l’affichage et les événements de scène. Ce parcours séparé préserve les anciens scores écrits et les sauvegardes. L’aperçu ne capture pas de son et n’appelle pas la VM. Voir [le contrat et le service](serveur/VOCAL_IOS.md).

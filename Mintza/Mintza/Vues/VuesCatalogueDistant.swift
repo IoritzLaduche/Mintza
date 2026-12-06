@@ -91,6 +91,12 @@ struct VueLeconDistante: View {
                 Text(lecon.niveauLecon).font(.headline).foregroundStyle(Color.vertMintza)
                 Text(lecon.titreLecon).font(.title.bold())
                 if let description = lecon.descriptionLecon { Text(description) }
+                if ["A1", "A2", "B1"].contains(lecon.niveauLecon) {
+                    NavigationLink { VueRepetitionOrale(lecon: lecon) } label: {
+                        Label("Écouter puis répéter", systemImage: "waveform")
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                    }.buttonStyle(.bordered)
+                }
 
                 if modele.chargement {
                     ProgressView("Chargement des exercices…")

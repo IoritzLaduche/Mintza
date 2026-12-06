@@ -31,3 +31,6 @@ Le dépôt contient le code et les scripts SQL. Il ne synchronise pas automatiqu
 
 Le catalogue comprend 5 leçons par niveau (A1–C2), soit 30 leçons et 204 exercices publiés. Les anciennes leçons de découverte sont archivées. Les nouveaux comptes passent un test adaptatif de 4 à 48 questions, tirées dans une banque indépendante de 72 items. Le palier étayé à l’écrit est distingué du niveau de départ conseillé. La tentative interrompue se reprend sur le même appareil. Le résultat indicatif reste local et réévaluable depuis le profil. Voir [les règles, sources CECRL/HEOC et limites du positionnement](POSITIONNEMENT.md). Voir [les données et la migration](database/README.md).
 
+La base prépare aussi 30 exercices « écouter puis répéter » pour A1, A2 et B1. Ils restent non publiés jusqu’à la création des audios et de l’interface. Voir [le contrat et la migration orale](database/REPETITION_ORALE.md).
+
+L’entraînement iOS « Écouter puis répéter » est disponible depuis les leçons A1, A2 et B1, avec deux phrases par leçon et une transcription HiTZ sur la VM. Les 30 références ont été autorisées par l’utilisateur. Voir [les détails du parcours oral](serveur/VOCAL_IOS.md).
