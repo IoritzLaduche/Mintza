@@ -56,6 +56,21 @@ func verifierParcoursOral() async throws -> Int {
     func decoder(_ valeur: [String: Any]) throws -> ExerciceRepetitionOrale {
         try JSONDecoder().decode(ExerciceRepetitionOrale.self, from: JSONSerialization.data(withJSONObject: valeur))
     }
+    func resultatDecode(_ valeur: [String: Any]) throws -> ResultatRepetitionOrale {
+        try JSONDecoder().decode(ResultatRepetitionOrale.self, from: JSONSerialization.data(withJSONObject: valeur))
+    }
+    var reponse: [String: Any] = ["transcription": "kafe mesedez", "reconnue": false, "dureeTraitement": 1.2]
+    v(try resultatDecode(reponse).evaluation == nil, "Ancien serveur sans score encore décodable")
+    let note: [String: Int] = ["pourcentage": 67, "substitutions": 0, "omissions": 1, "ajouts": 0, "motsAttendus": 3]
+    reponse["evaluation"] = note
+    let retour = try resultatDecode(reponse)
+    v(retour.evaluation?.pourcentage == 67 && retour.evaluation?.omissions == 1 && !retour.reconnue,
+      "Score partiel et différences décodés sans valider une correspondance exacte")
+    for (cle, valeur) in [("pourcentage", -1), ("pourcentage", 101), ("omissions", -1), ("motsAttendus", 0)] {
+        var invalide = note; invalide[cle] = valeur; reponse["evaluation"] = invalide
+        do { _ = try resultatDecode(reponse); preconditionFailure("Score incohérent accepté") }
+        catch { compte += 1 }
+    }
     let exercice = try decoder(objet)
     v(try exercice.adresseAudio(depuis: URL(string: "https://mintza.example/api/index.php")!).absoluteString
       == "https://mintza.example/api/audio/references/mintza-oral-a1-saluer-01.mp3", "URL audio relative résolue sur la même API HTTPS")

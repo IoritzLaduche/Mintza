@@ -25,6 +25,53 @@ function normaliserParole(string $texte): string
     return trim(preg_replace('/[^\p{L}\p{N}]+/u', ' ', $texte) ?? '');
 }
 
+/** Distance minimale entre suites de mots : remplacement, omission et ajout coûtent chacun 1.
+ * Score = 100 × max(0, 1 − distance / nombre de mots attendus), arrondi.
+ * La meilleure variante autorisée est retenue. 100 reste réservé à une correspondance exacte.
+ * Ce score compare une transcription, il ne mesure pas directement les phonèmes.
+ */
+function evaluerRepetitionOrale(string $transcription, array $references): array
+{
+    $texte = normaliserParole($transcription);
+    $entendus = $texte === '' ? [] : explode(' ', $texte);
+    $meilleur = null;
+    foreach ($references as $reference) {
+        if (!is_string($reference)) { continue; }
+        $reference = normaliserParole($reference);
+        if ($reference === '') { continue; }
+        $attendus = explode(' ', $reference);
+        $n = count($attendus); $m = count($entendus);
+        // Une cellule contient [distance, substitutions, omissions, ajouts].
+        $ligne = [];
+        for ($j = 0; $j <= $m; $j++) { $ligne[] = [$j, 0, 0, $j]; }
+        for ($i = 1; $i <= $n; $i++) {
+            $suivante = [[$i, 0, $i, 0]];
+            for ($j = 1; $j <= $m; $j++) {
+                $diagonale = $ligne[$j - 1];
+                if ($attendus[$i - 1] !== $entendus[$j - 1]) { $diagonale[0]++; $diagonale[1]++; }
+                $omission = $ligne[$j]; $omission[0]++; $omission[2]++;
+                $ajout = $suivante[$j - 1]; $ajout[0]++; $ajout[3]++;
+                // En cas d’égalité, priorité diagonale, puis omission, puis ajout.
+                $choix = $diagonale;
+                if ($omission[0] < $choix[0]) { $choix = $omission; }
+                if ($ajout[0] < $choix[0]) { $choix = $ajout; }
+                $suivante[] = $choix;
+            }
+            $ligne = $suivante;
+        }
+        [$distance, $substitutions, $omissions, $ajouts] = $ligne[$m];
+        $taux = $distance / $n;
+        if ($meilleur === null || $taux < $meilleur['taux']) {
+            $meilleur = ['taux' => $taux, 'pourcentage' => min($distance === 0 ? 100 : 99,
+                max(0, (int) round(100 * (1 - $taux)))), 'substitutions' => $substitutions,
+                'omissions' => $omissions, 'ajouts' => $ajouts, 'motsAttendus' => $n];
+        }
+    }
+    if ($meilleur === null) { throw new RuntimeException('Référence orale invalide.'); }
+    unset($meilleur['taux']);
+    return $meilleur;
+}
+
 function exercicesOraux(int $idLecon): array
 {
     $bdd = connexionBase();
@@ -162,8 +209,8 @@ function traiterOral(string $route): never
     set_time_limit(45);
     $r = transcrireAudioInterne($donnees, $c);
     $texte = $r['transcription'];
-    $normalise = normaliserParole($texte);
-    $accepte = $normalise !== '' && in_array($normalise, array_map('normaliserParole', $correction['textesAcceptes']), true);
-    repondreEnJson(['transcription' => $texte, 'reconnue' => $accepte,
+    $evaluation = evaluerRepetitionOrale($texte, $correction['textesAcceptes']);
+    $accepte = $evaluation['substitutions'] + $evaluation['omissions'] + $evaluation['ajouts'] === 0;
+    repondreEnJson(['transcription' => $texte, 'reconnue' => $accepte, 'evaluation' => $evaluation,
         'dureeTraitement' => (float)($r['dureeTraitement'] ?? 0)]);
 }

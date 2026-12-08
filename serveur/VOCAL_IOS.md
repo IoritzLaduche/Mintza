@@ -71,3 +71,12 @@ L’ancien manifeste garde les informations de génération. publication.json d�
 
 La capture depuis le microphone réel d’un iPhone doit encore être essayée par l’utilisateur. Les tests n’enregistrent pas le microphone de son ordinateur.
 
+## Pourcentage fondé sur la transcription
+
+Le résultat inclut maintenant evaluation : pourcentage entier 0–100, substitutions, omissions, ajouts et motsAttendus. Le calcul utilise une distance de Levenshtein entre mots, après la même normalisation Unicode/casse/ponctuation que précédemment. Chaque remplacement, omission et ajout coûte une unité. La meilleure variante autorisée est retenue.
+
+Formule : arrondi de 100 × max(0, 1 − (remplacements + omissions + ajouts) / mots attendus). Une différence restante plafonne le résultat à 99 pour ne pas afficher 100 par simple arrondi. Une transcription vide vaut 0. Par exemple, « kafe mesedez » face à « kafe bat mesedez » donne 67 %, avec un mot oublié.
+
+L’interface affiche « Prononciation estimée », « Comparaison des mots reconnus » et le détail des trois différences, en français et basque. Cela ne mesure pas les phonèmes ; une erreur ASR peut influencer le pourcentage. Le statut reconnue conserve son sens strict de correspondance exacte, sans nouveau seuil arbitraire de réussite. Le bilan conserve son nombre de phrases reconnues et les scores écrits restent inchangés.
+
+Le contrat reste compatible : les anciens clients ignorent evaluation ; le nouveau client accepte son absence sans inventer de score. Aucune migration SQL et aucun nouveau modèle ne sont nécessaires.

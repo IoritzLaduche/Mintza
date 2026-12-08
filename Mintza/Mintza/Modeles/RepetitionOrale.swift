@@ -33,6 +33,34 @@ struct ResultatRepetitionOrale: Decodable, Sendable {
     let transcription: String
     let reconnue: Bool
     let dureeTraitement: Double
+    let evaluation: EvaluationRepetitionOrale?
+
+    init(transcription: String, reconnue: Bool, dureeTraitement: Double, evaluation: EvaluationRepetitionOrale? = nil) {
+        self.transcription = transcription; self.reconnue = reconnue
+        self.dureeTraitement = dureeTraitement; self.evaluation = evaluation
+    }
+}
+
+struct EvaluationRepetitionOrale: Decodable, Sendable {
+    let pourcentage: Int
+    let substitutions: Int
+    let omissions: Int
+    let ajouts: Int
+    let motsAttendus: Int
+
+    private enum CodingKeys: String, CodingKey { case pourcentage, substitutions, omissions, ajouts, motsAttendus }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        pourcentage = try c.decode(Int.self, forKey: .pourcentage)
+        substitutions = try c.decode(Int.self, forKey: .substitutions)
+        omissions = try c.decode(Int.self, forKey: .omissions)
+        ajouts = try c.decode(Int.self, forKey: .ajouts)
+        motsAttendus = try c.decode(Int.self, forKey: .motsAttendus)
+        guard (0...100).contains(pourcentage), substitutions >= 0, omissions >= 0, ajouts >= 0, motsAttendus > 0 else {
+            throw DecodingError.dataCorrupted(.init(codingPath: decoder.codingPath, debugDescription: "Évaluation orale invalide"))
+        }
+    }
 }
 
 enum PhaseRepetitionOrale: Equatable {

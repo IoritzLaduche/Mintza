@@ -63,9 +63,14 @@ def main():
     verifier(envoyer("mintza-oral-inexistant",a.audio.read_bytes())[0]==404,"Exercice inconnu refusé avant inférence")
     statut,resultat=envoyer(cafe["cleContenu"],a.audio.read_bytes())
     verifier(statut==200 and resultat.get("reconnue") is True,"Audio correctement transcrit et phrase reconnue")
+    verifier(resultat.get("evaluation")=={"pourcentage":100,"substitutions":0,"omissions":0,"ajouts":0,"motsAttendus":3},
+             "Phrase exacte : 100 % et aucune différence")
     print("Transcription de référence :",resultat["transcription"],flush=True)
     statut,resultat=envoyer(autre["cleContenu"],a.audio.read_bytes())
     verifier(statut==200 and resultat.get("reconnue") is False,"Comparaison avec la phrase de l’exercice, pas une réussite automatique")
+    note=resultat.get("evaluation",{})
+    verifier(0<=note.get("pourcentage",-1)<100 and sum(note.get(k,0) for k in ["substitutions","omissions","ajouts"])>0,
+             "Autre phrase : score inférieur à 100 % et différences expliquées")
     verifier(envoyer(cafe["cleContenu"],b"pas un son")[0]==422,"Audio illisible refusé")
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
         reponses=list(pool.map(lambda _:envoyer(cafe["cleContenu"],a.audio.read_bytes()),range(2)))

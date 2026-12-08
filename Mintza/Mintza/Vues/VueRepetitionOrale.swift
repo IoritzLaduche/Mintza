@@ -77,6 +77,22 @@ struct VueRepetitionOrale: View {
                     if modele.phase == .envoi { ProgressView("Reconnaissance des mots…").frame(maxWidth: .infinity).padding() }
                     if let resultat = modele.resultat {
                         VStack(alignment: .leading, spacing: 12) {
+                            if let evaluation = resultat.evaluation {
+                                Text("Prononciation estimée").font(.headline)
+                                Text(verbatim: "\(evaluation.pourcentage) %")
+                                    .font(.system(size: 44, weight: .bold, design: .rounded)).monospacedDigit()
+                                Text("Comparaison des mots reconnus").font(.subheadline).foregroundStyle(.secondary)
+                                ProgressView(value: Double(evaluation.pourcentage), total: 100).tint(.vertMintza)
+                                    .accessibilityLabel(Text("Prononciation estimée"))
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text("Mots remplacés : \(evaluation.substitutions)")
+                                    Text("Mots oubliés : \(evaluation.omissions)")
+                                    Text("Mots ajoutés : \(evaluation.ajouts)")
+                                }.font(.subheadline).foregroundStyle(.secondary)
+                                Divider()
+                            } else {
+                                Text("Le serveur ne fournit pas encore de pourcentage.").font(.footnote).foregroundStyle(.secondary)
+                            }
                             Label(resultat.reconnue ? "La phrase a été reconnue !" : "Voici ce que nous avons compris",
                                   systemImage: resultat.reconnue ? "checkmark.circle.fill" : "ear")
                                 .font(.headline).foregroundStyle(Color.vertMintza)
@@ -99,7 +115,7 @@ struct VueRepetitionOrale: View {
                         Button("Passer cette phrase") { confirmerPassage = true }
                             .frame(maxWidth: .infinity, minHeight: 44)
                     }
-                    Text("Ce retour porte sur les mots reconnus, pas sur une note de prononciation.")
+                    Text("Ce pourcentage compare les mots reconnus à la phrase attendue. Il ne mesure pas directement les sons prononcés.")
                         .font(.footnote).foregroundStyle(.secondary)
                     Text("Votre enregistrement sert à cet essai puis est supprimé du serveur.")
                         .font(.footnote).foregroundStyle(.secondary)
@@ -150,7 +166,7 @@ struct VueRepetitionOrale: View {
             Text("Entraînement oral terminé").font(.title.bold())
             Text("\(modele.reconnues.count) / \(modele.exercices.count) phrases reconnues").font(.headline)
             Text("Vous pouvez revenir vous entraîner à votre rythme.").multilineTextAlignment(.center)
-            Text("Ce retour porte sur les mots reconnus, pas sur une note de prononciation.")
+            Text("Ce pourcentage compare les mots reconnus à la phrase attendue. Il ne mesure pas directement les sons prononcés.")
                 .font(.footnote).foregroundStyle(.secondary)
             Button("Retour à la leçon") { fermer() }.buttonStyle(StyleBoutonCapsulePrincipal())
         }.frame(maxWidth: .infinity).padding(.vertical, 28)

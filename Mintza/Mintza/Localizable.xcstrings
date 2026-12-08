@@ -1140,6 +1140,23 @@
         }
       }
     },
+    "Ce pourcentage compare les mots reconnus à la phrase attendue. Il ne mesure pas directement les sons prononcés.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce pourcentage compare les mots reconnus à la phrase attendue. Il ne mesure pas directement les sons prononcés."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ehuneko honek ezagututako hitzak espero zen esaldiarekin alderatzen ditu. Ez ditu zuzenean ahoskatutako soinuak neurtzen."
+          }
+        }
+      }
+    },
     "Ce retour porte sur les mots reconnus, pas sur une note de prononciation.": {
       "extractionState": "manual",
       "localizations": {
@@ -1578,6 +1595,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saltzailea"
+          }
+        }
+      }
+    },
+    "Comparaison des mots reconnus": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparaison des mots reconnus"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezagututako hitzen konparazioa"
           }
         }
       }
@@ -3945,6 +3979,23 @@
         }
       }
     },
+    "Le serveur ne fournit pas encore de pourcentage.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le serveur ne fournit pas encore de pourcentage."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zerbitzariak ez du oraindik ehunekorik ematen."
+          }
+        }
+      }
+    },
     "Le serveur n’a pas fourni de réponse HTTP.": {
       "extractionState": "manual",
       "localizations": {
@@ -4914,6 +4965,57 @@
         }
       }
     },
+    "Mots ajoutés : %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots ajoutés : %lld"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gehitutako hitzak: %lld"
+          }
+        }
+      }
+    },
+    "Mots oubliés : %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots oubliés : %lld"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta diren hitzak: %lld"
+          }
+        }
+      }
+    },
+    "Mots remplacés : %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots remplacés : %lld"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordeztutako hitzak: %lld"
+          }
+        }
+      }
+    },
     "Niveau conseillé : %@": {
       "extractionState": "manual",
       "localizations": {
@@ -5352,6 +5454,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Demo-profila"
+          }
+        }
+      }
+    },
+    "Prononciation estimée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prononciation estimée"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahoskeraren estimazioa"
           }
         }
       }
