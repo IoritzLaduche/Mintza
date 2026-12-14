@@ -64,7 +64,7 @@ Les identifiants et ordres sont des nombres entiers ; les coordonnées des nombr
 
 **Prototype pédagogique :** les exercices comprennent leur correction et explication pour permettre la correction locale dans l’app. Ce contrat ne convient pas à un quiz dont les réponses doivent rester secrètes ; pour une évaluation réelle, ajouter une correction côté serveur et retirer les réponses des données envoyées.
 
-Ces routes lisent le catalogue public. La connexion Google dispose de routes séparées (`auth-defi`, `auth-google`, `auth-session`, `auth-deconnexion`) et nécessite HTTPS, MariaDB et Composer. Voir [le guide de configuration Google](../CONNEXION_GOOGLE.md). Les écritures de progression et de favoris restent à implémenter.
+Ces routes lisent le catalogue public. La connexion Google dispose de routes séparées (`auth-defi`, `auth-google`, `auth-session`, `auth-deconnexion`) et nécessite HTTPS, MariaDB et Composer. Voir [le guide de configuration Google](../CONNEXION_GOOGLE.md). Les écritures de progression sont disponibles dans compte-synchroniser ; les favoris et commerces locaux restent à raccorder. Voir ../COMPTES_SYNCHRONISATION.md.
 
 ## Transfert sur la VM
 

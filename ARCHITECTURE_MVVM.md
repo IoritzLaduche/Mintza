@@ -60,7 +60,7 @@ Les ViewModels d’écran reçoivent la session partagée lors des commandes. Le
 
 ## Services et dépendances
 
-`DepotEtatMintza` définit le stockage de l’état. `DepotEtatJSON` conserve `mintza-v1.json`, le format Codable et l’écriture atomique. Le dépôt et le coffre d’identifiants sont injectables dans `SessionViewModel`.
+`DepotEtatMintza` définit le stockage de l’état. `DepotEtatJSON` conserve le cache `mintza-v2.json`, le format Codable et l’écriture atomique. Les anciens comptes v1 sont supprimés au premier lancement de cette version. Le dépôt et le coffre d’identifiants sont injectables dans `SessionViewModel`.
 
 `CatalogueService` définit les lectures du catalogue. `ServiceCatalogue` utilise URLSession ; les tests injectent un catalogue en mémoire dans `CatalogueViewModel`.
 
@@ -114,3 +114,7 @@ Les seuils sont pédagogiques, non étalonnés. Les sources, la compatibilité d
 ## Écouter puis répéter A1–B1
 
 RepetitionOraleViewModel conduit une séance de deux phrases par leçon. Il dépend des protocoles RepetitionOraleService et AudioRepetitionService, implémentés par ServiceRepetitionOrale (HTTPS) et AudioRepetition (AVFoundation). VueRepetitionOrale gère l’affichage et les événements de scène. Ce parcours séparé préserve les anciens scores écrits et les sauvegardes. L’aperçu ne capture pas de son et n’appelle pas la VM. Voir [le contrat et le service](serveur/VOCAL_IOS.md).
+
+## Comptes serveur v2
+
+SessionViewModel coordonne CompteService et CoffreSessions, tous deux injectables. ServiceCompte utilise APIConnexion ; FusionSynchronisation applique les accusés sans perdre les opérations créées pendant l’envoi. Les identifiants utilisateur et sessions sont communs à Google et au mot de passe. Le cache devient mintza-v2.json ; l’ancien stockage est supprimé au premier lancement de cette version, conformément à la réinitialisation demandée. Voir COMPTES_SYNCHRONISATION.md.

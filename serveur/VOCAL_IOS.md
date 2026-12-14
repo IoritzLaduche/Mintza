@@ -31,7 +31,7 @@ L’envoi utilise la même adresse HTTPS MintzaAuthURL que la connexion Google. 
 
 Le catalogue écrit conserve son ancien contrat et ses 204 exercices. Les 30 exercices oraux sont exposés séparément pour ne pas casser les anciennes versions iOS qui ne décodent que sept formats.
 
-Le catalogue reste public comme les routes écrites existantes. La session technique anti-CSRF n’est pas une authentification de compte Google. Cela permet aux comptes locaux du prototype de pratiquer également ; l’interface iOS conserve son accès réservé aux utilisateurs connectés. Cette version ne crée aucune progression serveur et ne constitue pas un contrôle d’accès individuel pour une future exposition publique sur Internet.
+Le catalogue reste public comme les routes écrites existantes. La session technique anti-CSRF est complétée par un jeton Bearer Mintza pour la transcription. Google et le mot de passe classique utilisent les mêmes comptes serveur. Le meilleur pourcentage oral est désormais conservé dans la progression synchronisée ; la transcription et le fichier audio ne sont pas conservés. Voir ../COMPTES_SYNCHRONISATION.md.
 
 Le serveur vérifie la session, l’exercice publié et le fichier, puis applique une limite de 20 envois par minute et par adresse. La comparaison est faite côté PHP avec la correction enregistrée, en normalisant casse, ponctuation et espaces. Les lettres restent distinctes. La réponse contient transcription, reconnue et dureeTraitement, avec une estimation de correspondance des mots.
 

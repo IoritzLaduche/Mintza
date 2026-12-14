@@ -86,3 +86,7 @@ Les identifiants SQL restent sur la VM dans `/etc/mintza/base_de_donnees.php`. A
 ## Activation iOS de l’oral
 
 Les 30 références sont publiées sur autorisation explicite de l’utilisateur par 06_publication_orale.sql, après les gardes mises à jour de la migration 04. L’API orale est séparée du contrat des 204 exercices écrits. Voir [le parcours iOS et le service permanent HiTZ](../serveur/VOCAL_IOS.md).
+
+## Comptes v2
+
+La migration 07_comptes_synchronises.sql ajoute les identifiants classiques, l’unicité des adresses et de l’identité Google, les versions de leçons et les tables de synchronisation. Elle est rejouable et ne supprime pas les utilisateurs. La réinitialisation autorisée est effectuée séparément après sauvegarde par serveur/deploiement/deployer_comptes.py. Voir ../COMPTES_SYNCHRONISATION.md.
