@@ -1,0 +1,60 @@
+<?php
+declare(strict_types=1);
+require __DIR__.'/../sources/authentification.php';
+require __DIR__.'/../sources/comptes.php';
+require __DIR__.'/../sources/synchronisation.php';
+if (!function_exists('baseTestComptes')) { require __DIR__.'/base_comptes.php'; }
+$n=0;
+function v(bool $b,string $m):void {global $n;if(!$b)throw new RuntimeException($m);$n++;echo "OK — $m\n";}
+function refuse(callable $f,int $statut,string $m):void {try{$f();}catch(ErreurAuthentification $e){v($e->statut===$statut,$m);return;}throw new RuntimeException('Acceptation indue : '.$m);}
+function op(string $type,array $d=[]):array {static $i=0;$i++;return ['id'=>sprintf('11111111-2222-4333-8444-%012d',$i),'type'=>$type,'baseRevision'=>0,'jour'=>'2026-12-14',...$d];}
+$b=baseTestComptes();$d=['email'=>' TEST@example.com ','prenom'=>'Ane','nom'=>'Iriarte','motDePasse'=>'mot-de-passe-test'];
+$s=inscrireCompte($b,$d);$id=$s['profil']['idUtilisateur'];
+v($s['profil']['email']==='test@example.com'&&$s['profil']['aMotDePasse']&&!$s['profil']['googleLie'],'Compte classique centralisé');
+v(!isset($s['profil']['motDePasseHash']),'Aucun hachage dans le profil public');
+v($b->query('SELECT motDePasseHash FROM Utilisateur')->fetchColumn()!==$d['motDePasse'],'Mot de passe haché');
+refuse(fn()=>inscrireCompte($b,$d),409,'Email unique');
+refuse(fn()=>inscrireCompte($b,[...$d,'email'=>'a@example.com','role'=>'administrateur']),400,'Aucune création admin par le client');
+refuse(fn()=>connecterCompte($b,[...$d,'motDePasse'=>'faux']),401,'Mauvais mot de passe refusé');
+$s2=connecterCompte($b,$d);v($s2['profil']['idUtilisateur']===$id,'Autre téléphone : même identifiant');
+$defi=creerDefiConnexion($b,'google','test');$preuve=(object)['sub'=>'google-test','nonce'=>$defi['nonce'],'email'=>'test@example.com','email_verified'=>true];
+refuse(fn()=>ouvrirSessionConnexion($b,'google',$defi['identifiant'],$preuve),409,'Google ne crée pas de doublon pour une adresse existante');
+$lie=ouvrirSessionConnexion($b,'google',$defi['identifiant'],$preuve,$id);
+v($lie['profil']['idUtilisateur']===$id&&$lie['profil']['googleLie'],'Association explicite au même compte');
+$defi=creerDefiConnexion($b,'google','test');$preuve->nonce=$defi['nonce'];
+v(ouvrirSessionConnexion($b,'google',$defi['identifiant'],$preuve)['profil']['idUtilisateur']===$id,'Google et classique retrouvent le même compte');
+$autre=inscrireCompte($b,[...$d,'email'=>'autre@example.com']);$autreId=$autre['profil']['idUtilisateur'];
+$defi=creerDefiConnexion($b,'google','test');$preuve->nonce=$defi['nonce'];
+refuse(fn()=>ouvrirSessionConnexion($b,'google',$defi['identifiant'],$preuve,$autreId),409,'Impossible de rattacher Google à un autre compte');
+$e=synchroniserCompte($b,$id,[]);v($e['revision']===0&&count((array)$e['progression']['resultatsDistants'])===0,'État initial vide');
+$a=op('lecon',['leconID'=>1001,'score'=>2,'total'=>3,'versionContenu'=>1]);
+$e=synchroniserCompte($b,$id,[$a]);v($e['revision']===1&&$e['progression']['resultatsDistants']->{'1001'}['bonnesReponses']===2,'Résultat enregistré');
+$e=synchroniserCompte($b,$id,[$a]);v($e['revision']===1&&$e['progression']['activites']->{'2026-12-14'}===1,'Réenvoi après coupure : pas de double activité ni de XP');
+refuse(fn()=>synchroniserCompte($b,$id,[[...$a,'score'=>3]]),422,'UUID réutilisé avec un résultat différent refusé');
+$e=synchroniserCompte($b,$id,[op('lecon',['leconID'=>1001,'score'=>1,'total'=>3,'versionContenu'=>1])]);
+v($e['progression']['resultatsDistants']->{'1001'}['bonnesReponses']===2,'Un autre téléphone ne diminue pas le meilleur résultat');
+$e=synchroniserCompte($b,$id,[op('lecon',['leconID'=>1001,'score'=>3,'total'=>3,'versionContenu'=>1])]);
+v($b->query("SELECT xp FROM Utilisateur WHERE idUtilisateur=$id")->fetchColumn()===30,'XP recalculés à partir du meilleur score');
+v(synchroniserCompte($b,$autreId,[])['revision']===0,'Données isolées entre utilisateurs');
+$e=synchroniserCompte($b,$id,[op('lecon',['leconID'=>1001,'score'=>3,'total'=>3,'versionContenu'=>2])]);v(count($e['refusees'])===1,'Ancienne version de leçon non écrasée');
+$p=op('profil',['prenom'=>'Maialen','nom'=>'Etxe','objectif'=>2]);
+$e=synchroniserCompte($b,$id,[$p]);v($e['profil']['prenom']==='Maialen','Profil synchronisé');
+$e=synchroniserCompte($b,$id,[op('profil',['prenom'=>'Ancien','nom'=>'Nom','objectif'=>1])]);v(count($e['refusees'])===1&&$e['profil']['prenom']==='Maialen','Modification concurrente du profil signalée');
+$e=synchroniserCompte($b,$id,[op('profil',['baseRevision'=>$e['revision'],'prenom'=>'Ane','nom'=>'Iriarte','objectif'=>3])]);v($e['profil']['objectif']===3,'Renvoi explicite après actualisation');
+$position=['versionTest'=>'debutant-v2','date'=>800000000,'niveauRecommande'=>'A1','scores'=>[],'totalQuestions'=>0,'debutant'=>true];
+$e=synchroniserCompte($b,$id,[op('positionnement',['baseRevision'=>$e['revision'],'positionnement'=>$position])]);v($e['progression']['positionnement']['niveauRecommande']==='A1','Résultat du positionnement partagé');
+$e=synchroniserCompte($b,$id,[op('oral',['cleOrale'=>'mintza-oral-a1-cafe-01','score'=>100])]);v(count($e['refusees'])===1,'Le client ne peut pas inventer un score oral');
+$e=synchroniserCompte($b,$id,[op('oral',['cleOrale'=>'mintza-oral-a1-cafe-01','score'=>67])],true);v($e['progression']['scoresOraux']->{'mintza-oral-a1-cafe-01'}===67,'Score oral serveur conservé');
+$e=synchroniserCompte($b,$id,[op('oral',['cleOrale'=>'mintza-oral-a1-cafe-01','score'=>33])],true);v($e['progression']['scoresOraux']->{'mintza-oral-a1-cafe-01'}===67,'Meilleur score oral conservé');
+$defi=creerDefiConnexion($b,'google','test2');$g=ouvrirSessionConnexion($b,'google',$defi['identifiant'],(object)['sub'=>'nouveau-google','nonce'=>$defi['nonce'],'email'=>'google@example.com','email_verified'=>true]);
+$_SERVER['HTTP_AUTHORIZATION']='Bearer '.$g['jeton'];
+changerMotDePasseCompte($b,$g['profil']['idUtilisateur'],['motDePasse'=>'nouveau-mot-de-passe']);
+v(connecterCompte($b,['email'=>'google@example.com','motDePasse'=>'nouveau-mot-de-passe'])['profil']['idUtilisateur']===$g['profil']['idUtilisateur'],'Compte Google : ajout du mot de passe sans nouveau compte');
+refuse(fn()=>changerMotDePasseCompte($b,$g['profil']['idUtilisateur'],['motDePasse'=>'autre-mot-de-passe','ancienMotDePasse'=>'faux']),401,'Ancien mot de passe exigé pour le modifier');
+changerMotDePasseCompte($b,$g['profil']['idUtilisateur'],['motDePasse'=>'remplace-par-google','avecGoogle'=>'oui']);
+v(connecterCompte($b,['email'=>'google@example.com','motDePasse'=>'remplace-par-google'])['profil']['idUtilisateur']===$g['profil']['idUtilisateur'],'Récupération par nouvelle preuve Google sans ancien mot de passe');
+$b->prepare('UPDATE SessionConnexion SET creation=? WHERE empreinte=?')->execute([time()-301,hash('sha256',$g['jeton'])]);
+refuse(fn()=>changerMotDePasseCompte($b,$g['profil']['idUtilisateur'],['motDePasse'=>'encore-un-mot-de-passe','avecGoogle'=>'oui']),401,'Une ancienne session Google ne suffit pas pour réinitialiser');
+$loginClassique=connecterCompte($b,$d);$_SERVER['HTTP_AUTHORIZATION']='Bearer '.$loginClassique['jeton'];
+refuse(fn()=>changerMotDePasseCompte($b,$id,['motDePasse'=>'encore-un-mot-de-passe','avecGoogle'=>'oui']),401,'Le paramètre Google seul ne constitue jamais une preuve');
+echo "$n contrôles des comptes et de la synchronisation réussis.\n";

@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../sources/authentification.php';
+require_once __DIR__ . '/../sources/comptes.php';
+require_once __DIR__ . '/base_comptes.php';
 
 use Firebase\JWT\JWT;
 
@@ -63,11 +65,7 @@ doitRefuser(static fn () => jetonSessionDepuisEntetes([], ['Authorization' => 'B
 
 
 // SQLite exerce les requêtes et les transactions sans modifier la base de la VM.
-$bdd = new PDO('sqlite::memory:', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
-$bdd->exec('CREATE TABLE Utilisateur (idUtilisateur INTEGER PRIMARY KEY AUTOINCREMENT, pseudo TEXT, email TEXT, roleUtilisateur TEXT)');
-$bdd->exec('CREATE TABLE IdentiteConnexion (fournisseur TEXT, sujet TEXT, idUtilisateur INTEGER, PRIMARY KEY (fournisseur, sujet))');
-$bdd->exec('CREATE TABLE SessionConnexion (empreinte TEXT PRIMARY KEY, idUtilisateur INTEGER, expiration INTEGER)');
-$bdd->exec('CREATE TABLE DefiConnexion (identifiant TEXT PRIMARY KEY, fournisseur TEXT, nonce TEXT, adresse TEXT, creation INTEGER, expiration INTEGER)');
+$bdd = baseTestComptes();
 $defi = creerDefiConnexion($bdd, 'google', '127.0.0.1');
 $preuve = (object) array_replace($base, ['nonce' => $defi['nonce']]);
 $session = ouvrirSessionConnexion($bdd, 'google', $defi['identifiant'], $preuve);
@@ -79,11 +77,9 @@ $autre = creerDefiConnexion($bdd, 'google', '127.0.0.1');
 $reconnexion = ouvrirSessionConnexion($bdd, 'google', $autre['identifiant'], (object) array_replace($base, ['nonce' => $autre['nonce']]));
 verifier($session['profil']['idUtilisateur'] === $reconnexion['profil']['idUtilisateur'], 'Identité permanente');
 $autre = creerDefiConnexion($bdd, 'google', '127.0.0.1');
-$compteDistinct = ouvrirSessionConnexion($bdd, 'google', $autre['identifiant'], (object) array_replace($base, ['nonce' => $autre['nonce'], 'sub' => 'autre-google']));
-verifier($session['profil']['idUtilisateur'] !== $compteDistinct['profil']['idUtilisateur'], 'Même email : aucun rattachement automatique');
+doitRefuser(static fn () => ouvrirSessionConnexion($bdd, 'google', $autre['identifiant'], (object) array_replace($base, ['nonce' => $autre['nonce'], 'sub' => 'autre-google'])), 'Même email : pas de deuxième compte ni de fusion silencieuse');
 $autre = creerDefiConnexion($bdd, 'google', '127.0.0.1');
-$sansEmail = ouvrirSessionConnexion($bdd, 'google', $autre['identifiant'], (object) array_replace($base, ['nonce' => $autre['nonce'], 'sub' => 'non-verifie', 'email_verified' => false]));
-verifier($sansEmail['profil']['email'] === null, 'Email non vérifié ignoré');
+doitRefuser(static fn () => ouvrirSessionConnexion($bdd, 'google', $autre['identifiant'], (object) array_replace($base, ['nonce' => $autre['nonce'], 'sub' => 'non-verifie', 'email_verified' => false])), 'Email non vérifié refusé');
 doitRefuser(static fn () => utilisateurSessionConnexion($bdd, str_repeat('0', 64)), 'Session inconnue');
 $bdd->prepare('UPDATE SessionConnexion SET expiration = ? WHERE empreinte = ?')->execute([time() - 1, hash('sha256', $session['jeton'])]);
 doitRefuser(static fn () => utilisateurSessionConnexion($bdd, $session['jeton']), 'Session expirée');

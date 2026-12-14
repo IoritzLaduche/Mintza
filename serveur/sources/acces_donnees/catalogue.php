@@ -27,13 +27,14 @@ function chercherLecons(): array
         $lignes = catalogueExemple()['lecons'];
     } else {
         $lignes = connexionBase()->query(
-            'SELECT idLecon, titreLecon, niveauLecon, descriptionLecon, ordreLecon
+            'SELECT idLecon, titreLecon, niveauLecon, descriptionLecon, ordreLecon, versionContenu
              FROM Lecon WHERE archivee = FALSE ORDER BY ordreLecon, idLecon'
         )->fetchAll();
     }
     foreach ($lignes as &$ligne) {
         $ligne['idLecon'] = (int) $ligne['idLecon'];
         $ligne['ordreLecon'] = (int) $ligne['ordreLecon'];
+        if (isset($ligne['versionContenu'])) { $ligne['versionContenu'] = (int)$ligne['versionContenu']; }
     }
     return $lignes;
 }

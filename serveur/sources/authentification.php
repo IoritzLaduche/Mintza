@@ -140,48 +140,57 @@ function creerDefiConnexion(PDO $bdd, string $fournisseur, string $adresse): arr
 
 function profilConnexion(PDO $bdd, int $identifiant): array
 {
-    $requete = $bdd->prepare('SELECT idUtilisateur, pseudo, email, roleUtilisateur FROM Utilisateur WHERE idUtilisateur = ?');
+    $requete = $bdd->prepare('SELECT idUtilisateur,pseudo,email,roleUtilisateur,prenom,nom,objectif,motDePasseHash FROM Utilisateur WHERE idUtilisateur = ?');
     $requete->execute([$identifiant]);
     $profil = $requete->fetch();
     if (!$profil) { throw new ErreurAuthentification('Compte introuvable.'); }
     $profil['idUtilisateur'] = (int) $profil['idUtilisateur'];
+    $profil['objectif'] = (int) $profil['objectif'];
+    $profil['aMotDePasse'] = is_string($profil['motDePasseHash']) && $profil['motDePasseHash'] !== '';
+    unset($profil['motDePasseHash']);
+    $q=$bdd->prepare("SELECT COUNT(*) FROM IdentiteConnexion WHERE idUtilisateur=? AND fournisseur='google'");$q->execute([$identifiant]);
+    $profil['googleLie'] = (int)$q->fetchColumn() > 0;
+    $q=$bdd->prepare('SELECT donnees FROM EtatUtilisateur WHERE idUtilisateur=?');$q->execute([$identifiant]);$etat=$q->fetchColumn();
+    $profil['positionnementRequis'] = $etat === false || (json_decode($etat,true)['positionnement'] ?? null) === null;
+    $profil['versionComptes'] = 2;
     return $profil;
 }
 
-function ouvrirSessionConnexion(PDO $bdd, string $fournisseur, string $identifiantDefi, object $preuve): array
+function ouvrirSessionConnexion(PDO $bdd, string $fournisseur, string $identifiantDefi, object $preuve, ?int $idCible = null): array
 {
+    if (!in_array($preuve->email_verified ?? false,[true,'true'],true) || !is_string($preuve->email ?? null)) {
+        throw new ErreurAuthentification('Une adresse Google vérifiée est nécessaire.',409);
+    }
+    $email=emailCompte($preuve->email);
     $bdd->beginTransaction();
     try {
-        // Consommation atomique : une seule connexion peut utiliser ce défi.
-        $requete = $bdd->prepare('DELETE FROM DefiConnexion WHERE identifiant = ? AND fournisseur = ? AND nonce = ? AND expiration > ?');
-        $requete->execute([$identifiantDefi, $fournisseur, $preuve->nonce, time()]);
-        if ($requete->rowCount() !== 1) { throw new ErreurAuthentification('Connexion expirée. Recommencez.'); }
-        $requete = $bdd->prepare('SELECT idUtilisateur FROM IdentiteConnexion WHERE fournisseur = ? AND sujet = ?');
-        $requete->execute([$fournisseur, $preuve->sub]);
-        $id = $requete->fetchColumn();
-        if ($id === false) {
-            $email = null;
-            if (in_array($preuve->email_verified ?? false, [true, 'true'], true)
-                && is_string($preuve->email ?? null) && strlen($preuve->email) <= 150
-                && filter_var($preuve->email, FILTER_VALIDATE_EMAIL)) { $email = $preuve->email; }
-            // Un pseudo peut être choisi ensuite ; aucun nom transmis par le client n'est utilisé comme identité.
-            $bdd->prepare("INSERT INTO Utilisateur (pseudo, email, roleUtilisateur) VALUES (?, ?, 'apprenant')")
-                ->execute(['Apprenant', $email]);
-            $id = (int) $bdd->lastInsertId();
-            $bdd->prepare('INSERT INTO IdentiteConnexion (fournisseur, sujet, idUtilisateur) VALUES (?, ?, ?)')
-                ->execute([$fournisseur, $preuve->sub, $id]);
+        $q=$bdd->prepare('DELETE FROM DefiConnexion WHERE identifiant=? AND fournisseur=? AND nonce=? AND expiration>?');
+        $q->execute([$identifiantDefi,$fournisseur,$preuve->nonce,time()]);
+        if($q->rowCount()!==1)throw new ErreurAuthentification('Connexion expirée. Recommencez.');
+        $q=$bdd->prepare('SELECT idUtilisateur FROM IdentiteConnexion WHERE fournisseur=? AND sujet=?');$q->execute([$fournisseur,$preuve->sub]);$id=$q->fetchColumn();
+        if($idCible!==null){
+            $q=$bdd->prepare('SELECT emailNormalise FROM Utilisateur WHERE idUtilisateur=?');$q->execute([$idCible]);
+            if($q->fetchColumn()!==$email)throw new ErreurAuthentification('Choisissez le compte Google portant la même adresse que votre compte Mintza.',409);
+            if($id!==false && (int)$id!==$idCible)throw new ErreurAuthentification('Ce compte Google est déjà associé à un autre compte Mintza.',409);
+            $q=$bdd->prepare("SELECT sujet FROM IdentiteConnexion WHERE fournisseur='google' AND idUtilisateur=?");$q->execute([$idCible]);$sujet=$q->fetchColumn();
+            if($sujet!==false && $sujet!==$preuve->sub)throw new ErreurAuthentification('Un autre compte Google est déjà associé.',409);
         }
-        $jeton = bin2hex(random_bytes(32));
-        $expiration = time() + 86400;
-        $bdd->prepare('DELETE FROM SessionConnexion WHERE expiration <= ?')->execute([time()]);
-        $bdd->prepare('INSERT INTO SessionConnexion (empreinte, idUtilisateur, expiration) VALUES (?, ?, ?)')
-            ->execute([hash('sha256', $jeton), $id, $expiration]);
-        $profil = profilConnexion($bdd, (int) $id);
-        $bdd->commit();
-        return ['jeton' => $jeton, 'expiration' => $expiration, 'profil' => $profil];
-    } catch (Throwable $erreur) {
-        if ($bdd->inTransaction()) { $bdd->rollBack(); }
-        throw $erreur;
+        if($id===false){
+            if($idCible!==null)$id=$idCible;
+            else {
+                $q=$bdd->prepare('SELECT idUtilisateur FROM Utilisateur WHERE emailNormalise=?');$q->execute([$email]);
+                if($q->fetchColumn()!==false)throw new ErreurAuthentification('Un compte Mintza existe déjà. Connectez-vous avec votre mot de passe, puis associez Google dans votre profil.',409);
+                $prenom=is_string($preuve->given_name??null)?mb_substr(trim($preuve->given_name),0,100):'Apprenant';
+                $nom=is_string($preuve->family_name??null)?mb_substr(trim($preuve->family_name),0,100):'';
+                $bdd->prepare("INSERT INTO Utilisateur (pseudo,email,emailNormalise,prenom,nom,roleUtilisateur) VALUES (?,?,?,?,?,'apprenant')")->execute([$prenom,$email,$email,$prenom,$nom]);
+                $id=(int)$bdd->lastInsertId();
+            }
+            $bdd->prepare('INSERT INTO IdentiteConnexion (fournisseur,sujet,idUtilisateur) VALUES (?,?,?)')->execute([$fournisseur,$preuve->sub,$id]);
+        }
+        $s=creerSessionMintza($bdd,(int)$id,'google');$bdd->commit();return $s;
+    } catch(Throwable $e){if($bdd->inTransaction())$bdd->rollBack();
+        if($e instanceof PDOException && in_array((string)$e->getCode(),['23000','23505'],true))throw new ErreurAuthentification('Ce compte existe déjà. Recommencez la connexion.',409);
+        throw $e;
     }
 }
 
@@ -245,7 +254,7 @@ function traiterAuthentification(string $route): never
         repondreEnJson(profilConnexion($bdd, utilisateurSessionConnexion($bdd, $jeton)));
     }
     $configuration = configurationAuthentification();
-    $fournisseur = $route === 'auth-defi' ? ($donnees['fournisseur'] ?? '') : substr($route, 5);
+    $fournisseur = $route === 'auth-defi' ? ($donnees['fournisseur'] ?? '') : ($route === 'auth-associer-google' ? 'google' : substr($route, 5));
     if (!is_string($fournisseur)) { throw new ErreurAuthentification('Fournisseur invalide.', 400); }
     $audience = audienceConnexion($fournisseur, $configuration);
     if ($route === 'auth-defi') {
@@ -264,5 +273,6 @@ function traiterAuthentification(string $route): never
     if (!is_file($autoload)) { throw new ErreurAuthentification('La connexion est momentanément indisponible.', 503); }
     require_once $autoload;
     $preuve = verifierPreuveConnexion($jeton, $fournisseur, $audience, $nonce, clesConnexion($fournisseur, $configuration));
-    repondreEnJson(ouvrirSessionConnexion($bdd, $fournisseur, $defi, $preuve));
+    $idCible = $route === 'auth-associer-google' ? compteDepuisSession($bdd) : null;
+    repondreEnJson(ouvrirSessionConnexion($bdd, $fournisseur, $defi, $preuve, $idCible));
 }

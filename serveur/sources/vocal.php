@@ -185,6 +185,10 @@ function traiterOral(string $route): never
     if ($route !== 'oral-transcrire') { throw new ErreurVocale('Route introuvable.', 404); }
     if ($methode !== 'POST') { throw new ErreurVocale('Méthode non autorisée.', 405); }
     if ((int)($_SERVER['CONTENT_LENGTH'] ?? 0) > 2200000) { throw new ErreurVocale('Le fichier audio est trop volumineux.', 413); }
+    if (($_SERVER['HTTPS'] ?? '') !== 'on' && (int)($_SERVER['SERVER_PORT'] ?? 0) !== 443) {
+        throw new ErreurVocale('La connexion nécessite HTTPS.',426);
+    }
+    $idUtilisateur = compteDepuisSession(connexionBase());
     demarrerSessionOrale();
     $jeton = $_SERVER['HTTP_X_MINTZA_CSRF'] ?? '';
     $valide = is_string($jeton) && isset($_SESSION['csrf']) && hash_equals($_SESSION['csrf'], $jeton)
@@ -211,6 +215,9 @@ function traiterOral(string $route): never
     $texte = $r['transcription'];
     $evaluation = evaluerRepetitionOrale($texte, $correction['textesAcceptes']);
     $accepte = $evaluation['substitutions'] + $evaluation['omissions'] + $evaluation['ajouts'] === 0;
+    $b=substr(hash('sha256',$idUtilisateur.':'.$cle.':'.hash('sha256',$donnees)),0,32);$uuid=substr($b,0,8).'-'.substr($b,8,4).'-'.substr($b,12,4).'-'.substr($b,16,4).'-'.substr($b,20);
+    synchroniserCompte(connexionBase(),$idUtilisateur,[['id'=>$uuid,'type'=>'oral','cleOrale'=>$cle,'score'=>$evaluation['pourcentage'],
+        'jour'=>(new DateTimeImmutable('now',new DateTimeZone('Europe/Paris')))->format('Y-m-d')]],true);
     repondreEnJson(['transcription' => $texte, 'reconnue' => $accepte, 'evaluation' => $evaluation,
         'dureeTraitement' => (float)($r['dureeTraitement'] ?? 0)]);
 }

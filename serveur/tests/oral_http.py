@@ -16,7 +16,9 @@ def main():
     p.add_argument("--url",default="http://127.0.0.1/api/index.php")
     p.add_argument("--audio",type=Path,required=True)
     p.add_argument("--certificat",type=Path)
+    p.add_argument("--session",type=Path,required=True,help="Fichier JSON privé contenant le jeton du compte de test")
     a=p.parse_args()
+    jetonCompte=json.loads(a.session.read_text())["jeton"]
     jar=http.cookiejar.CookieJar()
     handlers=[urllib.request.ProxyHandler({}),urllib.request.HTTPCookieProcessor(jar)]
     if a.certificat:
@@ -26,6 +28,8 @@ def main():
     client=urllib.request.build_opener(*handlers)
     controles=0
     def lire(route,params=None,data=None,headers=None):
+        headers=dict(headers or {})
+        if route=="oral-transcrire":headers["Authorization"]="Bearer "+jetonCompte
         requete=urllib.request.Request(a.url+"?"+urlencode({"route":route,**(params or {})}),data=data,headers=headers or {})
         try:
             with client.open(requete,timeout=45) as r:return r.status,json.load(r)
