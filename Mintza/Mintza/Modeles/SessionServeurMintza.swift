@@ -1,10 +1,17 @@
 import Foundation
 
-struct ProfilServeurMintza: Codable {
+struct ProfilServeurMintza: Codable, Sendable {
     let idUtilisateur: Int
     let pseudo: String
     let email: String?
     let roleUtilisateur: String
+    var prenom: String?
+    var nom: String?
+    var objectif: Int?
+    var aMotDePasse: Bool?
+    var googleLie: Bool?
+    var versionComptes: Int?
+    var positionnementRequis: Bool?
 }
 
 struct SessionServeurMintza: Codable {

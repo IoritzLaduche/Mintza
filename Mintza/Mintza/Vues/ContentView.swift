@@ -76,6 +76,13 @@ struct ContentView: View {
         .task(id: magasin.accesConnecte) {
             if magasin.accesConnecte { await catalogue.charger() }
         }
+        .task(id: "\(phase == .active)-\(magasin.profil?.id.uuidString ?? "")") {
+            guard phase == .active, !estApercu, magasin.accesConnecte else { return }
+            while !Task.isCancelled {
+                await magasin.synchroniser()
+                do { try await Task.sleep(for: .seconds(15)) } catch { return }
+            }
+        }
         .onChange(of: onglet) { _, selection in ongletsVisites.insert(selection) }
         .onChange(of: magasin.profil?.id) { _, _ in
             onglet = .accueil

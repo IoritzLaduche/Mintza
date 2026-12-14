@@ -75,11 +75,16 @@ final class ServiceRepetitionOrale: RepetitionOraleService {
 
     func transcrire(_ audio: Data, exercice: ExerciceRepetitionOrale) async throws -> ResultatRepetitionOrale {
         guard !audio.isEmpty, audio.count <= 2 * 1024 * 1024 else { throw ErreurMintza("Le fichier audio est trop volumineux.") }
+        guard let sessionCompte = try CoffreSessionMintza.lire(), sessionCompte.adresseAPI == adresseAPI.absoluteString,
+              sessionCompte.expiration > Date().timeIntervalSince1970 else {
+            throw ErreurMintza("Reconnectez-vous pour envoyer votre enregistrement.")
+        }
         let defi: SessionOrale = try await envoyer(requete("oral-session"))
         try Task.checkCancellation()
         var r = try requete("oral-transcrire")
         r.httpMethod = "POST"
         r.setValue(defi.jeton, forHTTPHeaderField: "X-Mintza-CSRF")
+        r.setValue("Bearer \(sessionCompte.jeton)", forHTTPHeaderField: "Authorization")
         let frontiere = "Mintza-" + UUID().uuidString
         r.setValue("multipart/form-data; boundary=\(frontiere)", forHTTPHeaderField: "Content-Type")
         var data = Data()

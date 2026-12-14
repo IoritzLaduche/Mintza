@@ -26,6 +26,11 @@ struct TrousseauMintza: CoffreIdentifiants {
             throw ErreurMintza("Le trousseau est indisponible. Réessayez après avoir déverrouillé l’appareil.")
         }
     }
+    static func effacerAnciensComptes() throws {
+        let q = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "mintza.comptes.locaux"] as [String: Any]
+        let statut = SecItemDelete(q as CFDictionary)
+        guard statut == errSecSuccess || statut == errSecItemNotFound else { throw ErreurMintza("Impossible de supprimer les anciens comptes locaux.") }
+    }
     func lire(pour id: UUID) throws -> String? {
         var recherche = requete(id)
         recherche[kSecReturnData as String] = true

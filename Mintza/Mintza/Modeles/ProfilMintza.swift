@@ -20,6 +20,12 @@ struct ProfilMintza: Codable, Identifiable {
     var niveauConseille: String { positionnement?.niveauRecommande ?? "A1" }
     var doitFairePositionnement: Bool { positionnementRequis == true && positionnement == nil }
     var demonstration = false
+    var aMotDePasse: Bool?
+    var googleLie: Bool?
+    var revisionServeur: Int?
+    var operationsEnAttente: [OperationSynchronisation]?
+    var refusSynchronisation: [RefusSynchronisation]?
+    var scoresOraux: [String: Int]?
     var objectif = 1
     var scores: [String: Int] = [:]
     var resultatsDistants: [String: ResultatLeconDistante]?

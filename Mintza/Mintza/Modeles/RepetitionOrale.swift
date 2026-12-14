@@ -29,7 +29,7 @@ struct ExerciceRepetitionOrale: Decodable, Identifiable, Sendable {
     }
 }
 
-struct ResultatRepetitionOrale: Decodable, Sendable {
+struct ResultatRepetitionOrale: Decodable, Sendable, Equatable {
     let transcription: String
     let reconnue: Bool
     let dureeTraitement: Double
@@ -41,7 +41,7 @@ struct ResultatRepetitionOrale: Decodable, Sendable {
     }
 }
 
-struct EvaluationRepetitionOrale: Decodable, Sendable {
+struct EvaluationRepetitionOrale: Decodable, Sendable, Equatable {
     let pourcentage: Int
     let substitutions: Int
     let omissions: Int

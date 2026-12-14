@@ -528,6 +528,23 @@
         }
       }
     },
+    "Adresse e-mail invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse e-mail invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helbide elektroniko baliogabea."
+          }
+        }
+      }
+    },
     "Adresse e-mail ou mot de passe incorrect.": {
       "extractionState": "manual",
       "localizations": {
@@ -677,6 +694,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gelditu grabazioa"
+          }
+        }
+      }
+    },
+    "Associer Google à mon compte": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associer Google à mon compte"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lotu Google nire kontuari"
           }
         }
       }
@@ -1106,6 +1140,23 @@
         }
       }
     },
+    "Ce compte Google est déjà associé à un autre compte Mintza.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce compte Google est déjà associé à un autre compte Mintza."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google kontu hau beste Mintza kontu bati lotuta dago jada."
+          }
+        }
+      }
+    },
     "Ce compte est local au prototype. Il n’est pas synchronisé avec un serveur.": {
       "extractionState": "manual",
       "localizations": {
@@ -1119,6 +1170,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kontu hau prototipoan soilik gordetzen da. Ez dago zerbitzari batekin sinkronizatuta."
+          }
+        }
+      }
+    },
+    "Ce compte existe déjà. Recommencez la connexion.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce compte existe déjà. Recommencez la connexion."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontu hau badago jada. Hasi berriro saioa."
           }
         }
       }
@@ -1412,6 +1480,40 @@
         }
       }
     },
+    "Choisissez le compte Google portant la même adresse e-mail.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez le compte Google portant la même adresse e-mail."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aukeratu helbide elektroniko bera duen Google kontua."
+          }
+        }
+      }
+    },
+    "Choisissez le compte Google portant la même adresse que votre compte Mintza.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez le compte Google portant la même adresse que votre compte Mintza."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aukeratu zure Mintza kontuaren helbide bera duen Google kontua."
+          }
+        }
+      }
+    },
     "Choisissez un emplacement sur la carte.": {
       "extractionState": "manual",
       "localizations": {
@@ -1667,6 +1769,23 @@
         }
       }
     },
+    "Compte Mintza": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compte Mintza"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mintza kontua"
+          }
+        }
+      }
+    },
     "Compte introuvable.": {
       "extractionState": "manual",
       "localizations": {
@@ -1697,6 +1816,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tokiko kontua"
+          }
+        }
+      }
+    },
+    "Compte synchronisé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compte synchronisé"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontu sinkronizatua"
           }
         }
       }
@@ -1871,6 +2007,23 @@
       },
       "extractionState": "manual"
     },
+    "Connexion Google": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connexion Google"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google saioa"
+          }
+        }
+      }
+    },
     "Connexion au catalogue": {
       "extractionState": "manual",
       "localizations": {
@@ -1935,6 +2088,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezin da saioa hasi. Saiatu berriro."
+          }
+        }
+      }
+    },
+    "Connexion par mot de passe": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connexion par mot de passe"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasahitz bidezko saioa"
           }
         }
       }
@@ -2122,6 +2292,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saltokietan"
+          }
+        }
+      }
+    },
+    "Date de progression invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date de progression invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aurrerapen-data baliogabea."
           }
         }
       }
@@ -2428,6 +2615,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gorde eta hasi"
+          }
+        }
+      }
+    },
+    "Enregistrer le mot de passe": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer le mot de passe"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gorde pasahitza"
           }
         }
       }
@@ -2823,6 +3027,40 @@
         }
       }
     },
+    "Format JSON requis.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format JSON requis."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON formatua behar da."
+          }
+        }
+      }
+    },
+    "Fournisseur invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournisseur invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hornitzaile baliogabea."
+          }
+        }
+      }
+    },
     "Français": {
       "extractionState": "manual",
       "localizations": {
@@ -2836,6 +3074,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Frantsesa"
+          }
+        }
+      }
+    },
+    "Google est associé à ce compte": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google est associé à ce compte"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google kontu honi lotuta dago"
           }
         }
       }
@@ -2887,6 +3142,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hemen euskaraz hitz egiten dugu"
+          }
+        }
+      }
+    },
+    "Identifiant de tentative invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identifiant de tentative invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saiakeraren identifikatzailea baliogabea da."
+          }
+        }
+      }
+    },
+    "Identifiant de tentative réutilisé avec un autre résultat.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identifiant de tentative réutilisé avec un autre résultat."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saiakeraren identifikatzailea beste emaitza batekin berrerabili da."
           }
         }
       }
@@ -3074,6 +3363,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezin da audio-grabazioa prestatu. Saiatu berriro."
+          }
+        }
+      }
+    },
+    "Impossible de supprimer les anciens comptes locaux.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de supprimer les anciens comptes locaux."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin dira aurreko tokiko kontuak ezabatu."
           }
         }
       }
@@ -3401,6 +3707,40 @@
         }
       }
     },
+    "La connexion nécessite HTTPS.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La connexion nécessite HTTPS."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konexioak HTTPS behar du."
+          }
+        }
+      }
+    },
+    "La connexion nécessite la base utilisateurs.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La connexion nécessite la base utilisateurs."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konexioak erabiltzaileen datu-basea behar du."
+          }
+        }
+      }
+    },
     "La connexion nécessite une adresse de serveur HTTPS valide.": {
       "extractionState": "manual",
       "localizations": {
@@ -3486,6 +3826,23 @@
         }
       }
     },
+    "La leçon a changé. Rechargez-la avant de refaire cet exercice.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La leçon a changé. Rechargez-la avant de refaire cet exercice."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikasgaia aldatu da. Kargatu berriro ariketa egin aurretik."
+          }
+        }
+      }
+    },
     "La liste des leçons reçue est invalide.": {
       "extractionState": "manual",
       "localizations": {
@@ -3554,6 +3911,23 @@
         }
       }
     },
+    "La récupération par e-mail n’est pas disponible : aucun service d’envoi n’est configuré.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La récupération par e-mail n’est pas disponible : aucun service d’envoi n’est configuré."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da kontua posta elektronikoz berreskuratu: bidalketa-zerbitzurik ez dago konfiguratuta."
+          }
+        }
+      }
+    },
     "La session audio ne peut pas être activée. Réessayez après avoir fermé les autres applications audio.": {
       "extractionState": "manual",
       "localizations": {
@@ -3605,6 +3979,23 @@
         }
       }
     },
+    "La synchronisation est en attente. Vérifiez le réseau UPPA ou le VPN.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La synchronisation est en attente. Vérifiez le réseau UPPA ou le VPN."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronizazioa zain dago. Egiaztatu UPPA sarea edo VPNa."
+          }
+        }
+      }
+    },
     "La traduction basque de l’interface est partielle dans ce prototype. Les leçons proposent le vocabulaire dans les deux langues.": {
       "extractionState": "manual",
       "localizations": {
@@ -3618,6 +4009,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Interfazea euskaraz edo frantsesez erabil dezakezu. Ikasgaiek bi hizkuntzetako hiztegia eskaintzen dute."
+          }
+        }
+      }
+    },
+    "Lancez l’application pour vous connecter.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancez l’application pour vous connecter."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abiarazi aplikazioa saioa hasteko."
           }
         }
       }
@@ -3843,6 +4251,23 @@
         }
       }
     },
+    "Le mot de passe doit contenir entre 8 et 256 caractères.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mot de passe doit contenir entre 8 et 256 caractères."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasahitzak 8 eta 256 karaktere artean izan behar ditu."
+          }
+        }
+      }
+    },
     "Le mot du jour": {
       "extractionState": "manual",
       "localizations": {
@@ -3894,6 +4319,23 @@
         }
       }
     },
+    "Le profil a été modifié sur un autre appareil. Vérifiez les informations avant de renvoyer vos modifications.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le profil a été modifié sur un autre appareil. Vérifiez les informations avant de renvoyer vos modifications."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profila beste gailu batean aldatu da. Egiaztatu informazioa zure aldaketak berriro bidali aurretik."
+          }
+        }
+      }
+    },
     "Le prototype ne dispose pas de serveur d’authentification. La récupération par e-mail n’est donc pas encore disponible.": {
       "extractionState": "manual",
       "localizations": {
@@ -3924,6 +4366,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Google-ko saioaren itzulera ez dago oraindik konfiguratuta."
+          }
+        }
+      }
+    },
+    "Le score oral doit provenir du service de transcription.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le score oral doit provenir du service de transcription."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahozko puntuazioak transkripzio-zerbitzutik etorri behar du."
           }
         }
       }
@@ -4043,6 +4502,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saioa hasteko zerbitzua ez dago erabilgarri. Saiatu berriro."
+          }
+        }
+      }
+    },
+    "Le service de connexion est momentanément indisponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service de connexion est momentanément indisponible."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saioa hasteko zerbitzua ez dago une honetan erabilgarri."
           }
         }
       }
@@ -4200,6 +4676,23 @@
         }
       }
     },
+    "Les deux méthodes donnent accès au même compte et aux mêmes progrès.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les deux méthodes donnent accès au même compte et aux mêmes progrès."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bi metodoek kontu eta aurrerapen berberetarako sarbidea ematen dute."
+          }
+        }
+      }
+    },
     "Les données locales ne peuvent pas être lues. Elles sont conservées sans modification.": {
       "extractionState": "manual",
       "localizations": {
@@ -4213,6 +4706,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezin dira tokiko datuak irakurri. Aldatu gabe gordetzen dira."
+          }
+        }
+      }
+    },
+    "Les données reçues ne correspondent pas au compte connecté.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les données reçues ne correspondent pas au compte connecté."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jasotako datuak ez dagozkio saioa hasita duen kontuari."
           }
         }
       }
@@ -4400,6 +4910,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ikasgaia ez da baliozkoa."
+          }
+        }
+      }
+    },
+    "Leçon locale inconnue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon locale inconnue."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokiko ikasgai ezezaguna."
           }
         }
       }
@@ -4778,6 +5305,23 @@
         }
       }
     },
+    "Mise à jour des comptes en cours. Réessayez dans quelques instants.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise à jour des comptes en cours. Réessayez dans quelques instants."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontuak eguneratzen ari dira. Saiatu berriro une batzuk barru."
+          }
+        }
+      }
+    },
     "Mode démonstration": {
       "extractionState": "manual",
       "localizations": {
@@ -4808,6 +5352,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gonbidatu modua: emaitza hau ez da gordetzen."
+          }
+        }
+      }
+    },
+    "Modifications en attente : %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifications en attente : %lld"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zain dauden aldaketak: %lld"
           }
         }
       }
@@ -4931,6 +5492,57 @@
         }
       }
     },
+    "Mot de passe actuel": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot de passe actuel"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oraingo pasahitza"
+          }
+        }
+      }
+    },
+    "Mot de passe actuel incorrect.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot de passe actuel incorrect."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oraingo pasahitza ez da zuzena."
+          }
+        }
+      }
+    },
+    "Mot de passe enregistré. Les autres appareils devront se reconnecter.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot de passe enregistré. Les autres appareils devront se reconnecter."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasahitza gorde da. Beste gailuek berriro hasi beharko dute saioa."
+          }
+        }
+      }
+    },
     "Mot de passe oublié ?": {
       "localizations": {
         "fr": {
@@ -5016,6 +5628,40 @@
         }
       }
     },
+    "Méthode non autorisée.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Méthode non autorisée."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baimendu gabeko metodoa."
+          }
+        }
+      }
+    },
+    "Méthodes de connexion": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Méthodes de connexion"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saioa hasteko metodoak"
+          }
+        }
+      }
+    },
     "Niveau conseillé : %@": {
       "extractionState": "manual",
       "localizations": {
@@ -5084,6 +5730,23 @@
         }
       }
     },
+    "Nouveau mot de passe": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau mot de passe"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasahitz berria"
+          }
+        }
+      }
+    },
     "Nouveau référencement": {
       "extractionState": "manual",
       "localizations": {
@@ -5131,6 +5794,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zenbakia eta kalea"
+          }
+        }
+      }
+    },
+    "Opération de progression inconnue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opération de progression inconnue."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aurrerapen-eragiketa ezezaguna."
           }
         }
       }
@@ -5420,6 +6100,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saioaren egiaztagiria baliogabea da edo iraungi da."
+          }
+        }
+      }
+    },
+    "Preuve de connexion invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preuve de connexion invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saioa hasteko egiaztagiri baliogabea."
           }
         }
       }
@@ -5781,6 +6478,57 @@
         }
       }
     },
+    "Reconnectez-vous avec Google pour créer un mot de passe.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnectez-vous avec Google pour créer un mot de passe."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasi berriro saioa Googlerekin pasahitza sortzeko."
+          }
+        }
+      }
+    },
+    "Reconnectez-vous avec Google pour réinitialiser le mot de passe.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnectez-vous avec Google pour réinitialiser le mot de passe."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasi berriro saioa Googlerekin pasahitza berrezartzeko."
+          }
+        }
+      }
+    },
+    "Reconnectez-vous pour envoyer votre enregistrement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnectez-vous pour envoyer votre enregistrement."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasi berriro saioa zure grabazioa bidaltzeko."
+          }
+        }
+      }
+    },
     "Reconnectez-vous.": {
       "extractionState": "manual",
       "localizations": {
@@ -5793,7 +6541,7 @@
         "eu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hasi saioa berriro."
+            "value": "Hasi berriro saioa."
           }
         }
       }
@@ -5866,6 +6614,23 @@
         }
       }
     },
+    "Remplacer les informations du serveur par vos modifications en attente ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remplacer les informations du serveur par vos modifications en attente ?"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zerbitzariko informazioa zain dituzun aldaketekin ordeztu?"
+          }
+        }
+      }
+    },
     "Renseignez votre nom et votre prénom.": {
       "extractionState": "manual",
       "localizations": {
@@ -5900,6 +6665,23 @@
         }
       }
     },
+    "Renvoyer mes modifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renvoyer mes modifications"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bidali berriro nire aldaketak"
+          }
+        }
+      }
+    },
     "Reprendre": {
       "extractionState": "manual",
       "localizations": {
@@ -5913,6 +6695,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jarraitu"
+          }
+        }
+      }
+    },
+    "Requête invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requête invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eskaera baliogabea."
+          }
+        }
+      }
+    },
+    "Requête trop volumineuse.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requête trop volumineuse."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eskaera handiegia da."
           }
         }
       }
@@ -6002,6 +6818,40 @@
         }
       }
     },
+    "Retirer les envois refusés ? Les progrès déjà synchronisés seront conservés.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retirer les envois refusés ? Les progrès déjà synchronisés seront conservés."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onartu gabeko bidalketak kendu? Dagoeneko sinkronizatutako aurrerapenak gordeko dira."
+          }
+        }
+      }
+    },
+    "Retour à la connexion": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour à la connexion"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Itzuli saioa hasteko pantailara"
+          }
+        }
+      }
+    },
     "Retour à la leçon": {
       "extractionState": "manual",
       "localizations": {
@@ -6049,6 +6899,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Euskal Herrira itzuli"
+          }
+        }
+      }
+    },
+    "Route introuvable.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Route introuvable."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezin da bidea aurkitu."
           }
         }
       }
@@ -6121,6 +6988,23 @@
         }
       }
     },
+    "Réinitialiser ce mot de passe avec Google": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser ce mot de passe avec Google"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berrezarri pasahitz hau Googlerekin"
+          }
+        }
+      }
+    },
     "Répondez sans aide. Choisissez « Je ne sais pas » plutôt que de répondre au hasard.": {
       "extractionState": "manual",
       "localizations": {
@@ -6189,6 +7073,40 @@
         }
       }
     },
+    "Résultat de positionnement invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résultat de positionnement invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mailaketa-emaitza baliogabea."
+          }
+        }
+      }
+    },
+    "Résultat de progression invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résultat de progression invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aurrerapen-emaitza baliogabea."
+          }
+        }
+      }
+    },
     "Réviser avant ma visite": {
       "extractionState": "manual",
       "localizations": {
@@ -6219,6 +7137,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Entzun nire ahotsa"
+          }
+        }
+      }
+    },
+    "Rôle invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rôle invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rol baliogabea."
           }
         }
       }
@@ -6388,7 +7323,7 @@
         "eu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saioa iraungi da. Hasi saioa berriro."
+            "value": "Saioa iraungi da. Hasi berriro saioa."
           }
         }
       }
@@ -6406,6 +7341,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saio baliogabea. Hasi saioa berriro."
+          }
+        }
+      }
+    },
+    "Si Google est associé à votre compte, connectez-vous avec Google puis changez votre mot de passe dans votre profil. Sinon, la récupération attend la configuration du service d’e-mail.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si Google est associé à votre compte, connectez-vous avec Google puis changez votre mot de passe dans votre profil. Sinon, la récupération attend la configuration du service d’e-mail."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google zure kontuari lotuta badago, hasi saioa Googlerekin eta aldatu pasahitza zure profilean. Bestela, posta-zerbitzua konfiguratu behar da kontua berreskuratzeko."
           }
         }
       }
@@ -6508,6 +7460,74 @@
           "stringUnit": {
             "state": "translated",
             "value": "Testuaren loturak ulertzea"
+          }
+        }
+      }
+    },
+    "Synchronisation invalide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation invalide."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronizazio baliogabea."
+          }
+        }
+      }
+    },
+    "Synchronisation…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation…"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronizatzen…"
+          }
+        }
+      }
+    },
+    "Synchroniser maintenant": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchroniser maintenant"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronizatu orain"
+          }
+        }
+      }
+    },
+    "Synchronisez vos progrès avant de continuer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisez vos progrès avant de continuer."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronizatu zure aurrerapenak jarraitu aurretik."
           }
         }
       }
@@ -6716,6 +7736,23 @@
         }
       }
     },
+    "Trop de tentatives. Réessayez dans quelques minutes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trop de tentatives. Réessayez dans quelques minutes."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saiakera gehiegi. Saiatu berriro minutu batzuk barru."
+          }
+        }
+      }
+    },
     "Trop de tentatives. Réessayez dans une minute.": {
       "extractionState": "manual",
       "localizations": {
@@ -6784,6 +7821,40 @@
         }
       }
     },
+    "Un autre compte Google est déjà associé.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un autre compte Google est déjà associé."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beste Google kontu bat lotuta dago jada."
+          }
+        }
+      }
+    },
+    "Un autre positionnement a été enregistré. Vérifiez le résultat avant de renvoyer le vôtre.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un autre positionnement a été enregistré. Vérifiez le résultat avant de renvoyer le vôtre."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beste mailaketa bat gorde da. Egiaztatu emaitza zurea berriro bidali aurretik."
+          }
+        }
+      }
+    },
     "Un café, s’il vous plaît": {
       "extractionState": "manual",
       "localizations": {
@@ -6797,6 +7868,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kafe bat, mesedez"
+          }
+        }
+      }
+    },
+    "Un compte Mintza existe déjà avec cette adresse.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un compte Mintza existe déjà avec cette adresse."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helbide honekin Mintza kontu bat badago jada."
+          }
+        }
+      }
+    },
+    "Un compte Mintza existe déjà. Connectez-vous avec votre mot de passe, puis associez Google dans votre profil.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un compte Mintza existe déjà. Connectez-vous avec votre mot de passe, puis associez Google dans votre profil."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mintza kontu bat badago jada. Hasi saioa pasahitzarekin, eta lotu Google zure profilean."
+          }
+        }
+      }
+    },
+    "Un compte Mintza existe déjà. Connectez-vous pour ajouter une autre méthode de connexion.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un compte Mintza existe déjà. Connectez-vous pour ajouter une autre méthode de connexion."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mintza kontu bat badago jada. Hasi saioa beste sarbide-metodo bat gehitzeko."
           }
         }
       }
@@ -6916,6 +8038,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "ISA NUMeko ikasle-proiektua, euskararen ikaskuntza Euskal Herriko eguneroko elkarrizketetara hurbiltzeko."
+          }
+        }
+      }
+    },
+    "Un seul compte Mintza pour retrouver vos progrès sur vos appareils.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un seul compte Mintza pour retrouver vos progrès sur vos appareils."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mintza kontu bakarra zure aurrerapenak gailu guztietan aurkitzeko."
+          }
+        }
+      }
+    },
+    "Une adresse Google vérifiée est nécessaire.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une adresse Google vérifiée est nécessaire."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egiaztatutako Google helbide bat behar da."
           }
         }
       }
@@ -7175,6 +8331,23 @@
         }
       }
     },
+    "Vos progrès sont enregistrés sur le serveur.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos progrès sont enregistrés sur le serveur."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zure aurrerapenak zerbitzarian gordeta daude."
+          }
+        }
+      }
+    },
     "Vos réponses varient fortement entre les deux séries. Cette orientation reste à confirmer.": {
       "extractionState": "manual",
       "localizations": {
@@ -7188,6 +8361,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zure erantzunak oso desberdinak dira bi galdera sortetan. Orientazio hau baieztatu behar da."
+          }
+        }
+      }
+    },
+    "Votre compte et vos progrès sont synchronisés avec Mintza.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre compte et vos progrès sont synchronisés avec Mintza."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zure kontua eta aurrerapenak Mintzarekin sinkronizatzen dira."
           }
         }
       }
@@ -7579,6 +8769,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Laster"
+          }
+        }
+      }
+    },
+    "Écarter les envois refusés": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écarter les envois refusés"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baztertu onartu gabeko bidalketak"
           }
         }
       }

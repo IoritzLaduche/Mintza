@@ -62,9 +62,9 @@ struct VueConnexion: View {
                             }
                         }.onSubmit {
                             if champActif == .email { champActif = .motDePasse }
-                            else { champActif = nil; modele.connecter(magasin: magasin) }
+                            else { champActif = nil; Task { await modele.connecter(magasin: magasin) } }
                         }
-                        Button { champActif = nil; modele.connecter(magasin: magasin) } label: { Text("Se connecter").frame(maxWidth: .infinity) }
+                        Button { champActif = nil; Task { await modele.connecter(magasin: magasin) } } label: { Text("Se connecter").frame(maxWidth: .infinity) }
                             .buttonStyle(StyleBoutonCapsulePrincipal()).disabled(!modele.formulaireValide)
                         ViewThatFits(in: .horizontal) {
                             HStack {
@@ -74,7 +74,7 @@ struct VueConnexion: View {
                             }
                             VStack(spacing: 0) { lienInscription; lienRecuperation }.frame(maxWidth: .infinity)
                         }
-                        Text("La progression est enregistrée sur cet appareil.").font(.caption2).foregroundStyle(.secondary)
+                        Text("Votre compte et vos progrès sont synchronisés avec Mintza.").font(.caption2).foregroundStyle(.secondary)
                     }
                     .padding(.horizontal, 22).padding(.vertical, 16)
                     .frame(maxWidth: 480).frame(maxWidth: .infinity)
@@ -175,8 +175,9 @@ struct VueInscription: View {
                     }.pickerStyle(.segmented)
                 }
                 Button(action: soumettre) { Text("Créer mon compte").frame(maxWidth: .infinity) }
-                    .buttonStyle(StyleBoutonCapsulePrincipal()).disabled(!modele.formulaireValide)
-                Text("Ce compte est local au prototype. Il n’est pas synchronisé avec un serveur.")
+                    .buttonStyle(StyleBoutonCapsulePrincipal()).disabled(!modele.formulaireValide || modele.enCours)
+                if modele.enCours { ProgressView("Connexion en cours…") }
+                Text("Un seul compte Mintza pour retrouver vos progrès sur vos appareils.")
                     .font(.caption2).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
             }
             .padding(.horizontal, 22).padding(.vertical, 12).frame(maxWidth: 480).frame(maxWidth: .infinity)
@@ -188,7 +189,7 @@ struct VueInscription: View {
 
     private func soumettre() {
         champActif = nil
-        if modele.inscrire(magasin: magasin) { dismiss() }
+        Task { if await modele.inscrire(magasin: magasin) { dismiss() } }
     }
 }
 
@@ -197,9 +198,9 @@ struct VueRecuperationCompte: View {
         Form {
             Section {
                 Label("Compte local", systemImage: "lock.shield").font(.headline)
-                Text("Le prototype ne dispose pas de serveur d’authentification. La récupération par e-mail n’est donc pas encore disponible.")
-                Text("Si vous avez oublié votre mot de passe, vous pouvez explorer les profils de démonstration ou créer un autre compte local. Votre ancien compte et sa progression restent conservés.")
-                NavigationLink("Créer un autre compte", destination: VueInscription())
+                Text("La récupération par e-mail n’est pas disponible : aucun service d’envoi n’est configuré.")
+                Text("Si Google est associé à votre compte, connectez-vous avec Google puis changez votre mot de passe dans votre profil. Sinon, la récupération attend la configuration du service d’e-mail.")
+                NavigationLink("Retour à la connexion", destination: VueConnexion())
             }
         }.fondFormulaireMintza().toolbar(.visible, for: .navigationBar).navigationTitle("Aide à la connexion").navigationBarTitleDisplayMode(.inline)
     }

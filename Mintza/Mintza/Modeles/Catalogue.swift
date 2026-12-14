@@ -7,6 +7,7 @@ struct LeconDistante: Decodable, Identifiable, Sendable {
     let niveauLecon: String
     let descriptionLecon: String?
     let ordreLecon: Int
+    var versionContenu: Int?
     var id: Int { idLecon }
 }
 
@@ -128,7 +129,7 @@ struct ExerciceDistant: Decodable, Identifiable, Sendable {
     }
 }
 
-struct ResultatLeconDistante: Codable {
+struct ResultatLeconDistante: Codable, Sendable {
     let bonnesReponses: Int
     let total: Int
 }

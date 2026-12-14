@@ -10,16 +10,20 @@ final class InscriptionViewModel: ObservableObject {
     @Published var confirmationMotDePasse = ""
     @Published var role: RoleMintza = .apprenant
     @Published var erreur: String?
+    @Published private(set) var enCours = false
     var formulaireValide: Bool {
         !prenom.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             && !nom.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             && ReglesCompte.emailValide(adresseEmail.trimmingCharacters(in: .whitespacesAndNewlines))
             && motDePasse.count >= 8 && confirmationMotDePasse == motDePasse
     }
-    func inscrire(magasin: SessionViewModel) -> Bool {
-        guard formulaireValide else { return false }
+    func inscrire(magasin: SessionViewModel) async -> Bool {
+        guard formulaireValide, !enCours else { return false }
+        enCours = true
+        defer { enCours = false }
         do {
-            try magasin.inscrire(prenom: prenom, nom: nom, email: adresseEmail, motDePasse: motDePasse, role: role)
+            try await magasin.inscrire(prenom: prenom, nom: nom, email: adresseEmail, motDePasse: motDePasse, role: role)
+            motDePasse = ""; confirmationMotDePasse = ""
             return true
         } catch { erreur = error.localizedDescription; return false }
     }

@@ -79,7 +79,7 @@ struct ReponsePositionnement: Codable {
     let choixID: String?
 }
 
-struct ResultatPositionnement: Codable {
+struct ResultatPositionnement: Codable, Sendable {
     let versionTest: String
     let date: Date
     let niveauRecommande: String

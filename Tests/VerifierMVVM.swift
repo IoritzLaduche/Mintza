@@ -51,6 +51,7 @@ struct VerifierMVVM {
     static func main() async throws {
         let racine = URL(fileURLWithPath: CommandLine.arguments[1])
         var verifications = try await verifierParcoursOral()
+        verifications += try await verifierSynchronisation()
         func verifier(_ condition: @autoclosure () -> Bool, _ contexte: String) {
             precondition(condition(), contexte)
             verifications += 1

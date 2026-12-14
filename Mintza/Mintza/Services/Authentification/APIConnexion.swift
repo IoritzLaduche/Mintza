@@ -22,6 +22,15 @@ struct APIConnexion {
     }()
 
     func demander<T: Decodable>(_ route: String, corps: [String: String]? = nil, jeton: String? = nil) async throws -> T {
+        try await demanderDonnees(route, corps: try corps.map { try JSONEncoder().encode($0) }, jeton: jeton)
+    }
+
+    func envoyer<T: Decodable, C: Encodable>(_ route: String, corps: C, jeton: String) async throws -> T {
+        let encoder = JSONEncoder(); encoder.outputFormatting = .sortedKeys
+        return try await demanderDonnees(route, corps: encoder.encode(corps), jeton: jeton)
+    }
+
+    private func demanderDonnees<T: Decodable>(_ route: String, corps: Data?, jeton: String?) async throws -> T {
         let adresse = try ConfigurationConnexion.adresse()
         var composants = URLComponents(url: adresse, resolvingAgainstBaseURL: false)!
         composants.queryItems = [URLQueryItem(name: "route", value: route)]
@@ -30,7 +39,7 @@ struct APIConnexion {
         requete.setValue("application/json", forHTTPHeaderField: "Accept")
         if let corps {
             requete.setValue("application/json", forHTTPHeaderField: "Content-Type")
-            requete.httpBody = try JSONEncoder().encode(corps)
+            requete.httpBody = corps
         }
         if let jeton { requete.setValue("Bearer \(jeton)", forHTTPHeaderField: "Authorization") }
         let (donnees, reponse) = try await Self.reseau.data(for: requete)

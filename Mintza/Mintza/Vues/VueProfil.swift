@@ -34,9 +34,14 @@ struct VueProfil: View {
                         Button("Faire ou refaire le test de positionnement") { positionnementOuvert = true }
                             .font(.subheadline).frame(minHeight: 44)
                     }.carteMintza()
+                    if !magasin.estApercu { VueSynchronisationCompte() }
                     TableauProgressionMintza()
                     VStack(spacing: 0) {
                         NavigationLink { VueModifierProfil(profil: profil) } label: { ligne("Modifier mon profil", icone: "person") }
+                        if !magasin.estApercu {
+                            Divider()
+                            NavigationLink { VueMethodesConnexion() } label: { ligne("Méthodes de connexion", icone: "key") }
+                        }
                         Divider()
                         NavigationLink { VueFavoris() } label: { ligne("Mes favoris", icone: "heart") }
                         if magasin.peutGererCommerces {

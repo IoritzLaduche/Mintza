@@ -9,12 +9,12 @@ private struct MessageServeur: Decodable { let erreur: String }
 
 struct ServiceCatalogue: CatalogueService {
     // Adresse de l’API uniquement : aucun identifiant MariaDB dans l’application.
-    static let adresseVM = URL(string: "http://10.3.16.227/api/index.php")!
+    static let adresseVM = URL(string: "https://10.3.16.227/api/index.php")!
     let adresse: URL
     let session: URLSession
 
-    init(adresse: URL = ServiceCatalogue.adresseVM, session: URLSession? = nil) {
-        self.adresse = adresse
+    init(adresse: URL? = nil, session: URLSession? = nil) {
+        self.adresse = adresse ?? ((try? ConfigurationConnexion.adresse()) ?? ServiceCatalogue.adresseVM)
         if let session { self.session = session }
         else {
             let configuration = URLSessionConfiguration.ephemeral

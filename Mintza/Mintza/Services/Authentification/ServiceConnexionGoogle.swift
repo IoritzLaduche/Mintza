@@ -23,7 +23,10 @@ final class ServiceConnexionGoogle {
         return vue
     }
 
-    func connecterGoogle() async throws -> (session: SessionServeurMintza, profil: InformationsProfilGoogle?) {
+    func connecterGoogle(associerA sessionExistante: SessionServeurMintza? = nil) async throws -> (session: SessionServeurMintza, profil: InformationsProfilGoogle?) {
+        if let sessionExistante, sessionExistante.adresseAPI != (try ConfigurationConnexion.adresse()).absoluteString {
+            throw ErreurMintza("Le serveur a changé. Reconnectez-vous.")
+        }
         let client = try ConfigurationConnexion.valeur("GIDClientID")
         let serveur = try ConfigurationConnexion.valeur("GIDServerClientID")
         guard client.hasSuffix(".apps.googleusercontent.com"), serveur.hasSuffix(".apps.googleusercontent.com"),
@@ -40,7 +43,10 @@ final class ServiceConnexionGoogle {
         let resultat = try await GIDSignIn.sharedInstance.signIn(withPresenting: presenter(), hint: nil, additionalScopes: nil, nonce: defi.nonce)
         guard let jeton = resultat.user.idToken?.tokenString else { throw ErreurMintza("Google n’a pas fourni de preuve de connexion.") }
         // La session est créée uniquement après vérification du jeton par le serveur.
-        let session = try await terminer(fournisseur: "google", jeton: jeton, defi: defi)
+        let route = sessionExistante == nil ? "auth-google" : "auth-associer-google"
+        var session: SessionServeurMintza = try await api.demander(route,
+            corps: ["jeton": jeton, "defi": defi.identifiant], jeton: sessionExistante?.jeton)
+        session.adresseAPI = try ConfigurationConnexion.adresse().absoluteString
         let profil = resultat.user.profile.map {
             InformationsProfilGoogle(prenom: $0.givenName ?? ($0.familyName == nil ? $0.name : nil), nom: $0.familyName)
         }

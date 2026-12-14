@@ -141,6 +141,9 @@ struct VueRepetitionOrale: View {
         }.background(Color.fondMintza)
             .navigationTitle("Écouter puis répéter").navigationBarTitleDisplayMode(.inline)
             .task { if magasin.accesConnecte && !magasin.estApercu { await modele.charger() } }
+            .onChange(of: modele.resultat) { _, resultat in
+                if resultat != nil { Task { await magasin.synchroniser() } }
+            }
             .onDisappear { action?.cancel(); modele.fermer() }
             .onChange(of: scene) { _, nouvelle in
                 if nouvelle == .background || (nouvelle == .inactive && modele.phase != .autorisation) {
